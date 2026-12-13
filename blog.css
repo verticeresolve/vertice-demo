@@ -145,3 +145,12 @@
 .prosa .art-caixa a.btn-contorno,.art-caixa a.btn-contorno{color:var(--preto)}
 .prosa .art-caixa a.btn-contorno:hover,.art-caixa a.btn-contorno:hover{color:var(--limao)}
 .art-caixa .cta-row{margin:0}
+/* 13/12 19h15 (Carlos): chamada do portfólio na margem do container, texto à esquerda e botão à direita */
+@media(min-width:800px){
+  .portfolio + .art-final .art-col{max-width:var(--max);display:grid;grid-template-columns:1fr auto;column-gap:48px;align-items:center}
+  .portfolio + .art-final .art-col>:not(.cta-row){grid-column:1}
+  .portfolio + .art-final .cta-row{grid-column:2;grid-row:1/span 2}
+  .portfolio + .art-final p{margin-bottom:0}
+  .portfolio + .art-final h2{max-width:none}
+}
+.nicho-topo h1{text-wrap:balance}

@@ -454,3 +454,9 @@ legend.ag-q{margin-bottom:12px;float:none}
 @media(min-width:960px){.dono{align-items:start}.dono-head{margin-bottom:32px}}
 @media(max-width:979px){.v-canto{display:none}}
 @media(max-width:1299px){.footer{padding-bottom:36px}.footer .copy{padding-right:84px}}
+/* ---------- 13/12 19h15 (pedido do Carlos): "Agendar uma conversa" vira botão de contorno ao lado do principal, do mesmo tamanho; V da chamada final alinhado ao bloco ---------- */
+.cta-agenda-btn{display:contents}
+.cta-row:has(.cta-agenda-btn){display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px}
+@media(max-width:599px){.cta-row:has(.cta-agenda-btn){display:grid;grid-auto-flow:row;width:100%}}
+.precos-agenda{margin-top:32px}
+.final .v-canto{right:calc((100% - min(100%,var(--max)))/2 + 32px);bottom:calc(var(--sec) + 6px)}
