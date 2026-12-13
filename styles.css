@@ -202,14 +202,14 @@ ul,ol{margin:0;padding:0;list-style:none}
 .plano-dest .preco{color:var(--limao)}
 .extras{display:grid;gap:16px;margin-top:16px}
 @media(min-width:800px){.extras{grid-template-columns:1fr 1fr}}
-.extra{border:2px solid var(--preto);border-radius:var(--r);padding:24px 28px;display:grid;gap:4px;align-content:start}
-.extra h3{font-size:1.4rem}
+.extra{border:2px solid var(--preto);border-radius:var(--r);padding:24px 28px;display:flex;flex-direction:column;gap:4px}
+.extra h3{font-size:1.4rem;letter-spacing:-.01em}
 .preco-s{font:700 1.8rem/1.1 var(--head);letter-spacing:-.03em;margin-top:6px}
 .preco-s span{font:400 15px/1 var(--body);letter-spacing:0;color:var(--muted-c)}
 .extra p:not(.preco-s){color:var(--muted-c)}
 .extra-link{justify-self:start;margin-top:12px;font-weight:600;color:var(--preto);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--limao)}
 .extra-link::after{content:" →"}
-.extra-links{display:flex;flex-wrap:wrap;gap:10px 28px;margin:12px 0 0}
+.extra-links{display:flex;flex-wrap:wrap;gap:10px 28px;margin:auto 0 0;padding-top:12px}
 .extra-links .extra-link{margin-top:0}
 .extra-link:hover{text-decoration-color:var(--preto)}
 .conds{margin-top:clamp(40px,6vw,64px)}
@@ -292,6 +292,11 @@ p,li,dd,figcaption,.ans,.sub{text-wrap:pretty}
 .hero .cta-ia{color:rgba(255,255,255,.78)}
 .final .cta-ia{margin:0 0 24px;font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--preto)}
 .cta-ia[hidden]{display:none}
+.cta-agenda-sec{margin:20px 0 0;font-size:17px;line-height:1.5}
+.cta-agenda-sec a{font-weight:600;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;white-space:nowrap}
+.cta-agenda-sec a::after{content:" →"}
+#precos .cta-agenda-sec a{text-decoration-color:var(--limao)}
+.cta-agenda-sec[hidden]{display:none}
 /* letras miúdas da mensalidade da IA (NUCLEO 7) */
 .miudas{font-size:12px;line-height:1.5;color:var(--muted-c);margin:4px 0 12px;max-width:48ch;text-wrap:pretty}
 .plano-dest .miudas{color:var(--muted-p)}
