@@ -223,7 +223,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 
 /* ---------- 9. prova (preto) ---------- */
 .prova{padding:clamp(64px,9vw,112px) 0}
-.prova-frase{font:700 clamp(1.8rem,4.4vw,3.2rem)/1.12 var(--head);letter-spacing:-.035em;max-width:24ch}
+.prova-frase{font:700 clamp(1.7rem,4vw,2.8rem)/1.14 var(--head);letter-spacing:-.03em;max-width:30ch}
 
 /* ---------- 10. dúvidas (bege) ---------- */
 .faq{display:grid;gap:10px}
