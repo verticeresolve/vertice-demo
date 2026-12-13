@@ -7,7 +7,7 @@
 .trilha a:hover{text-decoration:underline}
 
 /* topo das páginas internas */
-.art-topo{padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,104px)}
+.art-topo{padding:clamp(24px,3vw,40px) 0 var(--sec)}
 .art-topo h1{font-size:clamp(2.1rem,5.4vw,3.9rem);letter-spacing:-.04em;line-height:1.06;max-width:22ch}
 .art-meta{margin-top:22px;color:var(--muted-p);font-size:16px;max-width:60ch}
 .art-col{max-width:calc(680px + 64px)}

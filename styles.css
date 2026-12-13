@@ -9,7 +9,7 @@
   --claro:#F2F5F3; --muted-p:#A3ADA8; --muted-c:#454C48; --muted-l:#23300A;
   --s1:#101414; --s2:#161B1A;
   --line:rgba(255,255,255,.1); --line2:rgba(255,255,255,.18); --line-c:rgba(7,9,10,.14);
-  --r:20px; --max:1200px;
+  --r:20px; --max:1200px; --sec:clamp(40px,5vw,64px);
   --head:"Inter Tight",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -32,7 +32,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media(min-width:700px){.container{padding:0 32px}}
 
 /* ---------- seções e os 4 fundos ---------- */
-.s{position:relative;padding:clamp(72px,10vw,128px) 0}
+.s{position:relative;padding:var(--sec) 0}
 .s-preto{background:var(--preto);color:var(--claro)}
 .s-limao{background:var(--limao);color:var(--preto)}
 .s-branco{background:var(--branco);color:var(--preto)}
@@ -97,9 +97,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media(min-width:1100px){.nav{display:flex;gap:2px}.head-cta{display:inline-flex}.burger,.mmenu{display:none}}
 
 /* ---------- 1. topo ---------- */
-.hero{padding-top:clamp(40px,7vw,88px);padding-bottom:clamp(64px,8vw,104px)}
+.hero{padding-top:clamp(24px,3vw,40px);padding-bottom:var(--sec)}
 .hero-grid{display:grid;gap:56px;align-items:center}
-@media(min-width:980px){.hero-grid{grid-template-columns:1.12fr .88fr}}
+@media(min-width:980px){.hero-grid{grid-template-columns:1.12fr .88fr;align-items:start}}
 .hero h1{font-size:clamp(2.9rem,8.6vw,5.6rem);letter-spacing:-.05em;line-height:.98;max-width:12ch}
 .hero .sub{color:var(--muted-p);font-size:clamp(1.08rem,1.7vw,1.28rem);max-width:54ch;margin:26px 0 28px}
 .promessas{display:grid;gap:12px;margin-bottom:34px}
@@ -230,7 +230,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media(min-width:800px){.conds li.cond-dest{grid-column:1/-1}}
 
 /* ---------- 9. prova (preto) ---------- */
-.prova{padding:clamp(64px,9vw,112px) 0}
+.prova{padding:var(--sec) 0}
 .prova-frase{font:700 clamp(1.7rem,4vw,2.8rem)/1.14 var(--head);letter-spacing:-.03em;max-width:30ch}
 
 /* ---------- 10. dúvidas (bege) ---------- */
@@ -250,7 +250,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .v-canto{position:absolute;right:clamp(20px,4vw,48px);bottom:clamp(20px,4vw,40px);width:40px;height:40px;color:var(--preto)}
 
 /* ---------- rodapé (preto) ---------- */
-.footer{background:var(--preto);border-top:1px solid var(--line);padding:56px 0 110px}
+.footer{background:var(--preto);border-top:1px solid var(--line);padding:var(--sec) 0 92px}
 .f-grid{display:grid;gap:36px}
 @media(min-width:800px){.f-grid{grid-template-columns:1.4fr 1fr 1fr}}
 .footer p,.footer li{color:var(--muted-p);font-size:15px}
@@ -275,7 +275,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .js .reveal.in{opacity:1;transform:none}
 
 /* página de política */
-.legal{padding:clamp(48px,8vw,96px) 0}
+.legal{padding:var(--sec) 0}
 .legal .container{max-width:780px}
 .legal h1{font-size:clamp(2.2rem,6vw,3.4rem);margin-bottom:12px}
 .legal h2{font-size:1.5rem;margin:40px 0 12px}
@@ -410,7 +410,7 @@ p,li,dd,figcaption,.ans,.sub{text-wrap:pretty}
 .s-limao .passos h3{font-size:clamp(1.4rem,2.1vw,1.65rem)}
 
 /* ---------- página /agendar (pré-briefing antes da agenda do Google), 13/12 ---------- */
-.agendar{padding:clamp(40px,7vw,88px) 0 clamp(64px,9vw,112px)}
+.agendar{padding:clamp(24px,3vw,40px) 0 var(--sec)}
 .agendar .container{max-width:880px}
 .ag-h1{font-size:clamp(2.3rem,7vw,4rem);letter-spacing:-.04em;line-height:1.08;text-wrap:balance}
 .ag-sub{margin-top:16px;color:#2A302C}
@@ -445,3 +445,7 @@ legend.ag-q{margin-bottom:12px;float:none}
 .btn-contorno{background:transparent;color:var(--preto);border-color:var(--preto)}
 .btn-contorno:hover{background:var(--preto);color:var(--limao)}
 .cta-agende .btn svg{width:20px;height:20px}
+
+/* ---------- espaços, 13/12 18h40 (pedido do Carlos): um ritmo só entre seções (--sec) e sem vão embaixo do rodapé ---------- */
+@media(min-width:1300px){.footer{padding-bottom:28px}}
+@media(min-width:980px){.hero h1{margin-top:-.1em}} /* topo das letras na altura dos chips acima do celular */
