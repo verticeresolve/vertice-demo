@@ -79,7 +79,7 @@
   /* simulação de conversa no celular */
   var SCRIPTS = {
     bike: { name: 'Loja de bikes', av: 'B', msgs: [
-      ['in', 'Vcs tem essa aqui?', '22:47', 'foto', 'img/demo-bike.jpg'],
+      ['in', 'Vcs tem essa aqui?', '22:47', 'foto', 'img/demo-bike.webp'],
       ['out', 'Temos sim! Na preta, na azul e na camuflada', '22:47'],
       ['in', '0:07', '22:48', 'audio'],
       ['out', 'R$ 7.490 à vista ou 10x de R$ 749 no cartão', '22:48'],

@@ -1,3 +1,8 @@
+/* Fontes hospedadas no próprio site (Inter e Inter Tight, OFL; fonts/LICENCA.txt) */
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/intertight-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Inter Tight';font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/intertight-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* Vértice: site de lançamento (visual do NUCLEO, seção 12: 4 fundos alternados) */
 :root{
   --preto:#07090A; --limao:#B8FF3C; --branco:#FAFAF7; --bege:#EFE7D8;
@@ -172,6 +177,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .nicho h3{font-size:clamp(1.3rem,2vw,1.5rem);letter-spacing:-.025em;line-height:1.15}
 .nicho p{color:var(--muted-c);font-size:16px;line-height:1.5}
 .nicho p{text-wrap:balance}
+.nicho-link{display:flex;flex-direction:column;gap:4px;height:100%;color:inherit;text-decoration:none;border-radius:calc(var(--r) - 6px)}
+.nicho:has(.nicho-link:hover){box-shadow:0 0 0 2px var(--preto)}
+.nicho-link:focus-visible{outline:3px solid var(--preto);outline-offset:4px}
 
 /* ---------- 6. como funciona (limão) ---------- */
 .passos{display:grid;gap:16px}
@@ -248,7 +256,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .footer p,.footer li{color:var(--muted-p);font-size:15px}
 .footer .logo{margin-bottom:16px}
 .f-local{margin-top:12px}
-.footer h4{font:600 14px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--claro);margin-bottom:18px}
+.footer h4,.footer .f-tit{font:600 14px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--claro);margin-bottom:18px}
 .footer ul{display:grid;gap:10px}
 .footer a{text-decoration:none;transition:color .2s}
 .footer a:hover{color:var(--limao)}
@@ -313,7 +321,7 @@ p,li,dd,figcaption,.ans,.sub{text-wrap:pretty}
 .msg.audio{display:flex;align-items:center;gap:10px;width:min(70%,220px);padding:9px 12px}
 .au-play{flex:none;width:0;height:0;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent #aebac1}
 .au-onda{flex:1;min-width:0;height:22px;display:block}
-.au-t{flex:none;font-size:12px;color:#aebac1}
+.au-t{flex:none;font-size:12px;color:#d1d7db}
 
 /* ---------- 4. você manda pelo WhatsApp (preto) ---------- */
 .dono{display:grid;gap:40px;align-items:center}
@@ -337,10 +345,10 @@ p,li,dd,figcaption,.ans,.sub{text-wrap:pretty}
 .dono-nota{margin-top:32px;font-size:.98rem;line-height:1.5;color:var(--muted-p);max-width:46ch;border-left:2px solid var(--limao);padding-left:14px}
 .prova .lead{margin-top:18px}
 .msg.doc{display:flex;align-items:center;gap:10px;padding:8px 12px 8px 8px}
-.doc-ico{flex:none;width:36px;height:44px;border-radius:6px;background:#e5484d;color:#fff;font:700 11px/44px var(--body);text-align:center}
+.doc-ico{flex:none;width:36px;height:44px;border-radius:6px;background:#c9353a;color:#fff;font:700 11px/44px var(--body);text-align:center}
 .doc-txt{display:grid;gap:2px}
 .doc-txt b{font-weight:600}
-.doc-txt small{font-size:12px;color:#aebac1}
+.doc-txt small{font-size:12px;color:#d1d7db}
 #assistente .msg{animation:none}
 #assistente .screen{height:auto;min-height:540px}
 

@@ -80,7 +80,7 @@
 .nicho-sim .phone{margin:0 auto}
 .nicho-sim .demo-note{margin:14px auto 0}
 .chat-fixo .msg{animation:none}
-.msg .t{display:block;margin-top:2px;font-size:12px;color:#a9bac2;text-align:right}
+.msg .t{display:block;margin-top:2px;font-size:12px;color:#d1d7db;text-align:right}
 .plano-nicho{background:var(--bege);border-radius:20px;padding:28px 26px;display:grid;gap:4px;max-width:520px}
 .plano-nicho h3{font-size:1.7rem;letter-spacing:-.03em}
 .plano-nicho .lista-ok{margin:18px 0}

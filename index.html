@@ -25,11 +25,10 @@
 <meta name="twitter:title" content="Quem responde primeiro, vende. | Vértice">
 <meta name="twitter:description" content="A Vértice cria uma IA sob medida para o WhatsApp e o Instagram da sua empresa. Ela responde em segundos, 24 horas por dia.">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>document.documentElement.classList.add('js');if(/[?&]movimento/.test(location.search))document.documentElement.classList.add('movimento')</script>
-<link rel="stylesheet" href="styles.css?v=25">
+<link rel="stylesheet" href="styles.css?v=26">
 
 <script type="application/ld+json">
 {
@@ -57,7 +56,7 @@
   { "@type": "City", "name": "Viana" }, { "@type": "City", "name": "Guarapari" },
   { "@type": "Country", "name": "Brasil" }
  ],
- "sameAs": ["https://www.instagram.com/verticeresolve/"],
+ "sameAs": ["https://www.instagram.com/verticeresolve/", "https://www.facebook.com/profile.php?id=61597289141082"],
  "priceRange": "R$ 1.500 a R$ 3.000 por mês",
  "makesOffer": [
   {
@@ -218,7 +217,7 @@
       <p class="lead reveal" style="--d:.08s">A&nbsp;gente não replica um&nbsp;modelo: cria a&nbsp;solução exata para o&nbsp;problema da&nbsp;sua empresa, treinada com os&nbsp;seus produtos, os&nbsp;seus preços e&nbsp;o&nbsp;seu jeito de&nbsp;falar.</p>
     </div>
     <figure class="dif-foto reveal" style="--d:.12s">
-      <img src="img/geral-celular.webp" alt="Dois vendedores de uniforme preto, de braços cruzados, numa loja de bicicletas elétricas" width="960" height="768" loading="lazy" decoding="async">
+      <img src="img/geral-celular.webp" srcset="img/geral-celular-660.webp 660w, img/geral-celular.webp 960w" sizes="(max-width: 700px) 92vw, 660px" alt="Dois vendedores de uniforme preto, de braços cruzados, numa loja de bicicletas elétricas" width="960" height="768" loading="lazy" decoding="async">
       <ul class="ficha" aria-label="Com o que a IA é treinada">
         <li><span class="ficha-n" aria-hidden="true">1</span>Os&nbsp;seus produtos</li>
         <li><span class="ficha-n" aria-hidden="true">2</span>Os&nbsp;seus preços</li>
@@ -328,43 +327,43 @@
     <ul class="nichos">
       <li class="nicho reveal">
         <!-- foto do nicho, slug=bike (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/bike.webp" alt="Homem numa bike elétrica estacionada na beira da lagoa" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">01</span><h3>Bike elétrica e&nbsp;mobilidade</h3><p>Preço parecido entre lojas; quem responde primeiro, vende.</p></div>
+        <a class="nicho-link" href="para/bike-eletrica/"><img class="nicho-foto" src="img/nichos/bike.webp" alt="Homem numa bike elétrica estacionada na beira da lagoa" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">01</span><h3>Bike elétrica e&nbsp;mobilidade</h3><p>Preço parecido entre lojas; quem responde primeiro, vende.</p></div></a>
       </li>
       <li class="nicho reveal" style="--d:.06s">
         <!-- foto do nicho, slug=carros-motos (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/carros-motos.webp" alt="Cliente sorrindo no carro novo, mostrando a chave pela janela" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">02</span><h3>Carros e&nbsp;motos</h3><p>O&nbsp;cliente que chama à&nbsp;noite esfria até de&nbsp;manhã.</p></div>
+        <a class="nicho-link" href="para/carros-e-motos/"><img class="nicho-foto" src="img/nichos/carros-motos.webp" alt="Cliente sorrindo no carro novo, mostrando a chave pela janela" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">02</span><h3>Carros e&nbsp;motos</h3><p>O&nbsp;cliente que chama à&nbsp;noite esfria até de&nbsp;manhã.</p></div></a>
       </li>
       <li class="nicho reveal">
         <!-- foto do nicho, slug=estetica (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/estetica.webp" alt="Cliente sorrindo diante do espelho, com a esteticista ao lado" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">03</span><h3>Estética</h3><p>A&nbsp;cliente pergunta o&nbsp;preço, some, e&nbsp;ninguém chama de&nbsp;novo.</p></div>
+        <a class="nicho-link" href="para/estetica/"><img class="nicho-foto" src="img/nichos/estetica.webp" alt="Cliente sorrindo diante do espelho, com a esteticista ao lado" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">03</span><h3>Estética</h3><p>A&nbsp;cliente pergunta o&nbsp;preço, some, e&nbsp;ninguém chama de&nbsp;novo.</p></div></a>
       </li>
       <li class="nicho reveal" style="--d:.06s">
         <!-- foto do nicho, slug=clinicas (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/clinicas.webp" alt="Médica e médico de jaleco sorrindo na recepção da clínica" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">04</span><h3>Clínicas e&nbsp;consultórios</h3><p>Recepção lotada e&nbsp;WhatsApp sem resposta.</p></div>
+        <a class="nicho-link" href="para/clinicas-e-consultorios/"><img class="nicho-foto" src="img/nichos/clinicas.webp" alt="Médica e médico de jaleco sorrindo na recepção da clínica" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">04</span><h3>Clínicas e&nbsp;consultórios</h3><p>Recepção lotada e&nbsp;WhatsApp sem resposta.</p></div></a>
       </li>
       <li class="nicho reveal" style="--d:.12s">
         <!-- foto do nicho, slug=academias (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/academias.webp" alt="Aluna fazendo afundo com barra numa academia de musculação" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">05</span><h3>Academias</h3><p>A&nbsp;pessoa pergunta o&nbsp;valor do&nbsp;plano à&nbsp;noite e&nbsp;ninguém marca a&nbsp;aula experimental.</p></div>
+        <a class="nicho-link" href="para/academias/"><img class="nicho-foto" src="img/nichos/academias.webp" alt="Aluna fazendo afundo com barra numa academia de musculação" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">05</span><h3>Academias</h3><p>A&nbsp;pessoa pergunta o&nbsp;valor do&nbsp;plano à&nbsp;noite e&nbsp;ninguém marca a&nbsp;aula experimental.</p></div></a>
       </li>
       <li class="nicho reveal" style="--d:.18s">
         <!-- foto do nicho, slug=escolas (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/escolas.webp" alt="Coordenadora de escola sorrindo com um tablet na mão, no pátio" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">06</span><h3>Escolas e&nbsp;cursos</h3><p>A&nbsp;matrícula se&nbsp;decide na&nbsp;primeira resposta.</p></div>
+        <a class="nicho-link" href="para/escolas-e-cursos/"><img class="nicho-foto" src="img/nichos/escolas.webp" alt="Coordenadora de escola sorrindo com um tablet na mão, no pátio" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">06</span><h3>Escolas e&nbsp;cursos</h3><p>A&nbsp;matrícula se&nbsp;decide na&nbsp;primeira resposta.</p></div></a>
       </li>
       <li class="nicho reveal">
         <!-- foto do nicho, slug=autopecas (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/autopecas.webp" alt="Vendedor mostrando a peça no tablet a um cliente, numa loja de autopeças" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">07</span><h3>Autopeças</h3><p>O&nbsp;cliente manda a&nbsp;foto da&nbsp;peça e&nbsp;quer saber na&nbsp;hora se&nbsp;tem.</p></div>
+        <a class="nicho-link" href="para/autopecas/"><img class="nicho-foto" src="img/nichos/autopecas.webp" alt="Vendedor mostrando a peça no tablet a um cliente, numa loja de autopeças" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">07</span><h3>Autopeças</h3><p>O&nbsp;cliente manda a&nbsp;foto da&nbsp;peça e&nbsp;quer saber na&nbsp;hora se&nbsp;tem.</p></div></a>
       </li>
       <li class="nicho reveal" style="--d:.06s">
         <!-- foto do nicho, slug=materiais (origem: lancamento/fotos/; créditos em lancamento/fotos/CREDITOS.md) -->
-        <img class="nicho-foto" src="img/nichos/materiais.webp" alt="Vendedor mostrando o orçamento no tablet a um cliente, numa loja de ferramentas" width="960" height="720" loading="lazy" decoding="async">
-        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">08</span><h3>Materiais e&nbsp;ferramentas</h3><p>Orçamento alto parado, esperando alguém&nbsp;responder.</p></div>
+        <a class="nicho-link" href="para/materiais-e-ferramentas/"><img class="nicho-foto" src="img/nichos/materiais.webp" alt="Vendedor mostrando o orçamento no tablet a um cliente, numa loja de ferramentas" width="960" height="720" loading="lazy" decoding="async">
+        <div class="nicho-txt"><span class="nicho-n" aria-hidden="true">08</span><h3>Materiais e&nbsp;ferramentas</h3><p>Orçamento alto parado, esperando alguém&nbsp;responder.</p></div></a>
       </li>
     </ul>
   </div>
@@ -389,7 +388,7 @@
 <section class="s s-branco" id="precos" aria-labelledby="h-pre">
   <div class="container">
     <div class="sec-head">
-      <h2 class="h2 reveal" id="h-pre">Preços e <span class="kw">condições</span>.</h2>
+      <h2 class="h2 reveal" id="h-pre">Preços e&nbsp;<span class="kw">condições</span>.</h2>
     </div>
     <div class="planos">
       <article class="plano reveal">
@@ -496,7 +495,7 @@
         <p class="f-local">Vila Velha (ES).</p>
       </div>
       <div>
-        <h4>Navegação</h4>
+        <h2 class="f-tit">Navegação</h2>
         <ul>
           <li><a href="#o-que-faz">O&nbsp;que faz</a></li>
           <li><a href="#para-quem">Para quem</a></li>
@@ -509,7 +508,7 @@
         </ul>
       </div>
       <div>
-        <h4>Contato</h4>
+        <h2 class="f-tit">Contato</h2>
         <ul>
           <li><a data-cta="whatsapp" data-origem="home-rodape" class="f-ico" href="https://wa.me/5527996304297?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20V%C3%A9rtice." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp: +55&nbsp;27&nbsp;99630-4297</a></li>
           <li><a class="f-ico" href="https://www.instagram.com/verticeresolve/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>Instagram: @verticeresolve</a></li>
@@ -522,6 +521,6 @@
 
 <a data-cta="whatsapp" data-origem="home-flutuante" class="fab" href="https://wa.me/5527996304297?text=Ol%C3%A1%21%20Vi%20o%20site%20da%20V%C3%A9rtice%20e%20quero%20ver%20a%20IA%20funcionando%20no%20meu%20atendimento." target="_blank" rel="noopener" aria-label="Falar com a Vértice no WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
 
-<script src="main.js?v=11" defer></script>
+<script src="main.js?v=12" defer></script>
 </body>
 </html>
