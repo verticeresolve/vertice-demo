@@ -154,3 +154,5 @@
   .portfolio + .art-final h2{max-width:none}
 }
 .nicho-topo h1{text-wrap:balance}
+/* 13/12 19h30 (pedido do Carlos): celular da simulação no meio da coluna da direita, como no assistente da home */
+@media(min-width:900px){.nicho-sim{grid-template-columns:minmax(0,1fr) minmax(320px,400px);column-gap:clamp(48px,5vw,96px)}}

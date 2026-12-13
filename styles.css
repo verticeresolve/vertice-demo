@@ -460,3 +460,13 @@ legend.ag-q{margin-bottom:12px;float:none}
 @media(max-width:599px){.cta-row:has(.cta-agenda-btn){display:grid;grid-auto-flow:row;width:100%}}
 .precos-agenda{margin-top:32px}
 .final .v-canto{right:calc((100% - min(100%,var(--max)))/2 + 32px);bottom:calc(var(--sec) + 6px)}
+/* ---------- 13/12 19h25-19h40 (pedidos do Carlos): hero equilibrado (texto no meio da coluna do celular, respiro abaixo do menu); celular do assistente no meio de todo o bloco de texto ---------- */
+.hero{padding-top:clamp(32px,4vw,56px)}
+@media(min-width:980px){.hero-grid{align-items:center}.hero h1{margin-top:0}}
+@media(min-width:960px){
+  #assistente .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,400px);column-gap:clamp(48px,5vw,96px);align-items:center}
+  #assistente .dono{display:contents}
+  #assistente .dono-head{grid-column:1;grid-row:1}
+  #assistente .dono>div:first-child{grid-column:1;grid-row:2}
+  #assistente .dono>.demo{grid-column:2;grid-row:1/span 2;align-self:center;justify-self:center;width:100%}
+}
