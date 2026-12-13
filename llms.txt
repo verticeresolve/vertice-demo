@@ -17,11 +17,11 @@ Fundadora: Carla Aguirre (assina o blog).
 Bike elétrica e mobilidade, carros e motos, estética, clínicas e consultórios, academias, escolas e cursos, autopeças, materiais e ferramentas.
 
 ## Páginas
-- [Início](https://carlosbribeiro.github.io/vertice-demo/): o que a IA faz, como funciona, preços e dúvidas.
-- [Para quem é](https://carlosbribeiro.github.io/vertice-demo/para/): uma página por ramo.
-- [Blog](https://carlosbribeiro.github.io/vertice-demo/blog/): artigos sobre atendimento no WhatsApp.
-- [Portfólio](https://carlosbribeiro.github.io/vertice-demo/portfolio/): sites e identidades visuais (projetos conceito).
-- [Política de privacidade](https://carlosbribeiro.github.io/vertice-demo/politica-de-privacidade.html)
+- [Início](https://verticeresolve.github.io/vertice-demo/): o que a IA faz, como funciona, preços e dúvidas.
+- [Para quem é](https://verticeresolve.github.io/vertice-demo/para/): uma página por ramo.
+- [Blog](https://verticeresolve.github.io/vertice-demo/blog/): artigos sobre atendimento no WhatsApp.
+- [Portfólio](https://verticeresolve.github.io/vertice-demo/portfolio/): sites e identidades visuais (projetos conceito).
+- [Política de privacidade](https://verticeresolve.github.io/vertice-demo/politica-de-privacidade.html)
 
 ## Contato
 WhatsApp: +55 27 99630-4297. Instagram: https://www.instagram.com/verticeresolve/. Facebook: https://www.facebook.com/profile.php?id=61597289141082
