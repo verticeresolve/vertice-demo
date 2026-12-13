@@ -1,0 +1,1286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://carlosbribeiro.github.io/vertice-demo/portfolio/advogada/marca/manual.html">
+<meta property="og:image" content="https://carlosbribeiro.github.io/vertice-demo/portfolio/img/advogada-site.webp">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de marca · Dezilane Pioto · Advocacia</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --linho:#F4EEE6; --areia:#E6D9C8; --caramelo:#A8703F; --bordo:#6E2430;
+  --cafe:#2B211C; --nevoa:#6B5F57; --mata:#3F4A3A;
+  --fio:rgba(43,33,28,.08);
+  --serif:"Fraunces", Georgia, serif; --sans:"Figtree", system-ui, sans-serif;
+  --ll:clamp(16px,3.2vw,52px);          /* posição da linha da trajetória */
+  --pl:clamp(40px,8.4vw,128px);         /* recuo do conteúdo */
+  --pr:clamp(20px,5vw,80px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--linho);color:var(--cafe);font:400 17px/1.6 var(--sans);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+em{font-style:italic;color:var(--caramelo);font-weight:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:350;letter-spacing:-.025em;font-variation-settings:"opsz" 144;line-height:1.04}
+p+p{margin-top:16px}
+
+/* a trajetória: uma linha só, do topo ao rodapé */
+.sec{position:relative}
+.wrap{position:relative;max-width:1320px;margin:0 auto;padding:clamp(64px,9vw,128px) var(--pr) clamp(64px,9vw,128px) var(--pl)}
+#conceito .wrap{padding-bottom:clamp(56px,7vw,96px)}
+#cores .wrap{padding-block:clamp(72px,11vw,168px)}
+#voz .wrap{padding-top:clamp(56px,7vw,96px)}
+#aplicacoes .wrap{padding-top:clamp(72px,11vw,168px)}
+.wrap::before{content:"";position:absolute;left:var(--ll);top:0;bottom:0;width:1px;background:var(--caramelo);opacity:.5}
+.marco{position:absolute;left:calc(var(--ll) - 5px);width:11px;height:11px;border-radius:50%;background:var(--linho);border:1.6px solid var(--caramelo);z-index:2}
+.escuro .marco{background:var(--cafe)}
+.marco.on{background:var(--caramelo)}
+
+.cab{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;position:relative}
+.cab .marco{top:9px;left:calc(var(--ll) - var(--pl) - 5px)}
+.num{font:italic 400 22px/1 var(--serif);color:var(--caramelo)}
+.olho{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--bordo);display:flex;align-items:center;gap:12px}
+.olho::before{content:"";width:34px;height:1px;background:currentColor}
+.tit{font-size:clamp(36px,5.2vw,72px);max-width:15ch}
+.intro{max-width:560px;color:var(--nevoa);font-size:18px}
+.sub{font:600 12px/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--nevoa);margin:0 0 20px}
+.nota{font-size:14px;color:var(--nevoa);line-height:1.55}
+
+.escuro{background:var(--cafe);color:var(--linho)}
+.escuro .olho{color:var(--areia)}
+.escuro .intro,.escuro .nota,.escuro .sub{color:#BFB2A6}
+.areia{background:var(--areia)}
+.areia .marco{background:var(--areia)}
+
+/* assinatura em HTML (mesmo desenho dos arquivos SVG) */
+.simb{fill:none;stroke:var(--linha,var(--bordo));stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.ass{--u:30px;display:inline-flex;align-items:center;gap:calc(var(--u)*.42);color:var(--cafe)}
+.ass .simb{width:calc(var(--u)*2.2);height:calc(var(--u)*2.2);flex:none}
+.ass b{display:block;font:400 var(--u)/1 var(--serif);letter-spacing:-.01em;font-variation-settings:"opsz" 144;white-space:nowrap}
+.ass small{display:block;font:500 calc(var(--u)*.36)/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--nevoa);margin-top:calc(var(--u)*.34)}
+.ass.emp{flex-direction:column;gap:calc(var(--u)*.5);text-align:center}
+.ass.neg{color:var(--linho);--linha:var(--linho)}
+.ass.neg small{color:var(--areia)}
+
+/* ---------- capa ---------- */
+.capa .wrap{padding-top:28px;padding-bottom:40px;min-height:min(100svh,900px);display:flex;flex-direction:column}
+#conceito .wrap{padding-top:clamp(64px,8vw,104px)}
+.topo{display:flex;justify-content:space-between;align-items:center;font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--nevoa)}
+.topo .mini{display:flex;align-items:center;gap:10px}
+.topo .mini svg{width:26px;height:26px}
+.capa-grid{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:56px;padding:clamp(48px,9vh,104px) 0 64px}
+.capa h1{font-size:clamp(46px,7.6vw,112px);font-weight:300;line-height:.98;margin:26px 0 30px}
+.capa .lead{font-size:clamp(17px,1.5vw,20px);color:var(--nevoa);max-width:440px}
+.capa-arte{width:100%;overflow:visible}
+.capa-arte .traj{fill:none;stroke:var(--caramelo);stroke-width:.36;stroke-linecap:round}
+.capa-arte .m{fill:var(--linho);stroke:var(--caramelo);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.capa-arte text{font:500 1.9px var(--sans);letter-spacing:.14em;text-transform:uppercase;fill:var(--nevoa)}
+.indice{border-top:1px solid var(--fio);padding-top:28px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px 40px;list-style:none;counter-reset:i}
+.indice a{display:flex;gap:14px;align-items:baseline;text-decoration:none;font-size:15.5px;padding:4px 0;transition:color .25s}
+.indice a:hover{color:var(--bordo)}
+.indice a span{font:italic 400 15px var(--serif);color:var(--caramelo);min-width:22px}
+
+/* ---------- 01 conceito ---------- */
+.conc-top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:end}
+.conc-top .intro{padding-bottom:10px}
+.linha-tempo{position:relative;margin:clamp(64px,8vw,104px) 0 0}
+.linha-tempo svg.lt{width:100%;height:120px}
+.lt path{fill:none;stroke:var(--caramelo);stroke-width:1.6;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.lt circle{fill:var(--linho);stroke:var(--caramelo);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.lt circle.on{fill:var(--caramelo)}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;margin-top:8px}
+.tres h3{font-size:30px;margin-bottom:12px}
+.tres p{color:var(--nevoa);font-size:16px;max-width:34ch}
+.tres div:nth-child(2){padding-top:28px}
+.tres div:nth-child(3){padding-top:56px}
+.palavras{margin-top:clamp(64px,8vw,104px);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 0;font:300 clamp(26px,3.4vw,44px)/1.2 var(--serif);letter-spacing:-.02em}
+.palavras span:not(:last-child)::after{content:"·";color:var(--caramelo);margin:0 .45em}
+.palavras + .nota{margin-top:16px}
+
+/* ---------- 02 símbolo ---------- */
+.constr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;margin-top:56px}
+.grade{background:var(--areia);border-radius:18px;padding:clamp(24px,4vw,48px);position:relative}
+.grade svg{width:100%;height:auto}
+.grade .g line{stroke:rgba(43,33,28,.10);stroke-width:.15}
+.grade .g .eixo{stroke:rgba(110,36,48,.35);stroke-dasharray:.8 .8;stroke-width:.18}
+.grade .rot{font:500 2.1px var(--sans);letter-spacing:.12em;text-transform:uppercase;fill:var(--nevoa)}
+.grade .cota{stroke:var(--nevoa);stroke-width:.15}
+.lista-def{list-style:none;border-top:1px solid var(--fio)}
+.lista-def li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--fio);font-size:15.5px}
+.lista-def b{font-weight:600}
+.escuro .lista-def,.escuro .lista-def li{border-color:rgba(244,238,230,.12)}
+
+.versoes{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:clamp(64px,8vw,104px)}
+.versoes figure{border-radius:18px;display:flex;flex-direction:column;justify-content:space-between;min-height:220px;padding:24px;position:relative}
+.versoes figcaption{font-size:13px;color:var(--nevoa);margin-top:20px}
+.versoes .palco{flex:1;display:grid;place-items:center}
+.v-h{grid-column:span 4;background:#FBF8F3;box-shadow:inset 0 0 0 1px var(--fio);min-height:300px!important}
+.v-e{grid-column:span 2;background:var(--areia)}
+.v-s,.v-c,.v-b{grid-column:span 2}
+.v-s{box-shadow:inset 0 0 0 1px var(--fio)}
+.v-c{background:var(--cafe)}.v-b{background:var(--bordo)}
+.v-c figcaption,.v-b figcaption{color:var(--areia)}
+.v-s .simb{width:96px;height:96px}
+.v-c .simb,.v-b .simb{width:96px;height:96px;--linha:var(--linho)}
+.v-b{--ponto:var(--linho)}
+
+.resp-min{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:clamp(64px,8vw,104px);align-items:start}
+.respiro{border-radius:18px;box-shadow:inset 0 0 0 1px var(--fio);padding:40px;display:grid;place-items:center;background:#FBF8F3}
+.respiro .caixa{position:relative;padding:24px;outline:1px dashed rgba(110,36,48,.5)}
+.respiro .caixa .x{position:absolute;font:italic 400 14px var(--serif);color:var(--bordo)}
+.respiro .x.t{top:4px;left:50%}.respiro .x.l{left:6px;top:42%}
+.minimos{list-style:none;border-top:1px solid var(--fio);margin-bottom:16px}
+.minimos li{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--fio)}
+.minimos .am-s{display:flex;align-items:center;min-height:36px}
+.minimos li > small{font-size:13px;color:var(--nevoa);line-height:1.45}
+.minimos li > small b{display:block;color:var(--cafe);font-weight:600;font-size:14px}
+
+.erros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.erros figure{position:relative;background:#FBF8F3;box-shadow:inset 0 0 0 1px var(--fio);border-radius:14px;aspect-ratio:5/4;display:grid;place-items:center;overflow:hidden}
+.erros figure::after{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cline x1='0' y1='0' x2='100' y2='100' stroke='%236E2430' stroke-opacity='.75' stroke-width='1.4' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+.erros figcaption{position:absolute;left:14px;right:14px;bottom:12px;font-size:12.5px;line-height:1.35;color:var(--cafe)}
+.erros figcaption b{color:var(--bordo);font-weight:600}
+.erros .simb{width:72px;height:72px}
+.e-gira .simb{transform:rotate(-24deg)}
+.e-cor .simb{stroke:#22305A}.e-cor{--ponto:#D4AF37}
+.e-sombra .simb{filter:drop-shadow(3px 5px 3px rgba(0,0,0,.45))}
+.e-caixa span{display:grid;place-items:center;width:104px;height:104px;border:2px solid var(--bordo);border-radius:50%}
+.e-estica .simb{transform:scaleX(1.7)}
+.e-fonte .ass b{font-family:"Times New Roman",serif;font-weight:700;letter-spacing:.02em}
+.e-fonte .ass small{font-family:Arial,sans-serif;letter-spacing:0;text-transform:none}
+.e-foto{background:repeating-linear-gradient(115deg,#7d8a6b 0 9px,#c9a77b 9px 18px,#5b4636 18px 26px)!important}
+.e-foto .simb{--linha:var(--bordo)}
+
+.arquivos{margin-top:clamp(64px,8vw,104px);display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
+.arquivos code{font:500 13.5px/1.4 ui-monospace,Consolas,monospace;color:var(--bordo);white-space:nowrap}
+.arquivos .lista-def li{grid-template-columns:240px 1fr}
+
+/* ---------- 03 cores ---------- */
+.prop{display:flex;height:88px;border-radius:14px;overflow:hidden;margin:48px 0 10px}
+.prop div{position:relative}
+.prop-leg{display:flex;font-size:13px;color:#BFB2A6}
+.prop-leg span{padding-top:4px}
+.amostras{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:clamp(56px,7vw,88px)}
+.am{border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;min-height:200px;color:var(--cafe)}
+.am h3{font-size:30px;margin-bottom:10px}
+.am dl{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:13.5px}
+.am dt{opacity:.65}
+.am p{font-size:13.5px;margin-top:12px;opacity:.8;max-width:30ch}
+.am-linho{grid-column:span 5;grid-row:span 2;background:var(--linho);min-height:416px}
+.am-areia{grid-column:span 4;background:var(--areia)}
+.am-cara{grid-column:span 3;background:var(--caramelo);color:var(--cafe)}
+.am-bordo{grid-column:span 4;background:var(--bordo);color:var(--linho)}
+.am-cafe{grid-column:span 3;background:var(--cafe);color:var(--linho);box-shadow:inset 0 0 0 1px rgba(244,238,230,.22)}
+.am-nevoa{grid-column:span 6;background:var(--nevoa);color:var(--linho);min-height:130px}
+.am-mata{grid-column:span 6;background:var(--mata);color:var(--linho);min-height:130px}
+.contrastes{margin-top:clamp(56px,7vw,88px);display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:56px}
+.ct{list-style:none}
+.ct li{display:grid;grid-template-columns:64px 92px 1fr;gap:20px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(244,238,230,.12)}
+.ct .aa{width:64px;height:48px;border-radius:10px;display:grid;place-items:center;font:400 22px var(--serif)}
+.ct .r{font:300 28px/1 var(--serif);letter-spacing:-.02em}
+.ct small{display:block;color:#BFB2A6;font-size:13.5px}
+.ct li.nao .r{color:#BFB2A6;text-decoration:line-through;text-decoration-thickness:1px}
+
+/* ---------- 04 tipografia ---------- */
+.fontes{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:16px;margin-top:56px}
+.fonte{border-radius:18px;padding:clamp(24px,3.4vw,44px);position:relative;overflow:hidden}
+.fonte .aa{font-size:clamp(120px,15vw,210px);line-height:.8;letter-spacing:-.04em}
+.f-serif{background:var(--areia)}
+.f-serif .aa{font-family:var(--serif);font-weight:300;font-variation-settings:"opsz" 144}
+.f-serif .aa em{font-weight:300}
+.f-sans{box-shadow:inset 0 0 0 1px var(--fio)}
+.f-sans .aa{font-family:var(--sans);font-weight:500;letter-spacing:-.05em}
+.fonte h3{font-size:28px;margin:28px 0 8px}
+.fonte p{font-size:15px;color:var(--nevoa);max-width:42ch}
+.escala{margin-top:clamp(56px,7vw,88px);border-top:1px solid var(--fio)}
+.esc{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--fio)}
+.esc .meta{font-size:12.5px;color:var(--nevoa);line-height:1.45}
+.esc .meta b{display:block;font:500 15px var(--sans);color:var(--cafe)}
+.esc .s{font-family:var(--serif);font-weight:350;letter-spacing:-.025em;font-variation-settings:"opsz" 144;line-height:1.05;overflow-wrap:anywhere}
+.esc .t{font-family:var(--sans)}
+.regras-tipo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:48px}
+.regras-tipo p{font-size:15px;color:var(--nevoa)}
+.regras-tipo p+p,.principios p+p{margin-top:0}
+.regras-tipo b{display:block;color:var(--cafe);font-weight:600;margin-bottom:6px}
+
+/* ---------- 05 elementos ---------- */
+.el-linha{margin-top:56px;background:var(--linho);border-radius:18px;padding:clamp(16px,3vw,40px) 0;overflow:hidden}
+.el-linha svg{width:100%;height:auto}
+.el-linha .traj{fill:none;stroke:var(--caramelo);stroke-width:1.6;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.el-linha circle{fill:var(--linho);stroke:var(--caramelo);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.el-linha circle.on{fill:var(--caramelo)}
+.el-linha text{font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;fill:var(--nevoa)}
+.el-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:40px}
+.estados{display:flex;gap:40px;margin:8px 0 20px;flex-wrap:wrap}
+.estados div{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--nevoa)}
+.estados i{width:11px;height:11px;border-radius:50%;border:1.6px solid var(--caramelo);background:var(--linho);flex:none}
+.estados i.on{background:var(--caramelo)}
+.estados .com{font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.moldura{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(40px,6vw,88px);align-items:center;margin-top:clamp(64px,8vw,104px)}
+.arco-demo{position:relative;width:min(100%,340px);justify-self:center}
+.arco-demo::before{content:"";position:absolute;inset:-14px -14px auto auto;width:100%;height:100%;border:1px solid var(--caramelo);border-radius:999px 999px 18px 18px;opacity:.6}
+.arco-demo .arco{position:relative;aspect-ratio:3/4.15;border-radius:999px 999px 18px 18px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(43,33,28,.45);background:var(--linho)}
+.arco-demo img{width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+
+/* ---------- 06 fotografia ---------- */
+.foto-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,96px);margin-top:56px;align-items:start}
+.foto-ex{position:relative}
+.foto-ex img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:18px}
+.cortes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.cortes figure{font-size:12.5px;color:var(--nevoa)}
+.cortes img{aspect-ratio:1/1;border-radius:14px;margin-bottom:8px}
+.foto-ex figcaption{margin-top:14px;font-size:13.5px;color:var(--nevoa);display:flex;gap:10px}
+.foto-ex figcaption::before{content:"";flex:none;width:8px;height:8px;margin-top:6px;border-radius:50%;background:var(--caramelo)}
+.ensaio{list-style:none;counter-reset:e}
+.ensaio li{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--fio);font-size:16px}
+.ensaio li:first-child{border-top:1px solid var(--fio)}
+.ensaio b{font:400 21px/1.2 var(--serif);letter-spacing:-.01em}
+.evitar{margin-top:40px;padding:28px;border-radius:18px;background:var(--areia)}
+.evitar p{font-size:15px}
+
+
+/* ---------- usos corretos ---------- */
+.certos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+.certos figure{position:relative;border-radius:14px;aspect-ratio:5/4;display:grid;place-items:center;overflow:hidden}
+.certos figcaption{position:absolute;left:14px;right:14px;bottom:12px;font-size:12.5px;line-height:1.35;color:var(--cafe)}
+.certos figcaption b{color:var(--mata);font-weight:600}
+.c-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.c-foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(43,33,28,.92) 0%,rgba(43,33,28,.7) 38%,rgba(43,33,28,0) 70%)}
+.c-foto .ass{position:relative;z-index:1;align-self:end;justify-self:start;margin:0 0 42px 14px}
+.c-foto figcaption{z-index:1}
+.avs .av2.grande{width:120px;height:120px}
+
+/* ---------- 06 movimento ---------- */
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+.demos{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:56px}
+.demo{border-radius:18px;background:rgba(244,238,230,.04);box-shadow:inset 0 0 0 1px rgba(244,238,230,.1);overflow:hidden;display:flex;flex-direction:column}
+.demo figcaption{padding:18px 22px 22px;font-size:13.5px;color:#BFB2A6;line-height:1.5}
+.demo figcaption b{display:block;font:400 21px/1.2 var(--serif);color:var(--linho);letter-spacing:-.01em;margin-bottom:4px}
+.palco-d{position:relative;height:240px;overflow:hidden}
+.d-linha{grid-column:span 4}.d-entra{grid-column:span 2}.d-para{grid-column:span 2}.d-poeira{grid-column:span 4}
+.d-linha svg{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:auto}
+.d-linha .anda{fill:none;stroke:var(--caramelo);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+.d-linha .mk{fill:var(--cafe);stroke:var(--caramelo);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.d-linha .mk.on{fill:var(--caramelo)}
+.d-entra .txt{position:absolute;left:24px;right:24px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:12px}
+.d-entra .olho{color:var(--areia)}
+.d-entra .t{font:350 34px/1.05 var(--serif);letter-spacing:-.025em;font-variation-settings:"opsz" 144}
+.d-entra .p{font-size:13.5px;color:#BFB2A6}
+.d-para .palco-d{display:grid;place-items:center}
+.arco-p{position:relative;width:130px;aspect-ratio:3/4.15;border-radius:999px 999px 14px 14px}
+.arco-p::before{content:"";position:absolute;inset:-9px -9px auto auto;width:100%;height:100%;border:1px solid var(--caramelo);border-radius:inherit;opacity:.7}
+.arco-p img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 12%;border-radius:inherit}
+.d-poeira .palco-d{background:radial-gradient(60% 90% at 50% 110%,rgba(168,112,63,.32),transparent 70%)}
+.d-poeira i{position:absolute;bottom:-6px;width:var(--s);height:var(--s);border-radius:50%;background:#E6D9C8;box-shadow:0 0 6px 1px rgba(230,200,160,.55);opacity:.35;transform:translateY(-110px)}
+.d-poeira .pe-d{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+.d-poeira .pe-d .simb{width:84px;height:84px;--linha:var(--linho)}
+.tempo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;margin-top:clamp(56px,7vw,88px);align-items:end}
+.curva{display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:center}
+.curva svg{width:150px;height:150px;overflow:visible}
+.curva .eixo{fill:none;stroke:rgba(244,238,230,.25);stroke-width:.8}
+.curva .ctrl{fill:none;stroke:rgba(168,112,63,.55);stroke-width:.6;stroke-dasharray:2 2}
+.curva .cv{fill:none;stroke:var(--caramelo);stroke-width:1.8;stroke-linecap:round}
+.curva circle{fill:var(--cafe);stroke:var(--caramelo);stroke-width:.8}
+.curva code{font:500 15px ui-monospace,Consolas,monospace;color:var(--linho)}
+.curva .nota{margin:8px 0 18px}
+.trilho{position:relative;height:1px;background:rgba(244,238,230,.2)}
+.trilho span{position:absolute;left:100%;top:-5px;width:11px;height:11px;margin-left:-11px;border-radius:50%;background:var(--caramelo)}
+.regua{list-style:none}
+.regua li{position:relative;padding:12px 0 12px;border-bottom:1px solid rgba(244,238,230,.12);font-size:14px;color:#BFB2A6}
+.regua b{font:300 24px/1 var(--serif);color:var(--linho);margin-right:12px;letter-spacing:-.02em}
+.regua .bar{display:block;height:3px;width:var(--w);background:var(--caramelo);border-radius:3px;margin-bottom:10px;opacity:.85}
+.midias{margin-top:clamp(56px,7vw,88px)}
+.escuro .ensaio li{border-color:rgba(244,238,230,.12);color:#D9CDBF}
+.escuro .ensaio li:first-child{border-top-color:rgba(244,238,230,.12)}
+.ensaio.fino li{grid-template-columns:200px 1fr}
+.nunca{margin-top:24px;font-size:15px;color:#D9CDBF}
+.nunca b{color:var(--linho)}
+
+/* ---------- movimento do manual e das demos: só na tela e sem "reduzir movimento" (a classe .mov vem do script; ?movimento força para teste) ---------- */
+.fio{display:none}
+@media screen{
+  html.mov .rev{opacity:0;transform:translateY(12px);transition:opacity .6s var(--ease),transform .6s var(--ease);transition-delay:var(--rd,0ms)}
+  html.mov .rev.vis{opacity:1;transform:none}
+  html.mov .fio{display:block;position:absolute;top:0;width:1px;pointer-events:none;z-index:3}
+  html.mov .fio i{display:block;width:1px;height:100%;background:var(--caramelo);transform-origin:top;transform:scaleY(var(--p,0))}
+  html.mov .wrap::before{opacity:.22}
+  html.mov .marco{transition:background .9s var(--ease)}
+  html.mov .desenha{stroke-dasharray:1;animation:desenha 1.4s var(--ease) .2s both}
+  html.mov .desenha.d2{animation-delay:1.3s}
+  html.mov .acende{animation:acende .9s var(--ease) both}
+  html.mov .acende.a1{animation-delay:.7s}.acende.a2{animation-delay:1.1s}.acende.a3{animation-delay:2.5s}
+  html.mov .d-linha .anda{animation:anda 6s var(--ease) infinite}
+  html.mov .d-linha .mk{animation:mk 6s var(--ease) infinite}
+  html.mov .d-linha .k1{animation-delay:.35s}.d-linha .k2{animation-delay:.8s}.d-linha .k3{animation-delay:1.2s}
+  html.mov .d-entra .e1,html.mov .d-entra .e2,html.mov .d-entra .e3{animation:entra 6s var(--ease) infinite}
+  html.mov .d-entra .e2{animation-delay:.15s}.d-entra .e3{animation-delay:.3s}
+  html.mov .arco-p{animation:pa 9s ease-in-out infinite alternate}
+  html.mov .arco-p::before{animation:pb 9s ease-in-out infinite alternate}
+  html.mov .d-poeira i{animation:sobe var(--t) linear var(--d) infinite}
+  html.mov .trilho span{animation:trilho 3.2s var(--ease) infinite}
+}
+@keyframes desenha{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes acende{from{opacity:0;transform:translateY(1px)}to{opacity:1;transform:none}}
+@keyframes anda{0%{stroke-dashoffset:1;opacity:1}23%{stroke-dashoffset:0}85%{stroke-dashoffset:0;opacity:1}95%{opacity:0}100%{stroke-dashoffset:1;opacity:0}}
+@keyframes mk{0%{opacity:0}15%{opacity:1}80%{opacity:1}92%{opacity:0}100%{opacity:0}}
+@keyframes entra{0%{opacity:0;transform:translateY(12px)}10%{opacity:1;transform:none}82%{opacity:1;transform:none}92%{opacity:0}100%{opacity:0;transform:translateY(12px)}}
+@keyframes pa{from{transform:translateY(14px)}to{transform:translateY(-14px)}}
+@keyframes pb{from{transform:translate(-5px,-8px)}to{transform:translate(5px,8px)}}
+@keyframes sobe{0%{transform:translateY(0);opacity:0}15%{opacity:.45}70%{opacity:.3}100%{transform:translateY(-250px);opacity:0}}
+@keyframes trilho{0%{left:0}45%{left:100%}55%{left:100%}100%{left:0}}
+
+/* ---------- 07 voz ---------- */
+.principios{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px;margin-top:56px}
+.principios h3{font-size:26px;margin-bottom:10px}
+.principios p{font-size:15px;color:var(--nevoa)}
+.palavras-uso{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:clamp(56px,7vw,88px)}
+.pu{border-radius:18px;padding:28px}
+.pu.sim{background:var(--areia)}
+.pu.nao{box-shadow:inset 0 0 0 1px var(--fio)}
+.pu ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.pu li{padding:7px 14px;border-radius:99px;font-size:14.5px;background:var(--linho)}
+.pu.nao li{background:transparent;box-shadow:inset 0 0 0 1px rgba(110,36,48,.35);color:var(--bordo);text-decoration:line-through;text-decoration-thickness:1px}
+.exemplos{margin-top:clamp(56px,7vw,88px)}
+.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--fio)}
+.par:last-child{border-bottom:1px solid var(--fio)}
+.par > div{padding:22px 28px 22px 0}
+.par > div + div{padding-left:28px;border-left:1px solid var(--fio)}
+.par .r{font:600 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px;display:block}
+.par .errado{color:var(--nevoa)}
+.par .errado .r{color:var(--bordo)}
+.par .errado q{text-decoration:line-through;text-decoration-color:rgba(110,36,48,.55)}
+.par .certo q{font:400 21px/1.35 var(--serif);letter-spacing:-.01em}
+.par .certo .r{color:var(--mata)}
+.par q{quotes:none}
+.par small{display:block;font-size:13px;color:var(--nevoa);margin-top:8px}
+
+/* ---------- 08 aplicações ---------- */
+.ap-bloco{margin-top:clamp(56px,7vw,96px)}
+.ap-bloco:first-of-type{margin-top:56px}
+.ap-cab{display:flex;justify-content:space-between;gap:24px;align-items:baseline;margin-bottom:24px;flex-wrap:wrap}
+.ap-cab h3{font-size:32px}
+.ap-cab p{font-size:14px;color:var(--nevoa);max-width:420px}
+.mesa{background:#D8C8B4;border-radius:18px;padding:clamp(20px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,24px);align-items:center}
+.cartao{width:100%;aspect-ratio:9/5;border-radius:6px;box-shadow:0 30px 50px -30px rgba(43,33,28,.55),0 2px 4px rgba(43,33,28,.08);position:relative;overflow:hidden}
+.c-frente{background:var(--cafe);display:grid;place-items:center}
+.c-frente .ass{--u:14px}
+.c-verso{background:var(--linho);padding:18px 18px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.c-verso .nm{font:400 17px/1 var(--serif);letter-spacing:-.01em;font-variation-settings:"opsz" 144}
+.c-verso .ar{font-size:9.5px;color:var(--nevoa);margin-top:6px}
+.c-verso .ct2{font-size:9.5px;line-height:1.55;color:var(--cafe)}
+.c-verso .ct2 span{color:var(--nevoa)}
+.c-verso svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:30px}
+.c-verso .traj{fill:none;stroke:var(--caramelo);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.c-verso .mk{fill:var(--caramelo)}
+
+.duas{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,5vw,64px);align-items:start}
+.a4{background:#FFFDF9;aspect-ratio:210/297;border-radius:4px;box-shadow:0 40px 70px -40px rgba(43,33,28,.5),0 1px 3px rgba(43,33,28,.08);padding:9% 10% 7%;display:flex;flex-direction:column;position:relative;overflow:hidden;font-size:10px}
+.a4 .ass{--u:13px}
+.a4 .corpo{margin-top:12%;flex:1;font-size:clamp(7.5px,.72vw,10px);line-height:1.65;color:var(--cafe)}
+.a4 .corpo p+p{margin-top:1em}
+.a4 .barra{height:.62em;background:rgba(43,33,28,.08);border-radius:2px;margin-top:1em}
+.a4 .rod{display:flex;justify-content:space-between;gap:10px;font-size:clamp(6.5px,.6vw,8.5px);color:var(--nevoa);letter-spacing:.04em;padding-top:10px;border-top:1px solid rgba(168,112,63,.45);position:relative}
+.a4 .rod::before{content:"";position:absolute;right:0;top:-4px;width:7px;height:7px;border-radius:50%;background:var(--caramelo)}
+.janela{background:#FFFDF9;border-radius:14px;box-shadow:0 30px 60px -36px rgba(43,33,28,.45),0 0 0 1px var(--fio);overflow:hidden;font-size:14px}
+.janela .barra-j{display:flex;gap:6px;padding:12px 16px;border-bottom:1px solid var(--fio)}
+.janela .barra-j i{width:9px;height:9px;border-radius:50%;background:rgba(43,33,28,.15)}
+.janela .meta{padding:14px 24px;border-bottom:1px solid var(--fio);font-size:13px;color:var(--nevoa);line-height:1.8}
+.janela .msg{padding:22px 24px 28px;line-height:1.6}
+.assin{display:flex;gap:16px;align-items:stretch;margin-top:24px;padding-top:18px;border-top:1px solid var(--fio)}
+.assin .simb{width:44px;height:44px;flex:none}
+.assin .div{width:1px;background:rgba(168,112,63,.6)}
+.assin .nm{font:400 19px/1.1 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.01em}
+.assin .l{font-size:12.5px;color:var(--nevoa);line-height:1.6;margin-top:6px!important}
+.assin .l b{color:var(--cafe);font-weight:500}
+
+.insta{display:grid;grid-template-columns:320px minmax(0,420px) minmax(0,1fr);gap:clamp(28px,3.4vw,48px);align-items:start}
+.ig-notas{display:flex;flex-direction:column;gap:24px;padding-top:8px}
+.ig-notas p{font-size:14.5px;color:var(--nevoa)}
+.ig-notas b{display:block;font:400 20px/1.2 var(--serif);color:var(--cafe);letter-spacing:-.01em;margin-bottom:6px}
+.ig-notas p+p{margin-top:0}
+.cel{width:320px;background:#fff;border-radius:40px;padding:14px;box-shadow:0 40px 70px -40px rgba(43,33,28,.55),0 0 0 1px rgba(43,33,28,.12)}
+.tela{border-radius:28px;overflow:hidden;background:#fff;color:#111;font-size:12.5px}
+.tela .bar{padding:14px 16px 6px;font-weight:600;font-size:14px;display:flex;justify-content:space-between}
+.perfil{display:flex;align-items:center;gap:16px;padding:8px 16px}
+.av{width:78px;height:78px;border-radius:50%;overflow:hidden;flex:none;box-shadow:0 0 0 2px #fff,0 0 0 3px var(--areia)}
+.av img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:scale(1.6);transform-origin:50% 22%}
+.nums{display:flex;gap:16px;text-align:center;font-size:11.5px;color:#444}
+.nums b{display:block;font-size:14px;color:#111}
+.bio{padding:6px 16px 10px;line-height:1.45}
+.bio b{font-weight:600}
+.bio span{color:#666}
+.botoes{display:flex;gap:6px;padding:0 16px 12px}
+.botoes i{flex:1;font-style:normal;text-align:center;background:#EFEFEF;border-radius:8px;padding:6px 0;font-weight:600;font-size:12px}
+.dests{display:flex;gap:10px;padding:4px 14px 14px;overflow:hidden}
+.dests figure{width:54px;flex:none;text-align:center;font-size:10px;line-height:1.2}
+.dests .cir{width:54px;height:54px;border-radius:50%;background:var(--areia);display:grid;place-items:center;box-shadow:0 0 0 2px #fff,0 0 0 3px #ddd;margin-bottom:5px}
+.dests svg{width:30px;height:30px}
+.grade-ig{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.grade-ig div{aspect-ratio:4/5;padding:8px;font:400 10px/1.15 var(--serif);letter-spacing:-.01em;display:flex;align-items:flex-end;position:relative;overflow:hidden}
+.ic{fill:none;stroke:var(--bordo);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+.post{width:100%;max-width:440px;aspect-ratio:4/5;background:var(--linho);border-radius:6px;box-shadow:0 40px 70px -40px rgba(43,33,28,.5),0 0 0 1px var(--fio);padding:8% 8% 7%;display:flex;flex-direction:column;position:relative;overflow:hidden;container-type:inline-size}
+.post .olho{font-size:2.7cqi;margin-bottom:5cqi}
+.post .olho::before{width:7cqi}
+.post h4{font:350 9.6cqi/1.02 var(--serif);letter-spacing:-.025em;font-variation-settings:"opsz" 144}
+.post p.ap{font-size:3.6cqi;color:var(--nevoa);margin-top:5cqi;max-width:80%}
+.post svg.pl{position:absolute;left:0;right:0;bottom:17%;width:100%;height:20%}
+.post .pl path{fill:none;stroke:var(--caramelo);stroke-width:1.6;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.post .pl circle{fill:var(--linho);stroke:var(--caramelo);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.post .pl circle.on{fill:var(--caramelo)}
+.post .pe{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:2.7cqi;color:var(--nevoa);letter-spacing:.06em}
+.post .pe .ass{--u:3.6cqi}
+.post .pe .ass small{display:none}
+
+.capas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,3vw,48px);margin-top:8px;background:#fff;border-radius:18px;padding:clamp(20px,3vw,40px) clamp(16px,4vw,64px)}
+.capas figure{text-align:center;font-size:13.5px;color:#262626}
+.capas .cir{aspect-ratio:1;border-radius:50%;background:var(--areia);display:grid;place-items:center;margin-bottom:12px;box-shadow:0 0 0 3px #fff,0 0 0 4px #DBDBDB}
+.capas svg{width:56%;height:56%}
+.avs{display:flex;gap:28px;align-items:center;margin-top:28px;flex-wrap:wrap}
+.avs figure{display:flex;align-items:center;gap:14px;font-size:13.5px;color:var(--nevoa);max-width:260px}
+.avs .av2{width:84px;height:84px;border-radius:50%;flex:none;overflow:hidden;display:grid;place-items:center}
+
+/* ---------- 09 OAB ---------- */
+.oab-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);margin-top:56px}
+.regra{list-style:none}
+.regra li{padding:16px 0 16px 34px;border-bottom:1px solid var(--fio);position:relative;font-size:16px}
+.regra li:first-child{border-top:1px solid var(--fio)}
+.regra li::before{position:absolute;left:0;top:17px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:600 12px/1 var(--sans)}
+.pode li::before{content:"✓";background:var(--mata);color:var(--linho)}
+.naopode li::before{content:"✕";background:var(--bordo);color:var(--linho)}
+.regra small{display:block;color:var(--nevoa);font-size:13px;margin-top:2px}
+.oab-h{font:400 26px/1.1 var(--serif);letter-spacing:-.015em;margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.sempre{margin-top:clamp(48px,6vw,72px);background:var(--cafe);color:var(--linho);border-radius:18px;padding:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.sempre h3{font-size:30px;margin-bottom:14px}
+.sempre p{font-size:15.5px;color:#D9CDBF}
+.sempre .pend{border-left:1px solid rgba(244,238,230,.18);padding-left:40px}
+
+/* ---------- rodapé ---------- */
+.rodape .wrap{padding-top:72px;padding-bottom:56px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.rodape .ver{font-size:14px;letter-spacing:.02em;color:#BFB2A6}
+
+
+/* ---------- impressão e PDF: tudo no estado final ---------- */
+@media print{
+  @page{size:297mm 210mm;margin:0;background:#F4EEE6}
+  /* fundo da seção vai até o fim da última folha dela (páginas nomeadas) */
+  @page escuro{size:297mm 210mm;margin:0;background:#2B211C}
+  @page areia{size:297mm 210mm;margin:0;background:#E6D9C8}
+  .escuro{page:escuro}
+  .areia{page:areia}
+  html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:transparent}
+  /* a linha da trajetória em toda folha, mesmo onde a seção acaba antes */
+  .wrap::before{display:none}
+  body::after{content:"";position:fixed;left:var(--ll);top:0;height:400vh;width:1px;background:var(--caramelo);opacity:.5;z-index:5}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rev{opacity:1!important;transform:none!important}
+  .fio{display:none!important}
+  .sec{break-before:page}
+  .capa{break-before:auto}
+  body{zoom:.86}
+  .capa .wrap{min-height:240mm}
+  .wrap{padding-top:40px!important;padding-bottom:40px!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .cab,.tit,.sub,.ap-cab,.oab-h{break-after:avoid}
+  .tit,h3,.intro{break-inside:avoid}
+  figure,.am,.par,.regra li,.esc,.ensaio li, .cartao,.a4,.janela,.cartao-bloco,.cel,.post,.sempre,.demo,.mesa,.principios>div,.pu,.fonte,.grade,.ct li,.lista-def li,.tres>div,.capas,.el-linha,.arco-demo,.conc-top,.regua,.curva,.constr,.respiro,.minimos,.foto-ex img,.cortes,.evitar,.ig-notas,.avs,.arquivos,.lista-def,.certos,.contrastes,.regras-tipo,.principios,.tempo,.capas{break-inside:avoid}
+  .indice a{color:var(--cafe)}
+  .foto-grid{grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr)}
+  .a4{max-width:330px}
+  .rodape{break-before:page}
+  .el-linha{margin-top:32px;padding:10px 0}
+  .el-cols{margin-top:28px}
+  .moldura{padding-top:28px}
+  /* cartão de visita: folha própria, na largura toda (no PDF ele ficava sozinho na coluna da direita) */
+  .cartao-bloco{break-before:page;margin-left:calc(-81.818% - 64px);width:calc(181.818% + 64px)}
+  .cartao-bloco .ap-cab{margin-top:0!important}
+  .cartao-bloco .mesa{max-width:980px}
+  .rodape .wrap{min-height:244mm;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:40px}
+  .rodape .marco{display:none}
+  .rodape .ass{--u:40px!important}
+}
+
+/* ---------- celular ---------- */
+@media screen and (max-width:980px){
+  .capa-grid,.conc-top,.constr,.resp-min,.arquivos,.contrastes,.fontes,.el-cols,.moldura,.foto-grid,.duas,.insta,.oab-grid,.sempre{grid-template-columns:minmax(0,1fr)}
+  .capa-grid{gap:24px}
+  .indice{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tres{grid-template-columns:minmax(0,1fr);gap:28px}
+  .tres div:nth-child(n){padding-top:0}
+  .linha-tempo svg.lt{display:none}
+  .tres div{padding-left:22px!important;border-left:1px solid rgba(168,112,63,.5);position:relative}
+  .tres div::before{content:"";position:absolute;left:-6px;top:10px;width:11px;height:11px;border-radius:50%;background:var(--linho);border:1.6px solid var(--caramelo)}
+  .tres div:last-child::before{background:var(--caramelo)}
+  .versoes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .v-h,.v-e{grid-column:span 2}
+  .v-s,.v-c,.v-b{grid-column:span 1}
+  .v-s{grid-column:span 2}
+  .erros,.certos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .demos{grid-template-columns:minmax(0,1fr)}
+  .demo{grid-column:auto!important}
+  .tempo{grid-template-columns:minmax(0,1fr)}
+  .indice{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .insta{grid-template-columns:minmax(0,1fr)}
+  .mesa{grid-template-columns:minmax(0,1fr)}
+  .amostras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .am{grid-column:span 1!important;grid-row:auto!important;min-height:170px!important}
+  .am-linho,.am-bordo{grid-column:span 2!important}
+  .principios{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+  .regras-tipo{grid-template-columns:minmax(0,1fr);gap:20px}
+  .palavras-uso{grid-template-columns:minmax(0,1fr)}
+  .capas{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+  .capas figure{font-size:11px}
+  .cel{justify-self:center}
+  .sempre .pend{border-left:0;padding-left:0;border-top:1px solid rgba(244,238,230,.18);padding-top:28px}
+}
+@media screen and (max-width:620px){
+  body{font-size:16px}
+  .wrap{padding-top:64px;padding-bottom:64px}
+  .capa .wrap{min-height:auto;padding-top:20px}
+  .topo{font-size:11px}
+  .capa-arte text{display:none}
+  .indice{grid-template-columns:minmax(0,1fr)}
+  .lista-def li,.ensaio li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .esc{grid-template-columns:minmax(0,1fr);gap:6px}
+  .ct li{grid-template-columns:56px 76px 1fr;gap:12px}
+  .ct .aa{width:56px}
+  .principios{grid-template-columns:minmax(0,1fr)}
+  .par{grid-template-columns:minmax(0,1fr)}
+  .par > div{padding:18px 0}
+  .par > div + div{padding-left:0;border-left:0;border-top:1px dashed var(--fio)}
+  .v-h{min-height:200px!important}
+  .v-h .ass{--u:19px!important}
+  .respiro{padding:24px}
+  .respiro .ass{--u:18px!important}
+  .capas{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .cel{width:100%;max-width:320px}
+  .erros figcaption,.certos figcaption{font-size:11.5px}
+  .arquivos .lista-def li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .erros figure{aspect-ratio:3/4}
+  .d-linha .palco-d{height:170px}
+  .palco-d{height:220px}
+  .curva{grid-template-columns:100px 1fr;gap:18px}
+  .curva svg{width:100px;height:100px}
+  .ensaio.fino li{grid-template-columns:minmax(0,1fr)}
+  .erros .simb{width:56px;height:56px}
+  .e-caixa span{width:84px;height:84px}
+  .mesa{padding:24px 16px}
+}
+</style>
+<style>/* Vértice: sem palavra sozinha no fim (NUCLEO 12) */body{text-wrap:pretty}h1,h2,h3,h4,h5,figcaption,dd,dt,summary,.legenda{text-wrap:balance}</style>
+<style>/* Vértice: viúvas */@media(max-width:479px){.indice{grid-template-columns:minmax(0,1fr)!important}.amostras{grid-template-columns:minmax(0,1fr)}.amostras>*{grid-column:auto!important;grid-row:auto!important}}</style>
+</head>
+<body>
+
+<!-- desenhos reaproveitados -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="s" viewBox="0 0 64 64"><path d="M4 52 H16 V26 A16 16 0 0 1 48 26 V52"/><circle cx="56" cy="52" r="3.4" style="fill:var(--ponto,#A8703F);stroke:none"/></symbol>
+    <symbol id="i1" viewBox="0 0 64 64"><path d="M6 52 H16 V28 A16 16 0 0 1 48 28 V52"/><circle cx="32" cy="29.5" r="6"/><path d="M21 52 C21 43.5 26 39.5 32 39.5 C38 39.5 43 43.5 43 52"/><circle cx="56" cy="52" r="3.2" style="fill:#A8703F;stroke:none"/></symbol>
+    <symbol id="i2" viewBox="0 0 64 64"><path d="M6 52 H58"/><path d="M32 52 V30"/><path d="M32 41 C32 33 26.5 29 18.5 29 C18.5 37 24 41 32 41 Z"/><path d="M32 34 C32 25 38 20 46.5 20 C46.5 29 40.5 34 32 34 Z"/><circle cx="15" cy="13" r="3.6" style="fill:#A8703F;stroke:none"/></symbol>
+    <symbol id="i3" viewBox="0 0 64 64"><path d="M19.5 20 C19.5 12 25.5 7 32.5 7 C39.5 7 45 12 45 19 C45 26.5 38.5 29 35.5 32 C33.2 34.3 32.5 37 32.5 43"/><circle cx="32.5" cy="53.5" r="3.8" style="fill:#A8703F;stroke:none"/></symbol>
+    <symbol id="i4" viewBox="0 0 64 64"><path d="M6 52 H58"/><path d="M14 52 V28.5 L32 13.5 L50 28.5 V52"/><path d="M26 52 V44 A6 6 0 0 1 38 44 V52"/><circle cx="32" cy="30.5" r="3.2" style="fill:#A8703F;stroke:none"/></symbol>
+    <symbol id="i5" viewBox="0 0 64 64"><path d="M15 13 H49 A7 7 0 0 1 56 20 V36 A7 7 0 0 1 49 43 H29 L19 52 V43 H15 A7 7 0 0 1 8 36 V20 A7 7 0 0 1 15 13 Z"/><path d="M18 24 H46"/><path d="M18 32 H36"/><circle cx="43" cy="32" r="2.8" style="fill:#A8703F;stroke:none"/></symbol>
+  </defs>
+</svg>
+
+<div class="fio" aria-hidden="true"><i></i></div>
+
+<!-- ================= CAPA ================= -->
+<header class="sec capa">
+  <div class="wrap">
+    <span class="marco on" style="top:34px"></span>
+    <div class="topo">
+      <span class="mini"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg>Manual de&nbsp;marca</span>
+      <span>v1 · dez&nbsp;2026</span>
+    </div>
+
+    <div class="capa-grid">
+      <div>
+        <p class="olho">Marca pessoal ·&nbsp;advocacia</p>
+        <h1>Dezilane<br>Pioto</h1>
+        <p class="lead">Como a&nbsp;marca aparece no&nbsp;cartão, no&nbsp;e-mail, no&nbsp;site e&nbsp;no&nbsp;Instagram. Sempre do&nbsp;mesmo jeito, para ser reconhecida antes mesmo de&nbsp;ser&nbsp;lida.</p>
+      </div>
+      <svg class="capa-arte" viewBox="-58 6 124 55" aria-hidden="true">
+        <path class="traj desenha" pathLength="1" d="M-58 45 C-47 45 -41 52 -32 52 S-17 49 -11 50 S-1 52 4 52"/>
+        <g class="acende a1"><circle class="m" cx="-32" cy="52" r="1.1"/><text x="-32" y="57.4" text-anchor="middle">primeiro trabalho</text></g>
+        <g class="acende a2"><circle class="m" cx="-11" cy="50" r="1.1"/><text x="-11" y="46" text-anchor="middle">anos de contribuição</text></g>
+        <path class="simb desenha d2" pathLength="1" d="M4 52 H16 V26 A16 16 0 0 1 48 26 V52"/>
+        <g class="acende a3"><circle cx="56" cy="52" r="3.4" fill="#A8703F"/><text x="56" y="59.6" text-anchor="middle" style="fill:var(--caramelo)">o direito</text></g>
+      </svg>
+    </div>
+
+    <nav aria-label="Índice">
+      <ol class="indice">
+        <li><a href="#conceito"><span>01</span>Conceito</a></li>
+        <li><a href="#simbolo"><span>02</span>Símbolo&nbsp;e&nbsp;assinatura</a></li>
+        <li><a href="#cores"><span>03</span>Cores</a></li>
+        <li><a href="#tipografia"><span>04</span>Tipografia</a></li>
+        <li><a href="#elementos"><span>05</span>Elementos&nbsp;gráficos</a></li>
+        <li><a href="#movimento"><span>06</span>Movimento</a></li>
+        <li><a href="#fotografia"><span>07</span>Fotografia</a></li>
+        <li><a href="#voz"><span>08</span>Voz&nbsp;e&nbsp;tom</a></li>
+        <li><a href="#aplicacoes"><span>09</span>Aplicações</a></li>
+        <li><a href="#oab"><span>10</span>Conformidade&nbsp;OAB</a></li>
+      </ol>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ================= 01 CONCEITO ================= -->
+<section class="sec" id="conceito">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">01</span><p class="olho">Conceito</p></div>
+    <div class="conc-top">
+      <h2 class="tit">Previdência é&nbsp;o&nbsp;tempo de&nbsp;uma vida de&nbsp;<em>trabalho</em>.</h2>
+      <p class="intro">A&nbsp;marca nasce dessa ideia. Quem procura uma advogada previdenciária quer saber em&nbsp;que&nbsp;ponto da&nbsp;própria história está e&nbsp;o&nbsp;que&nbsp;falta para chegar ao&nbsp;direito. A&nbsp;identidade desenha essa história com&nbsp;uma&nbsp;linha.</p>
+    </div>
+
+    <div class="linha-tempo">
+      <svg class="lt" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 96 C120 96 150 60 170 60 S 420 92 500 74 S 760 30 840 40 S 960 70 1000 66"/>
+        <circle cx="170" cy="60" r="5.5"/><circle cx="500" cy="74" r="5.5"/><circle class="on" cx="840" cy="40" r="5.5"/>
+      </svg>
+      <div class="tres">
+        <div><h3>A&nbsp;linha</h3><p>É&nbsp;o&nbsp;tempo. Fina, contínua e&nbsp;de&nbsp;ponta redonda. Nunca fecha um&nbsp;laço nem se&nbsp;embaraça: o&nbsp;caminho pode ser longo, mas tem&nbsp;direção.</p></div>
+        <div><h3>Os&nbsp;marcos</h3><p>São as&nbsp;etapas: o&nbsp;primeiro trabalho, a&nbsp;carência cumprida, o&nbsp;pedido feito ao&nbsp;INSS. Pontos pequenos, vazados. O&nbsp;ponto caramelo cheio é&nbsp;o&nbsp;marco que&nbsp;importa, o&nbsp;direito&nbsp;reconhecido.</p></div>
+        <div><h3>O&nbsp;arco</h3><p>É&nbsp;a&nbsp;porta. A&nbsp;linha sobe do&nbsp;chão, faz um&nbsp;arco e&nbsp;desce, como uma entrada onde a&nbsp;pessoa é&nbsp;recebida com&nbsp;calma. O&nbsp;mesmo arco emoldura o&nbsp;retrato da&nbsp;advogada.</p></div>
+      </div>
+    </div>
+
+    <p class="palavras" aria-label="Palavras da marca"><span>Trajetória</span><span>tempo</span><span>clareza</span><span>raiz</span><span>cuidado</span><span>firmeza</span></p>
+    <p class="nota">Tom geral: firme e&nbsp;acolhedora. Explica com&nbsp;calma e&nbsp;não&nbsp;promete.</p>
+  </div>
+</section>
+
+<!-- ================= 02 SÍMBOLO ================= -->
+<section class="sec" id="simbolo">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">02</span><p class="olho">Símbolo e&nbsp;assinatura</p></div>
+    <h2 class="tit">Um&nbsp;traço só, do&nbsp;chão ao&nbsp;<em>marco</em>.</h2>
+
+    <div class="constr">
+      <figure class="grade">
+        <svg viewBox="-4 -2 76 66" aria-label="Construção do símbolo sobre grade de 64 unidades">
+          <g class="g">
+            <line x1="0" y1="0" x2="64" y2="0"/><line x1="0" y1="8" x2="64" y2="8"/><line x1="0" y1="16" x2="64" y2="16"/><line x1="0" y1="24" x2="64" y2="24"/><line x1="0" y1="32" x2="64" y2="32"/><line x1="0" y1="40" x2="64" y2="40"/><line x1="0" y1="48" x2="64" y2="48"/><line x1="0" y1="56" x2="64" y2="56"/><line x1="0" y1="64" x2="64" y2="64"/>
+            <line x1="0" y1="0" x2="0" y2="64"/><line x1="8" y1="0" x2="8" y2="64"/><line x1="16" y1="0" x2="16" y2="64"/><line x1="24" y1="0" x2="24" y2="64"/><line x1="32" y1="0" x2="32" y2="64"/><line x1="40" y1="0" x2="40" y2="64"/><line x1="48" y1="0" x2="48" y2="64"/><line x1="56" y1="0" x2="56" y2="64"/><line x1="64" y1="0" x2="64" y2="64"/>
+            <circle class="eixo" cx="32" cy="26" r="16" fill="none"/>
+            <line class="eixo" x1="32" y1="4" x2="32" y2="60"/>
+            <line class="eixo" x1="0" y1="52" x2="64" y2="52"/>
+          </g>
+          <g class="simb"><use href="#s" width="64" height="64"/></g>
+          <text class="rot" x="0" y="57.6">chão</text>
+          <text class="rot" x="35" y="7.5">arco · raio 16</text>
+          <text class="rot" x="51" y="61">marco</text>
+        </svg>
+      </figure>
+      <div>
+        <p class="intro" style="margin-bottom:28px">O&nbsp;símbolo é&nbsp;a&nbsp;linha da&nbsp;trajetória fechada em&nbsp;desenho: começa no&nbsp;chão, sobe, faz o&nbsp;arco e&nbsp;desce. O&nbsp;ponto caramelo fica um&nbsp;passo adiante, separado. É&nbsp;o&nbsp;direito que&nbsp;chega depois do&nbsp;caminho. Não depende das iniciais e&nbsp;serve para qualquer&nbsp;nome.</p>
+        <ul class="lista-def">
+          <li><b>Grade</b><span>64&nbsp;× 64&nbsp;unidades</span></li>
+          <li><b>Traço</b><span>2,4&nbsp;unidades, ponta e&nbsp;quina redondas, sempre&nbsp;Bordô</span></li>
+          <li><b>Arco</b><span>meio círculo de&nbsp;raio 16&nbsp;sobre duas pernas&nbsp;retas</span></li>
+          <li><b>Marco</b><span>círculo cheio Caramelo, raio 3,4,&nbsp;na&nbsp;linha do&nbsp;chão</span></li>
+          <li><b>Nome</b><span>Fraunces 400,&nbsp;tamanho óptico 144,&nbsp;espaçamento −0,01em</span></li>
+          <li><b>Apoio</b><span>ADVOCACIA em&nbsp;Figtree 500,&nbsp;espaçamento 0,22em,&nbsp;Névoa</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="versoes">
+      <figure class="v-h">
+        <div class="palco"><div class="ass" style="--u:clamp(22px,3vw,38px)"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div></div>
+        <figcaption>Horizontal. A&nbsp;versão principal: site, papel timbrado,&nbsp;e-mail.</figcaption>
+      </figure>
+      <figure class="v-e">
+        <div class="palco"><div class="ass emp" style="--u:22px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div></div>
+        <figcaption>Empilhada. Para espaço estreito e&nbsp;alto: cartão, capa de&nbsp;documento.</figcaption>
+      </figure>
+      <figure class="v-s">
+        <div class="palco"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg></div>
+        <figcaption>Só&nbsp;o&nbsp;símbolo. Favicon, carimbo pequeno, marca&nbsp;d'água.</figcaption>
+      </figure>
+      <figure class="v-c">
+        <div class="palco"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg></div>
+        <figcaption>Negativa sobre Café. Linha Linho, marco&nbsp;Caramelo.</figcaption>
+      </figure>
+      <figure class="v-b">
+        <div class="palco"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg></div>
+        <figcaption>Negativa sobre Bordô. Tudo em&nbsp;Linho: ali o&nbsp;Caramelo some&nbsp;(2,6:1).</figcaption>
+      </figure>
+    </div>
+
+    <div class="resp-min">
+      <div>
+        <p class="sub">Área de&nbsp;respiro</p>
+        <div class="respiro">
+          <div class="caixa"><span class="x t">x</span><span class="x l">x</span>
+            <div class="ass" style="--u:24px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div>
+          </div>
+        </div>
+        <p class="nota" style="margin-top:14px">Em&nbsp;volta da&nbsp;assinatura, deixe livre 4&nbsp;vezes o&nbsp;diâmetro do&nbsp;marco (x). Nada de&nbsp;texto, borda ou&nbsp;foto dentro dessa&nbsp;área.</p>
+      </div>
+      <div>
+        <p class="sub">Tamanho mínimo</p>
+        <ul class="minimos">
+          <li><span class="am-s"><svg class="simb" viewBox="0 0 64 64" style="width:20px;height:20px"><use href="#s"/></svg></span><small><b>Símbolo · 20&nbsp;px</b>6&nbsp;mm no&nbsp;papel</small></li>
+          <li><span class="am-s"><span class="ass" style="--u:9px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b></span></span></span><small><b>Assinatura · 120&nbsp;px</b>30&nbsp;mm no&nbsp;papel, só&nbsp;com&nbsp;o&nbsp;nome</small></li>
+          <li><span class="am-s"><span class="ass" style="--u:13.5px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></span></span><small><b>Assinatura completa · 180&nbsp;px</b>45&nbsp;mm no&nbsp;papel</small></li>
+        </ul>
+        <p class="nota">Abaixo de&nbsp;180&nbsp;px de&nbsp;largura, a&nbsp;palavra ADVOCACIA fica pequena demais para ler. Use a&nbsp;assinatura só&nbsp;com&nbsp;o&nbsp;nome.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:clamp(64px,8vw,104px)">
+      <p class="sub">Usos corretos</p>
+      <div class="certos">
+        <figure style="background:var(--linho);box-shadow:inset 0 0 0 1px var(--fio)"><div class="ass" style="--u:15px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div><figcaption><b>Sim</b> · sobre Linho, a&nbsp;versão principal.</figcaption></figure>
+        <figure style="background:var(--areia)"><div class="ass" style="--u:15px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div><figcaption><b>Sim</b> · sobre Areia, em&nbsp;bloco ou&nbsp;cartão.</figcaption></figure>
+        <figure style="background:var(--cafe)"><div class="ass neg" style="--u:15px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div><figcaption style="color:var(--areia)"><b style="color:var(--linho)">Sim</b> · negativa sobre&nbsp;Café.</figcaption></figure>
+        <figure class="c-foto"><img src="img/direcao-foto-ia.jpg" alt=""><div class="ass neg" style="--u:13px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div><figcaption style="color:var(--linho)"><b style="color:var(--linho)">Sim</b> · sobre foto, com&nbsp;véu de&nbsp;Café&nbsp;embaixo.</figcaption></figure>
+      </div>
+      <p class="sub" style="margin-top:48px">Usos errados</p>
+      <div class="erros">
+        <figure class="e-gira"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><figcaption><b>Não</b> gire nem incline.</figcaption></figure>
+        <figure class="e-cor"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><figcaption><b>Não</b> troque as&nbsp;cores. Azul-marinho e&nbsp;dourado, nunca.</figcaption></figure>
+        <figure class="e-sombra"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><figcaption><b>Não</b> aplique sombra, brilho ou&nbsp;relevo.</figcaption></figure>
+        <figure class="e-caixa"><span><svg class="simb" viewBox="0 0 64 64" style="width:56px;height:56px"><use href="#s"/></svg></span><figcaption><b>Não</b> prenda em&nbsp;círculo, caixa ou&nbsp;contorno.</figcaption></figure>
+        <figure class="e-estica"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><figcaption><b>Não</b> estique nem achate.</figcaption></figure>
+        <figure class="e-bal"><svg viewBox="0 0 120 64" style="width:130px;height:70px"><g class="simb"><use href="#s" width="64" height="64"/></g><g fill="none" stroke="#B08A3E" stroke-width="2" stroke-linecap="round"><path d="M92 14 V54 M82 54 H102 M76 20 H108"/><path d="M76 20 L70 36 H82 Z M108 20 L102 36 H114 Z"/></g></svg><figcaption><b>Não</b> junte com&nbsp;balança, martelo ou&nbsp;coluna.</figcaption></figure>
+        <figure class="e-fonte"><div class="ass" style="--u:12px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div><figcaption><b>Não</b> troque a&nbsp;fonte do&nbsp;nome.</figcaption></figure>
+        <figure class="e-foto"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><figcaption style="color:var(--linho)"><b style="color:var(--linho)">Não</b> ponha sobre fundo&nbsp;agitado.</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="arquivos">
+      <div>
+        <p class="sub">Arquivos</p>
+        <p class="nota">Todos na&nbsp;mesma pasta deste manual. Os&nbsp;arquivos com&nbsp;o&nbsp;nome usam Fraunces e&nbsp;Figtree carregadas do&nbsp;Google Fonts (licença OFL, uso comercial livre). Abertos no&nbsp;navegador, aparecem certos. Dentro de&nbsp;outro programa (Canva, Illustrator, Inkscape) ou&nbsp;como imagem num site, a&nbsp;fonte não carrega sozinha: instale as&nbsp;duas fontes e, quando o&nbsp;nome estiver definido, converta o&nbsp;texto em&nbsp;curvas.</p>
+      </div>
+      <ul class="lista-def">
+        <li><code>simbolo.svg</code><span>símbolo, Bordô e&nbsp;Caramelo, fundo transparente</span></li>
+        <li><code>assinatura-horizontal.svg</code><span>versão principal</span></li>
+        <li><code>assinatura-empilhada.svg</code><span>versão vertical</span></li>
+        <li><code>…-negativa-cafe.svg</code><span>assinatura e&nbsp;símbolo em&nbsp;Linho sobre&nbsp;Café</span></li>
+        <li><code>…-negativa-bordo.svg</code><span>assinatura e&nbsp;símbolo em&nbsp;Linho sobre&nbsp;Bordô</span></li>
+        <li><code>favicon.svg</code><span>traço mais grosso, para a&nbsp;aba do&nbsp;navegador</span></li>
+        <li><code>destaques/*.svg</code><span>5&nbsp;capas de&nbsp;destaque do&nbsp;Instagram, 1080&nbsp;×&nbsp;1920</span></li>
+        <li><code>manual.pdf</code><span>este manual para imprimir ou&nbsp;enviar, A4&nbsp;deitado</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 CORES ================= -->
+<section class="sec escuro" id="cores">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">03</span><p class="olho">Cores</p></div>
+    <h2 class="tit">Quentes e&nbsp;<em>calmas</em>, como as&nbsp;roupas&nbsp;dela.</h2>
+    <p class="intro" style="margin-top:24px">A&nbsp;paleta vem da&nbsp;alfaiataria que&nbsp;ela já veste: linho, caramelo, bordô. Nada de&nbsp;azul-marinho de&nbsp;escritório nem de&nbsp;dourado&nbsp;metálico.</p>
+
+    <div class="prop" aria-label="Proporção das cores">
+      <div style="flex:48;background:var(--linho)"></div>
+      <div style="flex:12;background:var(--areia)"></div>
+      <div style="flex:25;background:var(--cafe);box-shadow:inset 0 0 0 1px rgba(244,238,230,.22)"></div>
+      <div style="flex:10;background:var(--bordo)"></div>
+      <div style="flex:5;background:var(--caramelo)"></div>
+    </div>
+    <div class="prop-leg"><span style="flex:60">60&nbsp;· Linho e&nbsp;Areia</span><span style="flex:25">25&nbsp;· Café</span><span style="flex:10">10</span><span style="flex:5">5</span></div>
+    <p class="nota" style="margin-top:6px">Em&nbsp;cada peça, mais ou&nbsp;menos nesta medida. O&nbsp;Bordô aparece pouco (botão, símbolo, um&nbsp;título) e&nbsp;o&nbsp;Caramelo menos ainda (a linha e&nbsp;os&nbsp;marcos).</p>
+
+    <div class="amostras">
+      <div class="am am-linho"><h3>Linho</h3><dl><dt>HEX</dt><dd>#F4EEE6</dd><dt>RGB</dt><dd>244&nbsp;· 238&nbsp;· 230</dd></dl><p>Fundo principal. O&nbsp;papel de&nbsp;tudo.</p></div>
+      <div class="am am-areia"><h3>Areia</h3><dl><dt>HEX</dt><dd>#E6D9C8</dd><dt>RGB</dt><dd>230&nbsp;· 217&nbsp;· 200</dd></dl><p>Fundo de&nbsp;bloco, cartão, capa de&nbsp;destaque.</p></div>
+      <div class="am am-cara"><h3>Caramelo</h3><dl><dt>HEX</dt><dd>#A8703F</dd><dt>RGB</dt><dd>168&nbsp;· 112&nbsp;· 63</dd></dl><p>Linha, marcos, palavra em&nbsp;itálico.</p></div>
+      <div class="am am-bordo"><h3>Bordô</h3><dl><dt>HEX</dt><dd>#6E2430</dd><dt>RGB</dt><dd>110&nbsp;· 36&nbsp;· 48</dd></dl><p>Símbolo, botão, título de&nbsp;destaque.</p></div>
+      <div class="am am-cafe"><h3>Café</h3><dl><dt>HEX</dt><dd>#2B211C</dd><dt>RGB</dt><dd>43&nbsp;· 33&nbsp;· 28</dd></dl><p>Texto e&nbsp;fundo&nbsp;escuro.</p></div>
+      <div class="am am-nevoa"><h3>Névoa</h3><dl><dt>HEX</dt><dd>#6B5F57</dd><dt>RGB</dt><dd>107&nbsp;· 95&nbsp;· 87</dd></dl><p>Texto de&nbsp;apoio, legenda,&nbsp;ADVOCACIA.</p></div>
+      <div class="am am-mata"><h3><span style="white-space:nowrap">Verde-mata</span></h3><dl><dt>HEX</dt><dd>#3F4A3A</dd><dt>RGB</dt><dd>63&nbsp;· 74&nbsp;· 58</dd></dl><p>Apoio pontual: selo, detalhe de&nbsp;conteúdo.</p></div>
+    </div>
+
+    <div class="contrastes">
+      <div>
+        <p class="sub">Contraste</p>
+        <p class="nota">Medido pela regra de&nbsp;acessibilidade WCAG. Texto comum precisa de&nbsp;4,5:1; título grande e&nbsp;grafismo, de&nbsp;3:1. Muita gente do&nbsp;público dela lê pelo celular, ao&nbsp;sol, e&nbsp;com&nbsp;a&nbsp;vista&nbsp;cansada.</p>
+      </div>
+      <ul class="ct">
+        <li><span class="aa" style="background:var(--linho);color:var(--cafe)">Aa</span><span class="r">13,6:1</span><span>Café sobre Linho<small>texto de&nbsp;qualquer tamanho</small></span></li>
+        <li><span class="aa" style="background:var(--bordo);color:var(--linho)">Aa</span><span class="r">9,3:1</span><span>Linho sobre Bordô<small>botão, faixa, título</small></span></li>
+        <li><span class="aa" style="background:var(--mata);color:var(--linho)">Aa</span><span class="r">8,1:1</span><span>Linho sobre Verde-mata<small>selo, etiqueta</small></span></li>
+        <li><span class="aa" style="background:var(--linho);color:var(--nevoa)">Aa</span><span class="r">5,4:1</span><span>Névoa sobre Linho<small>legenda e&nbsp;texto de&nbsp;apoio</small></span></li>
+        <li><span class="aa" style="background:var(--linho);color:var(--caramelo)">Aa</span><span class="r">3,6:1</span><span>Caramelo sobre Linho<small>só&nbsp;linha, marco e&nbsp;itálico de&nbsp;título grande (24 px ou&nbsp;mais). Nunca texto&nbsp;pequeno</small></span></li>
+        <li class="nao"><span class="aa" style="background:var(--bordo);color:var(--caramelo)">Aa</span><span class="r">2,6:1</span><span>Caramelo sobre Bordô<small>não usar</small></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 TIPOGRAFIA ================= -->
+<section class="sec" id="tipografia">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">04</span><p class="olho">Tipografia</p></div>
+    <h2 class="tit">Duas fontes, cada uma com&nbsp;seu&nbsp;<em>papel</em>.</h2>
+
+    <div class="fontes">
+      <div class="fonte f-serif">
+        <div class="aa">A<em>a</em></div>
+        <h3>Fraunces</h3>
+        <p>Títulos e&nbsp;o&nbsp;nome. Pesos 300&nbsp;a&nbsp;400,&nbsp;tamanho óptico 144.&nbsp;Uma serifa macia, com&nbsp;itálico de&nbsp;traço caligráfico, que&nbsp;dá calor sem&nbsp;perder a&nbsp;firmeza.</p>
+      </div>
+      <div class="fonte f-sans">
+        <div class="aa">Aa</div>
+        <h3 style="font-family:var(--sans);font-weight:500;letter-spacing:-.01em">Figtree</h3>
+        <p>Texto, botões, rótulos. Pesos 400,&nbsp;500&nbsp;e&nbsp;600. Limpa e&nbsp;aberta, boa de&nbsp;ler no&nbsp;celular.</p>
+      </div>
+    </div>
+    <p class="nota" style="margin-top:14px">As&nbsp;duas são do&nbsp;Google Fonts, com&nbsp;licença OFL: uso comercial livre, inclusive em&nbsp;impresso. Se&nbsp;não carregarem, Georgia e&nbsp;a&nbsp;fonte do&nbsp;sistema seguram a&nbsp;página.</p>
+
+    <div class="escala">
+      <div class="esc"><div class="meta"><b>80</b>título da&nbsp;capa e&nbsp;da&nbsp;hero</div><div class="s" style="font-size:clamp(44px,6.4vw,80px)">O&nbsp;seu&nbsp;tempo <em>conta</em>.</div></div>
+      <div class="esc"><div class="meta"><b>64</b>título de&nbsp;seção no&nbsp;site</div><div class="s" style="font-size:clamp(38px,5vw,64px)">Cada etapa, com <em>clareza</em>.</div></div>
+      <div class="esc"><div class="meta"><b>48</b>título de&nbsp;post e&nbsp;de&nbsp;seção no&nbsp;celular</div><div class="s" style="font-size:clamp(32px,3.8vw,48px)">Do&nbsp;primeiro dia&nbsp;ao <em>direito</em>.</div></div>
+      <div class="esc"><div class="meta"><b>32</b>subtítulo</div><div class="s" style="font-size:32px">Aposentadoria rural: o&nbsp;que&nbsp;serve de&nbsp;prova</div></div>
+      <div class="esc"><div class="meta"><b>22</b>título de&nbsp;cartão, destaque</div><div class="s" style="font-size:22px">Revisão do&nbsp;benefício</div></div>
+      <div class="esc"><div class="meta"><b>17</b>texto · entrelinha&nbsp;1,6</div><div class="t" style="font-size:17px;line-height:1.6;max-width:60ch">Quem trabalhou na&nbsp;roça com&nbsp;a&nbsp;família pode ter direito à&nbsp;aposentadoria, mesmo sem&nbsp;ter pago o&nbsp;INSS. O&nbsp;que&nbsp;conta é&nbsp;provar esse&nbsp;tempo.</div></div>
+      <div class="esc"><div class="meta"><b>15</b>botão, menu, legenda&nbsp;longa</div><div class="t" style="font-size:15px;font-weight:600">Agendar uma conversa</div></div>
+      <div class="esc"><div class="meta"><b>12</b>rótulo (olho) · 600&nbsp;·&nbsp;0,24em</div><div><span class="olho">Aposentadoria rural</span></div></div>
+    </div>
+
+    <div class="regras-tipo">
+      <p><b>Uma palavra em&nbsp;itálico por&nbsp;título.</b>Em&nbsp;Caramelo, na&nbsp;palavra que&nbsp;carrega o&nbsp;sentido. Duas já viram&nbsp;enfeite.</p>
+      <p><b>Títulos fechados.</b>Espaçamento −0,025em e&nbsp;entrelinha curta. Fraunces nunca em&nbsp;caixa&nbsp;alta.</p>
+      <p><b>No&nbsp;celular, um&nbsp;degrau abaixo.</b>O&nbsp;título de&nbsp;64&nbsp;vira 48,&nbsp;o&nbsp;de&nbsp;48&nbsp;vira 32.&nbsp;O&nbsp;texto fica em&nbsp;16&nbsp;ou&nbsp;17.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 ELEMENTOS ================= -->
+<section class="sec areia" id="elementos">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">05</span><p class="olho">Elementos gráficos</p></div>
+    <h2 class="tit">A&nbsp;linha, os&nbsp;marcos e&nbsp;o&nbsp;<em>arco</em>.</h2>
+
+    <div class="el-linha">
+      <svg viewBox="0 0 1000 200" aria-label="Exemplo da linha da trajetória com marcos">
+        <path class="traj" d="M-10 170 C 110 168, 150 130, 230 136 S 420 176, 520 120 S 640 40, 760 46 S 930 92, 1010 80"/>
+        <circle cx="230" cy="136" r="6"/><text x="230" y="168" text-anchor="middle">primeiro trabalho</text>
+        <circle cx="520" cy="120" r="6"/><text x="538" y="144" text-anchor="start">anos de contribuição</text>
+        <circle class="on" cx="760" cy="46" r="6"/><text x="760" y="24" text-anchor="middle" style="fill:var(--caramelo)">o direito reconhecido</text>
+      </svg>
+    </div>
+
+    <div class="el-cols">
+      <div>
+        <p class="sub">A&nbsp;linha</p>
+        <ul class="lista-def">
+          <li><b>Traço</b><span>1,6&nbsp;px, Caramelo, ponta redonda. No&nbsp;impresso, 0,4&nbsp;mm.</span></li>
+          <li><b>Caminho</b><span>Entra por&nbsp;uma borda e&nbsp;sai por&nbsp;outra. Curva suave, sem&nbsp;laço e&nbsp;sem&nbsp;ângulo.</span></li>
+          <li><b>Lugar</b><span>Passa por&nbsp;trás ou&nbsp;ao&nbsp;lado do&nbsp;texto, nunca por&nbsp;cima de&nbsp;letra.</span></li>
+          <li><b>Quantidade</b><span>Uma linha por&nbsp;peça.</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="sub">Os&nbsp;marcos</p>
+        <div class="estados">
+          <div><i></i>a&nbsp;caminho</div>
+          <div><i class="on"></i>marco atingido</div>
+          <div><i></i><span class="com">com&nbsp;rótulo</span></div>
+        </div>
+        <p class="nota">Círculo de&nbsp;10&nbsp;px com&nbsp;borda Caramelo de&nbsp;1,6&nbsp;px e&nbsp;miolo da&nbsp;cor do&nbsp;fundo. Cheio, só&nbsp;o&nbsp;último marco de&nbsp;cada peça. Rótulo em&nbsp;Figtree 500,&nbsp;12&nbsp;px, maiúsculas, Névoa. No&nbsp;máximo três marcos por&nbsp;linha.</p>
+      </div>
+    </div>
+
+    <div class="moldura">
+      <div class="arco-demo"><div class="arco"><img src="img/direcao-foto-ia.jpg" alt="Retrato ilustrativo gerado por IA, dentro da moldura em arco" width="1000" height="1383"></div></div>
+      <div>
+        <p class="sub">O&nbsp;arco como&nbsp;moldura</p>
+        <p class="intro" style="color:var(--cafe)">O&nbsp;retrato dela entra sempre no&nbsp;arco: a&nbsp;mesma porta do&nbsp;símbolo, agora grande. Atrás, um&nbsp;contorno fino de&nbsp;Caramelo, deslocado, lembra a&nbsp;linha.</p>
+        <ul class="lista-def" style="margin-top:24px">
+          <li><b>Cantos</b><span>999&nbsp;px em&nbsp;cima, 18&nbsp;px&nbsp;embaixo</span></li>
+          <li><b>Proporção</b><span>3&nbsp;: 4,15&nbsp;(retrato vertical)</span></li>
+          <li><b>Contorno</b><span>1&nbsp;px Caramelo, 60%, deslocado 14&nbsp;px para cima e&nbsp;para a&nbsp;direita</span></li>
+          <li><b>Sombra</b><span>a&nbsp;única da&nbsp;marca: 0&nbsp;40&nbsp;80&nbsp;−40, Café a&nbsp;45%</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= 06 MOVIMENTO ================= -->
+<section class="sec escuro" id="movimento">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">06</span><p class="olho">Movimento da&nbsp;marca</p></div>
+    <h2 class="tit">Devagar, como quem&nbsp;<em>explica</em>.</h2>
+    <p class="intro" style="margin-top:24px">O&nbsp;movimento conta a&nbsp;mesma história do&nbsp;desenho: a&nbsp;linha avança, os&nbsp;marcos acendem, o&nbsp;texto chega sem&nbsp;pressa. Nada pisca, nada salta, nada&nbsp;gira.</p>
+
+    <div class="demos">
+      <figure class="demo d-linha">
+        <div class="palco-d">
+          <svg viewBox="0 0 600 180" aria-hidden="true">
+            <path class="anda" pathLength="1" d="M-10 150 C 80 150, 120 112, 180 118 S 300 160, 360 104 S 450 38, 520 44 S 590 70, 610 66"/>
+            <circle class="mk k1" cx="180" cy="118" r="6"/><circle class="mk k2" cx="360" cy="104" r="6"/><circle class="mk k3 on" cx="520" cy="44" r="6"/>
+          </svg>
+        </div>
+        <figcaption><b>A&nbsp;linha que&nbsp;se&nbsp;desenha</b>1400&nbsp;ms. Os&nbsp;marcos acendem quando ela passa, um&nbsp;depois do&nbsp;outro.</figcaption>
+      </figure>
+      <figure class="demo d-entra">
+        <div class="palco-d">
+          <div class="txt">
+            <span class="olho e1">Aposentadoria rural</span>
+            <span class="t e2">O&nbsp;seu&nbsp;tempo <em>conta</em>.</span>
+            <span class="p e3">Entrada de&nbsp;12&nbsp;px, uma linha depois da&nbsp;outra.</span>
+          </div>
+        </div>
+        <figcaption><b>Entradas suaves</b>600&nbsp;ms, subindo 12&nbsp;px, com&nbsp;150&nbsp;ms entre um&nbsp;elemento e&nbsp;o&nbsp;próximo.</figcaption>
+      </figure>
+      <figure class="demo d-para">
+        <div class="palco-d">
+          <div class="arco-p"><img src="img/direcao-foto-ia.jpg" alt=""></div>
+        </div>
+        <figcaption><b>Parallax leve</b>A&nbsp;foto e&nbsp;o&nbsp;contorno andam em&nbsp;sentidos opostos, no&nbsp;máximo 40&nbsp;px no&nbsp;percurso&nbsp;todo.</figcaption>
+      </figure>
+      <figure class="demo d-poeira">
+        <div class="palco-d">
+          <span class="brilho"></span>
+          <i style="left:8%;--d:0s;--t:11s;--s:2px"></i><i style="left:15%;--d:-4s;--t:13s;--s:1px"></i><i style="left:23%;--d:-7s;--t:10s;--s:3px"></i><i style="left:31%;--d:-2s;--t:14s;--s:1.5px"></i><i style="left:38%;--d:-9s;--t:12s;--s:2px"></i><i style="left:46%;--d:-5s;--t:11s;--s:1px"></i><i style="left:53%;--d:-1s;--t:13s;--s:2.5px"></i><i style="left:61%;--d:-8s;--t:10s;--s:1.5px"></i><i style="left:68%;--d:-3s;--t:12s;--s:2px"></i><i style="left:76%;--d:-10s;--t:14s;--s:1px"></i><i style="left:83%;--d:-6s;--t:11s;--s:3px"></i><i style="left:91%;--d:-2.5s;--t:13s;--s:1.5px"></i><i style="left:27%;--d:-11s;--t:15s;--s:1px"></i><i style="left:72%;--d:-12s;--t:15s;--s:1px"></i>
+          <span class="pe-d"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg></span>
+        </div>
+        <figcaption><b>Poeira de&nbsp;luz</b>Partículas de&nbsp;1&nbsp;a&nbsp;3&nbsp;px, quentes, subindo devagar (10 a&nbsp;15&nbsp;s). Só&nbsp;em&nbsp;fundo escuro, atrás de&nbsp;tudo.</figcaption>
+      </figure>
+    </div>
+
+    <div class="tempo">
+      <div>
+        <p class="sub">Curva e&nbsp;tempo</p>
+        <div class="curva">
+          <svg viewBox="-6 -6 112 112" aria-label="Curva de aceleração cubic-bezier(.2,.7,.2,1)"><path d="M0 100 H100 M0 100 V0" class="eixo"/><path d="M0 100 L20 30 M100 0 L20 0" class="ctrl"/><path d="M0 100 C20 30 20 0 100 0" class="cv"/><circle cx="20" cy="30" r="2.6"/><circle cx="20" cy="0" r="2.6"/></svg>
+          <div><code>cubic-bezier(.2, .7, .2,&nbsp;1)</code><p class="nota">Sai rápido e&nbsp;chega devagar, como quem pousa o&nbsp;objeto na&nbsp;mesa. A&nbsp;mesma curva em&nbsp;tudo: site, post e&nbsp;vídeo.</p><div class="trilho"><span></span></div></div>
+        </div>
+      </div>
+      <ul class="regua">
+        <li><span class="bar" style="--w:43%"></span><b>600&nbsp;ms</b>texto, foto, cartão&nbsp;entrando</li>
+        <li><span class="bar" style="--w:64%"></span><b>900&nbsp;ms</b>cada marco acendendo, 200&nbsp;ms entre um&nbsp;e&nbsp;outro</li>
+        <li><span class="bar" style="--w:100%"></span><b>1400&nbsp;ms</b>a&nbsp;linha e&nbsp;o&nbsp;símbolo se&nbsp;desenhando</li>
+      </ul>
+    </div>
+
+    <div class="midias">
+      <p class="sub">Em&nbsp;cada mídia</p>
+      <ol class="ensaio fino">
+        <li><b>Site</b><span>A&nbsp;hero fica presa ao&nbsp;rolar: a&nbsp;linha se&nbsp;desenha, os&nbsp;marcos acendem e&nbsp;o&nbsp;título troca em&nbsp;três tempos. No&nbsp;resto da&nbsp;página, só&nbsp;entradas de&nbsp;12&nbsp;px e&nbsp;a&nbsp;linha fina na&nbsp;lateral. Menu, formulário, perguntas frequentes e&nbsp;texto longo ficam&nbsp;parados.</span></li>
+        <li><b>Post animado</b><span>De&nbsp;4&nbsp;a&nbsp;6&nbsp;s, em&nbsp;loop limpo. A&nbsp;linha se&nbsp;desenha em&nbsp;1,4&nbsp;s, os&nbsp;marcos acendem, o&nbsp;título entra em&nbsp;600&nbsp;ms e&nbsp;fica parado pelo menos 3&nbsp;s para dar tempo de&nbsp;ler. Poeira de&nbsp;luz só&nbsp;em&nbsp;fundo Café ou&nbsp;Bordô.</span></li>
+        <li><b>Reel</b><span>Abre com&nbsp;a&nbsp;linha atravessando a&nbsp;tela até o&nbsp;título. Legenda entra com&nbsp;12&nbsp;px e&nbsp;600&nbsp;ms, uma frase por&nbsp;vez. Troca de&nbsp;cena por&nbsp;corte seco ou&nbsp;fusão de&nbsp;600&nbsp;ms. Fecha com&nbsp;o&nbsp;símbolo se&nbsp;desenhando, o&nbsp;nome e&nbsp;a&nbsp;OAB.</span></li>
+        <li><b>Movimento reduzido</b><span>Quem ativa "reduzir movimento" no&nbsp;celular ou&nbsp;no&nbsp;computador vê tudo no&nbsp;estado final: linha inteira, marcos acesos, sem&nbsp;parallax e&nbsp;sem&nbsp;poeira. Este manual já faz isso. No&nbsp;vídeo, que&nbsp;não sabe da&nbsp;configuração da&nbsp;pessoa: nada de&nbsp;flash ou&nbsp;tremor, e&nbsp;legenda parada por&nbsp;no&nbsp;mínimo 2&nbsp;s.</span></li>
+      </ol>
+      <p class="nunca"><b>Nunca:</b> piscar, quicar, girar, zoom rápido, texto letra por&nbsp;letra, máquina de&nbsp;escrever, página virando, brilho passando sobre o&nbsp;logo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 FOTOGRAFIA ================= -->
+<section class="sec" id="fotografia">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">07</span><p class="olho">Fotografia</p></div>
+    <h2 class="tit">Luz de&nbsp;janela, parede quente e&nbsp;um&nbsp;sorriso <em>aberto</em>.</h2>
+
+    <div class="foto-grid">
+      <figure class="foto-ex">
+        <img src="img/direcao-foto-ia.jpg" alt="Advogada de blazer caramelo e blusa branca diante de parede bege, sorrindo" width="1000" height="1383">
+        <figcaption>Imagem ilustrativa gerada por&nbsp;IA. Serve só&nbsp;como direção para o&nbsp;ensaio. Não é&nbsp;foto dela e&nbsp;não pode ser publicada como se&nbsp;fosse.</figcaption>
+        <div class="cortes">
+          <figure><img src="img/direcao-foto-ia.jpg" alt="" style="object-position:50% 22%;transform:none;object-fit:cover;width:100%;height:auto"><span>Recorte de&nbsp;rosto: avatar e&nbsp;"sobre&nbsp;mim".</span></figure>
+          <figure><img src="img/direcao-foto-ia.jpg" alt="" style="object-position:50% 96%;object-fit:cover;width:100%;height:auto"><span>Recorte de&nbsp;detalhe: mãos, para fundo de&nbsp;post.</span></figure>
+        </div>
+      </figure>
+      <div>
+        <p class="intro" style="margin-bottom:32px">O&nbsp;rosto dela é&nbsp;o&nbsp;centro da&nbsp;marca. As&nbsp;fotos precisam parecer o&nbsp;que&nbsp;são: uma advogada próxima, no&nbsp;dia a&nbsp;dia de&nbsp;trabalho. Nada de&nbsp;pose de&nbsp;capa de&nbsp;revista.</p>
+        <ol class="ensaio">
+          <li><b>Roupa</b><span>Blazer caramelo com&nbsp;blusa branca, como na&nbsp;referência. Para variar: blazer branco, rosa-claro ou&nbsp;bordô. Sem&nbsp;estampa.</span></li>
+          <li><b>Cenário</b><span>Parede lisa em&nbsp;tom quente (bege, areia). Um&nbsp;canto do&nbsp;escritório com&nbsp;plantas, se&nbsp;houver.</span></li>
+          <li><b>Luz</b><span>Natural, de&nbsp;janela, vinda de&nbsp;lado. Nada de&nbsp;flash&nbsp;direto.</span></li>
+          <li><b>Expressão</b><span>Sorriso aberto e&nbsp;olhar firme para a&nbsp;câmera. Algumas fotos olhando para o&nbsp;lado, como quem&nbsp;conversa.</span></li>
+          <li><b>Enquadre</b><span>Retrato vertical 3:4 para o&nbsp;arco do&nbsp;site. Meio corpo horizontal, com&nbsp;espaço livre para texto. Detalhes: mãos com&nbsp;documentos, carteira de&nbsp;trabalho,&nbsp;caneta.</span></li>
+          <li><b>Tratamento</b><span>Quente, pouco contraste. Sem&nbsp;filtro de&nbsp;beleza e&nbsp;sem&nbsp;alisar a&nbsp;pele.</span></li>
+        </ol>
+        <div class="evitar">
+          <p class="sub" style="color:var(--bordo);margin-bottom:12px">Evitar</p>
+          <p>Estante de&nbsp;livros jurídicos como cenário, balança e&nbsp;martelo, braços cruzados de&nbsp;pose, fundo azul, foto de&nbsp;banco de&nbsp;imagem, foto de&nbsp;lazer (praia, festa) no&nbsp;perfil&nbsp;profissional.</p>
+        </div>
+        <p class="nota" style="margin-top:20px">Imagem gerada ou&nbsp;editada por&nbsp;IA de&nbsp;uma pessoa real só&nbsp;vai ao&nbsp;ar com&nbsp;a&nbsp;aprovação dela e&nbsp;com&nbsp;aviso, para não enganar quem vê (OAB, Provimento 205/2021, art. 3º,&nbsp;II).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 VOZ ================= -->
+<section class="sec" id="voz" style="border-top:1px solid var(--fio)">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">08</span><p class="olho">Voz e&nbsp;tom</p></div>
+    <h2 class="tit">Explica com&nbsp;calma. Não&nbsp;<em>promete</em>.</h2>
+
+    <div class="principios">
+      <div><h3>Frase curta</h3><p>Uma ideia por&nbsp;frase. Se&nbsp;precisar de&nbsp;vírgula demais, vira&nbsp;duas.</p></div>
+      <div><h3>Sempre "você"</h3><p>Fala com&nbsp;uma pessoa, não com&nbsp;"o segurado" nem com&nbsp;"os&nbsp;senhores".</p></div>
+      <div><h3>Pela vida&nbsp;real</h3><p>O&nbsp;direito explicado pelo que&nbsp;a&nbsp;pessoa viveu: a&nbsp;roça, a&nbsp;carteira assinada, o&nbsp;filho que&nbsp;nasceu.</p></div>
+      <div><h3>Informa, não&nbsp;vende</h3><p>O&nbsp;post ensina algo útil. O&nbsp;convite para conversar vem no&nbsp;fim,&nbsp;discreto.</p></div>
+    </div>
+
+    <div class="palavras-uso">
+      <div class="pu sim">
+        <p class="sub" style="color:var(--mata)">Usa</p>
+        <ul><li>você</li><li>o&nbsp;seu&nbsp;tempo</li><li>conversa</li><li>explicar</li><li>documentos</li><li>passo a&nbsp;passo</li><li>atua em</li><li>pode ter direito</li><li>depende do&nbsp;caso</li><li>agendar</li></ul>
+      </div>
+      <div class="pu nao">
+        <p class="sub" style="color:var(--bordo)">Não usa</p>
+        <ul><li>especialista</li><li>a&nbsp;melhor</li><li>referência</li><li>garantido</li><li>contrate</li><li>grátis</li><li>causa ganha</li><li>imperdível</li><li>outrossim</li><li>data venia</li></ul>
+        <p class="nota" style="margin-top:14px">"Especialista" só&nbsp;quando ela tiver o&nbsp;título concluído e&nbsp;puder&nbsp;comprovar.</p>
+      </div>
+    </div>
+
+    <div class="exemplos">
+      <p class="sub">Certo e&nbsp;errado</p>
+      <div class="par">
+        <div class="errado"><span class="r">Não</span><q>Especialista em&nbsp;aposentadoria rural. Garanta já o&nbsp;seu&nbsp;benefício!</q></div>
+        <div class="certo"><span class="r">Sim</span><q>Atuo com&nbsp;aposentadoria rural. Aqui eu explico o&nbsp;que&nbsp;serve de&nbsp;prova do&nbsp;tempo na&nbsp;roça.</q><small>Sem&nbsp;título que&nbsp;ela não tem, sem&nbsp;promessa.</small></div>
+      </div>
+      <div class="par">
+        <div class="errado"><span class="r">Não</span><q>Consulta grátis! Chama no&nbsp;direct e&nbsp;resolva seu&nbsp;problema com&nbsp;o&nbsp;INSS.</q></div>
+        <div class="certo"><span class="r">Sim</span><q>Ficou com&nbsp;dúvida sobre o&nbsp;seu&nbsp;caso? Agende uma&nbsp;conversa.</q><small>Sem&nbsp;preço nem gratuidade (art. 3º,&nbsp;I).</small></div>
+      </div>
+      <div class="par">
+        <div class="errado"><span class="r">Não</span><q>Mais uma vitória! Cliente aposentado em&nbsp;30&nbsp;dias.</q></div>
+        <div class="certo"><span class="r">Sim</span><q>O&nbsp;prazo de&nbsp;resposta do&nbsp;INSS muda conforme o&nbsp;pedido. Neste post, o&nbsp;que&nbsp;esperar de&nbsp;cada&nbsp;um.</q><small>Sem&nbsp;caso de&nbsp;cliente nem resultado (art. 4º,&nbsp;§2º).</small></div>
+      </div>
+      <div class="par">
+        <div class="errado"><span class="r">Não</span><q>Outrossim, cumpre salientar que&nbsp;o&nbsp;segurado especial faz jus ao&nbsp;benefício.</q></div>
+        <div class="certo"><span class="r">Sim</span><q>Quem trabalhou na&nbsp;roça com&nbsp;a&nbsp;família pode ter direito à&nbsp;aposentadoria, mesmo sem&nbsp;ter pago o&nbsp;INSS.</q><small>Sem&nbsp;juridiquês.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 APLICAÇÕES ================= -->
+<section class="sec areia" id="aplicacoes">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">09</span><p class="olho">Aplicações</p></div>
+    <h2 class="tit">A&nbsp;marca no&nbsp;<em>dia a&nbsp;dia</em>.</h2>
+
+    
+    <div class="ap-bloco duas" style="margin-top:56px">
+      <div>
+        <div class="ap-cab"><h3>Papel timbrado</h3><p>A4. Assinatura no&nbsp;alto, contatos no&nbsp;pé.</p></div>
+        <div class="a4">
+          <div class="ass"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div>
+          <div class="corpo">
+            <p>Prezada senhora,</p>
+            <p>Conforme conversamos, segue a&nbsp;lista de&nbsp;documentos para o&nbsp;pedido de&nbsp;aposentadoria por&nbsp;idade rural. Os&nbsp;papéis que&nbsp;comprovam o&nbsp;trabalho no&nbsp;campo podem ser de&nbsp;anos diferentes e&nbsp;em&nbsp;nome de&nbsp;pessoas da&nbsp;família.</p>
+            <div class="barra" style="width:100%"></div><div class="barra" style="width:94%"></div><div class="barra" style="width:97%"></div><div class="barra" style="width:62%"></div>
+            <div class="barra" style="width:100%;margin-top:2em"></div><div class="barra" style="width:88%"></div><div class="barra" style="width:45%"></div>
+          </div>
+          <div class="rod"><span>Advocacia previdenciária e&nbsp;constitucional</span><span>Atendimento presencial e&nbsp;online</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="ap-cab"><h3>Assinatura de&nbsp;e-mail</h3><p>Em&nbsp;texto, não em&nbsp;imagem: carrega rápido e&nbsp;não cai no&nbsp;spam.</p></div>
+        <div class="janela">
+          <div class="barra-j"><i></i><i></i><i></i></div>
+          <div class="meta">Assunto: Documentos para o&nbsp;pedido</div>
+          <div class="msg">
+            <p>Olá, tudo bem?</p>
+            <p>Segue em&nbsp;anexo a&nbsp;lista de&nbsp;documentos que&nbsp;combinamos. Se&nbsp;faltar algum, me avise e&nbsp;a&nbsp;gente vê juntos o&nbsp;que&nbsp;pode&nbsp;substituir.</p>
+            <div class="assin">
+              <svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg>
+              <span class="div"></span>
+              <div><p class="nm">Dezilane Pioto</p><p class="l">Advocacia previdenciária e&nbsp;constitucional<br>Atendimento presencial e&nbsp;online</p></div>
+            </div>
+          </div>
+        </div>
+        <p class="nota" style="margin-top:18px">Sem&nbsp;frase de&nbsp;efeito, sem&nbsp;selo e&nbsp;sem&nbsp;banner. Nome, OAB e&nbsp;contato&nbsp;bastam.</p>
+        <div class="cartao-bloco">
+        <div class="ap-cab" style="margin-top:clamp(40px,5vw,64px)"><h3>Cartão de&nbsp;visita</h3><p>90&nbsp;× 50&nbsp;mm, papel fosco de&nbsp;300&nbsp;g ou&nbsp;mais. Frente em&nbsp;Café, verso em&nbsp;Linho. Aqui, quase em&nbsp;tamanho&nbsp;real.</p></div>
+        <div class="mesa">
+        <div class="cartao c-frente"><div class="ass emp neg"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div></div>
+        <div class="cartao c-verso">
+          <div><p class="nm">Dezilane Pioto</p><p class="ar">Advocacia previdenciária e&nbsp;constitucional</p></div>
+          <p class="ct2">Atendimento presencial e&nbsp;online</p>
+          <svg viewBox="0 0 380 40" preserveAspectRatio="none" aria-hidden="true"><path class="traj" d="M0 34 C80 34 120 22 190 26 S320 34 380 18"/><circle class="mk" cx="352" cy="24.5" r="2.6"/></svg>
+        </div>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ap-bloco">
+      <div class="ap-cab"><h3>Instagram</h3><p>Perfil, capas de&nbsp;destaque e&nbsp;post-modelo. O&nbsp;avatar é&nbsp;o&nbsp;retrato dela; o&nbsp;símbolo fica de&nbsp;reserva.</p></div>
+      <div class="insta">
+        <div class="cel">
+          <div class="tela">
+            <div class="bar"><span>Instagram</span><span>···</span></div>
+            <div class="perfil">
+              <div class="av"><img src="img/direcao-foto-ia.jpg" alt="Avatar ilustrativo gerado por IA"></div>
+              <div class="nums"><div><b>9</b>posts</div></div>
+            </div>
+            <div class="bio"><b>Dezilane Pioto</b><br><span>Advogada</span><br>Previdenciário e&nbsp;constitucional<br>Aposentadoria, revisão e&nbsp;benefícios do&nbsp;INSS, explicados com&nbsp;calma.<br>Presencial e&nbsp;online</div>
+            <div class="botoes"><i>Seguir</i><i>Mensagem</i><i>Contato</i></div>
+            <div class="dests">
+              <figure><div class="cir"><svg class="ic"><use href="#i1"/></svg></div>Sobre mim</figure>
+              <figure><div class="cir"><svg class="ic"><use href="#i2"/></svg></div>Apos. rural</figure>
+              <figure><div class="cir"><svg class="ic"><use href="#i3"/></svg></div>INSS</figure>
+              <figure><div class="cir"><svg class="ic"><use href="#i4"/></svg></div>BPC/LOAS</figure>
+              <figure><div class="cir"><svg class="ic"><use href="#i5"/></svg></div>Atendim.</figure>
+            </div>
+            <div class="grade-ig">
+              <div style="background:var(--linho)"><span>Trabalhou na&nbsp;roça? Esse tempo&nbsp;pode <em>contar</em>.</span></div>
+              <div style="background:var(--cafe);color:var(--linho)">BPC/LOAS: quem pode&nbsp;pedir</div>
+              <div style="background:var(--areia)">O&nbsp;que&nbsp;é&nbsp;carência no&nbsp;INSS</div>
+              <div style="background:var(--areia)">Documentos da&nbsp;aposentadoria&nbsp;rural</div>
+              <div style="background:var(--linho)">Revisão: quando vale olhar de&nbsp;novo</div>
+              <div style="background:var(--bordo);color:var(--linho)">Sobre mim</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <article class="post" aria-label="Post-modelo, capa de carrossel 1080 × 1350">
+            <p class="olho">Aposentadoria rural</p>
+            <h4>Trabalhou na&nbsp;roça sem&nbsp;carteira assinada? Esse tempo pode&nbsp;<em>contar</em>.</h4>
+            <p class="ap">O&nbsp;que&nbsp;serve de&nbsp;prova, em&nbsp;5&nbsp;passos.</p>
+            <svg class="pl" viewBox="0 0 400 80" preserveAspectRatio="none" aria-hidden="true"><path d="M-5 70 C60 70 90 44 140 48 S250 74 300 40 S370 20 405 26"/><circle cx="140" cy="48" r="4"/><circle cx="300" cy="40" r="4"/><circle class="on" cx="372" cy="23.5" r="4"/></svg>
+            <div class="pe"><div class="ass"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b></span></div><span>1/6</span></div>
+          </article>
+          <p class="nota" style="margin-top:16px">Post-modelo: capa de&nbsp;carrossel, 1080&nbsp;×&nbsp;1350.</p>
+        </div>
+        <div class="ig-notas">
+          <p><b>Capa do&nbsp;carrossel</b>Olho com&nbsp;o&nbsp;tema, título com&nbsp;uma palavra em&nbsp;itálico, a&nbsp;linha por&nbsp;baixo e&nbsp;o&nbsp;nome com&nbsp;a&nbsp;OAB no&nbsp;pé. As&nbsp;telas seguintes repetem o&nbsp;pé e&nbsp;trocam o&nbsp;título por&nbsp;texto.</p>
+          <p><b>Bio</b>Quatro linhas: área, OAB, o&nbsp;que&nbsp;ela explica no&nbsp;perfil, cidade e&nbsp;forma de&nbsp;atendimento. Sem "especialista", sem&nbsp;preço, sem&nbsp;"chame&nbsp;já".</p>
+          <p><b>Grade</b>Alternar fundos Linho, Areia e&nbsp;Café. A&nbsp;cada três posts, um&nbsp;com&nbsp;o&nbsp;rosto dela. Bordô só&nbsp;de&nbsp;vez em&nbsp;quando, para&nbsp;marcar.</p>
+        </div>
+      </div>
+
+      <p class="sub" style="margin-top:clamp(48px,6vw,72px)">Capas de&nbsp;destaque</p>
+      <div class="capas">
+        <figure><div class="cir"><svg class="ic"><use href="#i1"/></svg></div>Sobre mim</figure>
+        <figure><div class="cir"><svg class="ic"><use href="#i2"/></svg></div>Aposentadoria&nbsp;rural</figure>
+        <figure><div class="cir"><svg class="ic"><use href="#i3"/></svg></div>INSS: dúvidas</figure>
+        <figure><div class="cir"><svg class="ic"><use href="#i4"/></svg></div>BPC/LOAS</figure>
+        <figure><div class="cir"><svg class="ic"><use href="#i5"/></svg></div>Atendimento</figure>
+      </div>
+      <p class="nota" style="margin-top:16px">Ícones de&nbsp;linha no&nbsp;traço do&nbsp;símbolo, cada um&nbsp;com&nbsp;o&nbsp;seu&nbsp;marco Caramelo. Nos arquivos, fundo Areia e&nbsp;ícone dentro de&nbsp;um&nbsp;círculo seguro de&nbsp;760&nbsp;px, para o&nbsp;Instagram não&nbsp;cortar.</p>
+
+      <div class="ap-cab" style="margin-top:clamp(48px,6vw,72px)"><h3>Avatar</h3><p>Instagram, WhatsApp e&nbsp;Google. O&nbsp;círculo corta as&nbsp;bordas: o&nbsp;rosto ou&nbsp;o&nbsp;símbolo ficam no&nbsp;centro, com&nbsp;folga.</p></div>
+      <div class="avs">
+        <figure><span class="av2 grande"><img src="img/direcao-foto-ia.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:50% 12%;transform:scale(1.6);transform-origin:50% 22%"></span><span>Avatar principal: o&nbsp;retrato do&nbsp;ensaio, rosto no&nbsp;centro, fundo&nbsp;quente.</span></figure>
+        <figure><span class="av2" style="background:var(--linho);box-shadow:inset 0 0 0 1px var(--fio)"><svg class="simb" viewBox="0 0 64 64" style="width:46px;height:46px"><use href="#s"/></svg></span><span>Reserva: o&nbsp;símbolo sobre Linho, enquanto a&nbsp;foto não fica&nbsp;pronta.</span></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 OAB ================= -->
+<section class="sec" id="oab">
+  <div class="wrap">
+    <div class="cab"><span class="marco"></span><span class="num">10</span><p class="olho">Conformidade OAB</p></div>
+    <h2 class="tit">O&nbsp;que&nbsp;a comunicação pode e&nbsp;não pode, em&nbsp;palavras <em>simples</em>.</h2>
+    <p class="intro" style="margin-top:24px">A&nbsp;publicidade da&nbsp;advocacia segue o&nbsp;Provimento 205/2021 do&nbsp;Conselho Federal da&nbsp;OAB. Abaixo, o&nbsp;resumo para o&nbsp;dia a&nbsp;dia. Quem responde pelo que&nbsp;é&nbsp;publicado é&nbsp;a&nbsp;própria advogada (art.&nbsp;1º).</p>
+
+    <div class="oab-grid">
+      <div>
+        <p class="oab-h">Pode</p>
+        <ul class="regra pode">
+          <li>Mostrar o&nbsp;rosto, o&nbsp;nome, o&nbsp;logo e&nbsp;as&nbsp;cores da&nbsp;marca.<small>art. 5º, §2º</small></li>
+          <li>Publicar conteúdo que&nbsp;explica direitos, em&nbsp;texto ou&nbsp;em&nbsp;vídeo, gravado ou&nbsp;ao&nbsp;vivo.<small>art. 2º, II · art. 5º,&nbsp;§3º</small></li>
+          <li>Citar títulos verdadeiros, que&nbsp;ela possa&nbsp;comprovar.<small>art. 4º, §1º</small></li>
+          <li>Pôr site, redes sociais e&nbsp;WhatsApp como&nbsp;contato.<small>art. 4º, §3º</small></li>
+          <li>Impulsionar post que&nbsp;informa. Nunca post que&nbsp;oferece o&nbsp;serviço.<small>Anexo Único · patrocínio e&nbsp;impulsionamento</small></li>
+          <li>Ter um&nbsp;assistente virtual no&nbsp;site para as&nbsp;primeiras dúvidas, sem&nbsp;tirar o&nbsp;atendimento&nbsp;pessoal.<small>Anexo Único</small></li>
+        </ul>
+      </div>
+      <div>
+        <p class="oab-h">Não pode</p>
+        <ul class="regra naopode">
+          <li>Falar de&nbsp;preço, honorários, consulta grátis ou&nbsp;desconto.<small>art. 3º, I</small></li>
+          <li>Usar "especialista" sem&nbsp;o&nbsp;título certificado.<small>art. 3º, III</small></li>
+          <li>Se&nbsp;elogiar ou&nbsp;se&nbsp;comparar: "a melhor", "referência&nbsp;em".<small>art. 3º, IV</small></li>
+          <li>Prometer resultado ou&nbsp;mostrar caso, decisão ganha ou&nbsp;nome de&nbsp;cliente.<small>art. 4º, §2º · art.&nbsp;6º</small></li>
+          <li>Ostentar, fazer promoção pessoal, estimular processo ou&nbsp;chamar para&nbsp;contratar.<small>art. 3º, §1º · art.&nbsp;6º</small></li>
+          <li>Usar o&nbsp;símbolo ou&nbsp;o&nbsp;logo da&nbsp;OAB.<small>art. 5º, §2º</small></li>
+          <li>Comprar seguidores, curtidas ou&nbsp;comentários.<small>art. 4º, §5º</small></li>
+          <li>Anunciar o&nbsp;serviço em&nbsp;plataforma de&nbsp;vídeo.<small>Anexo Único</small></li>
+          <li>Divulgar a&nbsp;advocacia junto com&nbsp;outra atividade, salvo o&nbsp;magistério.<small>art. 8º</small></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sempre">
+      <div>
+        <h3>Em&nbsp;toda&nbsp;peça</h3>
+        <p>Nome e&nbsp;número da&nbsp;OAB visíveis: no&nbsp;perfil, no&nbsp;site, no&nbsp;cartão, no&nbsp;rodapé do&nbsp;post. O&nbsp;convite é&nbsp;"Agende uma conversa" ou&nbsp;só&nbsp;o&nbsp;contato. "Contrate agora",&nbsp;nunca.</p>
+      </div>
+      <div class="pend">
+        <h3>Antes de&nbsp;publicar</h3>
+        <p>Conferir os&nbsp;arts. 39&nbsp;a&nbsp;47&nbsp;do&nbsp;Código de&nbsp;Ética e&nbsp;Disciplina, a&nbsp;versão em&nbsp;vigor do&nbsp;Anexo Único (marketingjuridico.oab.org.br) e&nbsp;as&nbsp;regras da&nbsp;Seccional do&nbsp;estado. Este resumo não substitui a&nbsp;leitura do&nbsp;texto&nbsp;oficial.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="sec escuro rodape">
+  <div class="wrap">
+    <span class="marco on" style="top:72px"></span>
+    <div class="ass neg" style="--u:24px"><svg class="simb" viewBox="0 0 64 64"><use href="#s"/></svg><span><b>Dezilane Pioto</b><small>Advocacia</small></span></div>
+    <p class="ver">Manual de&nbsp;marca · v1 · dezembro de&nbsp;2026</p>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var doc=document.documentElement; doc.classList.add('js');
+  var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sel='.cab,.tit,.intro,.conc-top .intro,.tres>div,.palavras,.grade,.lista-def,.versoes figure,.certos figure,.erros figure,.am,.ct li,.fonte,.esc,.el-linha,.arco-demo,.foto-ex,.ensaio li,.principios>div,.pu,.par,.mesa,.a4,.janela,.cel,.post,.ig-notas p,.capas figure,.avs figure,.regra li,.sempre,.demo,.regua li,.curva,.prop,.respiro,.minimos li';
+  var els=[].slice.call(document.querySelectorAll(sel));
+  var mov=(!reduz||/movimento/.test(location.search+location.hash))&&('IntersectionObserver' in window);
+  if(!mov){return;}
+  doc.classList.add('mov');
+  els.forEach(function(el){
+    var irmaos=[].slice.call(el.parentNode.children).filter(function(x){return x.matches(sel)});
+    var i=Math.min(irmaos.indexOf(el),5); el.style.setProperty('--rd',(i*80)+'ms'); el.classList.add('rev');
+  });
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(el){io.observe(el)});
+  /* a linha da trajetória costura as seções conforme a leitura */
+  var fio=document.querySelector('.fio'), barra=fio.firstElementChild, wrap=document.querySelector('.wrap');
+  var marcos=[].slice.call(document.querySelectorAll('main .cab .marco'));
+  function medir(){
+    var r=wrap.getBoundingClientRect(), cs=getComputedStyle(wrap,'::before');
+    fio.style.left=(r.left+window.scrollX+parseFloat(cs.left))+'px';
+    fio.style.height=document.body.scrollHeight+'px';
+    passo();
+  }
+  var pend=false;
+  function passo(){
+    pend=false;
+    var alvo=window.scrollY+window.innerHeight*.62, h=document.body.scrollHeight;
+    barra.style.setProperty('--p',Math.min(1,alvo/h).toFixed(4));
+    marcos.forEach(function(m){var t=m.getBoundingClientRect().top+window.scrollY; m.classList.toggle('on',t<alvo)});
+  }
+  window.addEventListener('scroll',function(){if(!pend){pend=true;requestAnimationFrame(passo)}},{passive:true});
+  window.addEventListener('resize',medir);
+  window.addEventListener('load',medir);
+  medir();
+})();
+</script>
+<div class="selo-vertice" style="position:fixed;left:12px;bottom:12px;z-index:9999;font:600 11px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:#07090A;color:#F2F5F3;padding:9px 14px;border-radius:999px;box-shadow:0 6px 18px -8px rgba(0,0,0,.4)">Projeto conceito · foto editada com IA</div>
+</body>
+</html>

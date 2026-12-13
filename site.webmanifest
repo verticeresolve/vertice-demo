@@ -1,0 +1,14 @@
+{
+  "name": "Vértice | Atendimento com IA no WhatsApp e no Instagram",
+  "short_name": "Vértice",
+  "description": "IA sob medida para o WhatsApp e o Instagram da sua empresa. Responde em segundos, 24 horas por dia.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07090A",
+  "theme_color": "#07090A",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

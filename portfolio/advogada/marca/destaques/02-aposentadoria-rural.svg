@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <title>Capa de destaque · Aposentadoria rural</title>
+  <!-- O Instagram mostra só o círculo do centro: o ícone fica dentro de um círculo seguro de 760 px (ícone de 608 px). Fundo Areia, linha Bordô, ponto Caramelo. -->
+  <rect width="1080" height="1920" fill="#E6D9C8"/>
+  <g transform="translate(236 656) scale(9.5)" fill="none" stroke="#6E2430" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 52 H58"/>
+    <path d="M32 52 V30"/>
+    <path d="M32 41 C32 33 26.5 29 18.5 29 C18.5 37 24 41 32 41 Z"/>
+    <path d="M32 34 C32 25 38 20 46.5 20 C46.5 29 40.5 34 32 34 Z"/>
+    <circle cx="15" cy="13" r="3.6" fill="#A8703F" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920" role="img" aria-labelledby="t">
+  <title id="t">Reabvix · capa de destaque · Como chegar</title>
+  <!-- Pino de mapa em Urucum. Ícone na grade de 64 (traço 5, pontas redondas), escala 12, centrado no círculo seguro de 760 px. Fundo Tanino, desenho Cal, detalhe Urucum. -->
+  <rect width="1080" height="1920" fill="#1C211E"/><g transform="translate(156 576) scale(12)"><path d="M20 57 Q32 61 44 57" fill="none" stroke="#F4F2ED" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 55 C27 47 16 37 16 25 A16 16 0 0 1 48 25 C48 37 37 47 32 55Z" fill="#D9532B"/><circle cx="32" cy="25" r="6.2" fill="#1C211E"/></g>
+</svg>

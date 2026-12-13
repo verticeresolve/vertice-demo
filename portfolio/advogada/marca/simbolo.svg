@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256">
+  <title>Símbolo · Arco da trajetória</title>
+  <!-- Linha de chão que sobe, vira arco e desce. O ponto caramelo é o marco. Traço 2,4 de ponta redonda. Respiro: 4 vezes o diâmetro do ponto. -->
+  <path d="M4 52 H16 V26 A16 16 0 0 1 48 26 V52" fill="none" stroke="#6E2430" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="52" r="3.4" fill="#A8703F"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <title>Capa de destaque · INSS: dúvidas</title>
+  <!-- O Instagram mostra só o círculo do centro: o ícone fica dentro de um círculo seguro de 760 px (ícone de 608 px). Fundo Areia, linha Bordô, ponto Caramelo. -->
+  <rect width="1080" height="1920" fill="#E6D9C8"/>
+  <g transform="translate(236 656) scale(9.5)" fill="none" stroke="#6E2430" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M19.5 20 C19.5 12 25.5 7 32.5 7 C39.5 7 45 12 45 19 C45 26.5 38.5 29 35.5 32 C33.2 34.3 32.5 37 32.5 43"/>
+    <circle cx="32.5" cy="53.5" r="3.8" fill="#A8703F" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-28 -28 360 120" width="720" height="240">
+  <title>Assinatura horizontal · Dezilane Pioto · Advocacia</title>
+  <!-- Texto em Fraunces 400 (opsz 144) e Figtree 500, carregadas do Google Fonts (licenca OFL) pelo @import abaixo. Funciona aberto direto no navegador. Dentro de <img>, no Illustrator, Inkscape ou Canva o @import nao roda: instale as duas fontes e, com o nome definitivo, converta o texto em curvas. -->
+  <style>@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400&amp;family=Figtree:wght@500&amp;display=swap');
+    .nome{font-family:'Fraunces',Georgia,serif;font-weight:400;font-size:29px;letter-spacing:-0.01em;font-variation-settings:'opsz' 144}
+    .apoio{font-family:'Figtree',Arial,sans-serif;font-weight:500;font-size:10.5px;letter-spacing:0.22em}
+  </style>
+  <rect x="-28" y="-28" width="360" height="120" fill="#6E2430"/>
+  <path d="M4 52 H16 V26 A16 16 0 0 1 48 26 V52" fill="none" stroke="#F4EEE6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="52" r="3.4" fill="#F4EEE6"/>
+  <text class="nome" x="77" y="35" fill="#F4EEE6">Dezilane Pioto</text>
+  <text class="apoio" x="78" y="52" fill="#E6D9C8">ADVOCACIA</text>
+</svg>

@@ -1,0 +1,147 @@
+/* Vértice: páginas internas (blog, para quem é, nichos). Só complementa o styles.css; não mexe na home. */
+
+/* trilha */
+.trilha ol{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:14px;color:var(--muted-p);margin-bottom:28px}
+.trilha li+li::before{content:"›";margin-right:10px;color:var(--muted-p)}
+.trilha a{color:var(--claro);text-decoration:none}
+.trilha a:hover{text-decoration:underline}
+
+/* topo das páginas internas */
+.art-topo{padding:clamp(48px,7vw,96px) 0 clamp(56px,8vw,104px)}
+.art-topo h1{font-size:clamp(2.1rem,5.4vw,3.9rem);letter-spacing:-.04em;line-height:1.06;max-width:22ch}
+.art-meta{margin-top:22px;color:var(--muted-p);font-size:16px;max-width:60ch}
+.art-col{max-width:calc(680px + 64px)}
+.eyebrow{font:600 15px/1.3 var(--body);color:var(--limao);margin-bottom:14px}
+
+/* corpo do artigo */
+.prosa{font-size:17px;line-height:1.65;color:#1b1f1d}
+@media(min-width:900px){.prosa{font-size:18px}}
+.prosa>*+*{margin-top:1.1em}
+.prosa h2{font-size:clamp(1.6rem,3.2vw,2.1rem);letter-spacing:-.03em;line-height:1.15;margin-top:2em}
+.prosa h3{font-size:1.3rem;letter-spacing:-.02em;margin-top:1.6em}
+.prosa ul,.prosa ol{display:grid;gap:.55em}
+.prosa ul li{position:relative;padding-left:1.4em}
+.prosa ul li::before{content:"";position:absolute;left:0;top:.55em;width:.62em;height:.62em;border-radius:50%;background:var(--limao);box-shadow:inset 0 0 0 2px var(--preto)}
+.prosa ol{counter-reset:n}
+.prosa ol li{position:relative;padding-left:2.1em;counter-increment:n}
+.prosa ol li::before{content:counter(n);position:absolute;left:0;top:.1em;width:1.5em;height:1.5em;border-radius:50%;background:var(--preto);color:var(--limao);font:700 .8em/1.5em var(--head);text-align:center}
+.prosa a{color:var(--preto);font-weight:600;text-decoration-color:var(--limao);text-decoration-thickness:3px;text-underline-offset:3px}
+.prosa strong{font-weight:600;color:var(--preto)}
+.art-capa img{width:100%;height:auto;border-radius:20px;background:#DCD3C2}
+
+/* caixa de chamada no meio do artigo */
+.art-caixa{background:var(--limao);color:var(--preto);border-radius:20px;padding:26px 24px;display:grid;gap:18px;justify-items:start;margin:2em 0}
+.art-caixa p{font:700 clamp(1.15rem,2.2vw,1.4rem)/1.3 var(--head);letter-spacing:-.02em;text-wrap:balance}
+
+/* chamada final */
+.art-final h2{font-size:clamp(1.8rem,4.2vw,2.8rem);letter-spacing:-.035em;line-height:1.1;max-width:20ch}
+.art-final p{margin:18px 0 28px;color:var(--muted-p);font-size:18px;max-width:52ch}
+.art-h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.035em;margin-bottom:28px}
+
+/* leia também / índice do blog */
+.leia{display:grid;gap:16px}
+@media(min-width:700px){.leia{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.leia{grid-template-columns:repeat(3,1fr)}}
+.leia-card{display:flex;flex-direction:column;gap:8px;height:100%;background:var(--bege);border-radius:20px;padding:10px 10px 22px;text-decoration:none;color:var(--preto);transition:transform .25s var(--ease)}
+.leia-card:hover{transform:translateY(-3px)}
+.leia-card img{width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px}
+.leia-sem-foto{display:block;aspect-ratio:1200/630;border-radius:14px;background:var(--preto) url("img/nichos/academias.webp") center/cover}
+.leia-rot{padding:8px 12px 0;font:600 14px/1.3 var(--body);color:var(--muted-c)}
+.leia-tit{padding:0 12px;font:700 1.2rem/1.25 var(--head);letter-spacing:-.02em;text-wrap:balance}
+.leia-res{padding:0 12px;font-size:15px;line-height:1.5;color:var(--muted-c);text-wrap:pretty}
+.autor{margin-top:48px;padding-top:28px;border-top:1px solid var(--line-c);display:grid;gap:6px;max-width:680px}
+.autor-nome{font:700 1.15rem/1.2 var(--head)}
+.autor a{color:var(--preto);font-weight:600}
+
+/* índice "para quem é" */
+.nicho-link{display:flex;flex-direction:column;gap:4px;height:100%;color:inherit;text-decoration:none}
+.nicho-h{font-size:clamp(1.3rem,2vw,1.5rem);letter-spacing:-.025em;line-height:1.15;text-wrap:balance}
+.nicho-mais{justify-self:start;font:600 15px/1 var(--body);text-decoration:underline;text-decoration-color:var(--limao);text-decoration-thickness:3px;text-underline-offset:4px}
+
+/* página de nicho */
+.nicho-topo-grid{display:grid;gap:40px;align-items:center}
+@media(min-width:1000px){.nicho-topo-grid{grid-template-columns:1.1fr .9fr;gap:56px}}
+.nicho-topo h1{max-width:20ch}
+.nicho-topo .sub{margin:22px 0 28px;max-width:52ch;color:var(--muted-p);font-size:18px}
+.nicho-topo .cta-ia{margin-top:18px;color:var(--muted-p)}
+.nicho-topo-foto{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px}
+.lista-ok{display:grid;gap:14px}
+.lista-ok li{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start;font-size:18px;line-height:1.45}
+.lista-ok svg{width:26px;height:26px;color:var(--preto);background:var(--limao);border-radius:50%;padding:5px}
+.fichas-nicho{display:grid;gap:14px;margin-top:40px}
+@media(min-width:700px){.fichas-nicho{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.fichas-nicho{grid-template-columns:repeat(3,1fr)}}
+.fichas-nicho li{background:var(--bege);color:var(--preto);border-radius:20px;padding:26px 24px;display:grid;gap:10px;align-content:start}
+.fichas-nicho h3{font-size:1.35rem;letter-spacing:-.02em;color:var(--preto)}
+.fichas-nicho p{color:#2A302C;font-size:1.125rem;line-height:1.5}
+.nicho-sim{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.nicho-sim{grid-template-columns:1fr auto;gap:64px}}
+.nicho-sim .sub{margin-top:20px;color:var(--muted-p);font-size:18px;max-width:44ch}
+.nicho-sim .phone{margin:0 auto}
+.nicho-sim .demo-note{margin:14px auto 0}
+.chat-fixo .msg{animation:none}
+.msg .t{display:block;margin-top:2px;font-size:12px;color:#a9bac2;text-align:right}
+.plano-nicho{background:var(--bege);border-radius:20px;padding:28px 26px;display:grid;gap:4px;max-width:520px}
+.plano-nicho h3{font-size:1.7rem;letter-spacing:-.03em}
+.plano-nicho .lista-ok{margin:18px 0}
+.plano-nicho .lista-ok li{font-size:16px}
+.plano-nicho a{color:var(--preto);font-weight:600}
+.passos-nicho{display:grid;gap:16px;margin:40px 0 72px}
+@media(min-width:860px){.passos-nicho{grid-template-columns:repeat(3,1fr)}}
+.passos-nicho li{border-top:2px solid var(--preto);padding-top:24px;display:grid;gap:10px;align-content:start}
+.passos-nicho h3{font-size:clamp(1.3rem,2.2vw,1.6rem);letter-spacing:-.025em;line-height:1.1}
+.passos-nicho p{color:var(--muted-c)}
+.faq-tit{margin-bottom:24px}
+.nicho-links{margin-top:28px;font-weight:600}
+.nicho-links a{color:var(--preto);text-decoration-color:var(--preto);text-underline-offset:3px}
+.final .cta-ia{max-width:52ch}
+
+/* sem viúva nem órfã (NUCLEO 12) */
+.pag-interna h1,.pag-interna h2,.pag-interna h3,.pag-interna summary{text-wrap:balance}
+.pag-interna p,.pag-interna li{text-wrap:pretty}
+.pag-interna .nicho p{text-wrap:balance}
+.prosa a.btn,.art-caixa .btn{color:var(--limao);text-decoration:none;font-weight:600}
+.art-capa{margin:1.6em 0}
+
+/* portfólio (/portfolio/) */
+.portfolio .container{display:grid;gap:clamp(64px,9vw,120px)}
+.proj{display:grid;gap:28px}
+.proj[hidden]{display:none}
+@media(min-width:1000px){.proj{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}}
+.proj-txt{display:grid;gap:14px;justify-items:start}
+@media(min-width:1000px){.proj-txt{position:sticky;top:96px}}
+.proj-selo{font:600 12px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;background:var(--preto);color:var(--limao);padding:9px 14px;border-radius:999px}
+.proj-num{font:700 15px/1 var(--head);color:var(--muted-c);margin-top:6px}
+.proj-h{font-size:clamp(2rem,4.4vw,3rem);letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
+.proj-linha{font-weight:600;font-size:18px;line-height:1.4;text-wrap:balance}
+.proj-desc{color:var(--muted-c);text-wrap:balance;max-width:52ch}
+.proj-ent{display:grid;gap:8px;margin-top:4px}
+.proj-ent li{display:flex;gap:10px;align-items:flex-start;line-height:1.45;text-wrap:pretty}
+.proj-ent svg{width:22px;height:22px;flex:none;color:var(--preto);background:var(--limao);border-radius:50%;padding:4px;margin-top:1px}
+.proj-links{display:grid;gap:16px;justify-items:start;margin-top:10px}
+.proj-links .btn{margin-top:0}
+.proj-mais{display:flex;flex-wrap:wrap;gap:10px 24px}
+.proj-link{font-weight:600;color:var(--preto);white-space:nowrap;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--limao)}
+.proj-link::after{content:" →"}
+.proj-link:hover{text-decoration-color:var(--preto)}
+.proj-nota{font-size:14px;color:var(--muted-c);text-wrap:balance}
+.proj-galeria{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(min-width:700px){.proj-galeria{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.proj-galeria figure{margin:0;display:grid;grid-template-rows:1fr auto;gap:6px;min-height:0}
+.proj-galeria img{width:100%;height:100%;border-radius:14px;border:1px solid var(--line-c);object-fit:cover;object-position:top left;background:var(--bege)}
+.proj-galeria figcaption{font-size:13px;font-weight:600;color:var(--muted-c)}
+.pf-site{grid-column:1/-1}
+.pf-site img{aspect-ratio:16/10}
+.pf-celular{grid-row:2/4}
+.pf-manual img,.pf-instagram img{aspect-ratio:1/1}
+@media(min-width:700px){
+  .pf-site{grid-column:1/3;grid-row:1}
+  .pf-celular{grid-column:3;grid-row:1/3}
+  .pf-manual img,.pf-instagram img{aspect-ratio:16/10}
+}
+.pf-celular img{object-position:top center}
+.portfolio-topo .art-meta{text-wrap:balance}
+/* /agendar: botão de contorno dentro da caixa verde do artigo */
+.prosa .art-caixa a.btn-contorno,.art-caixa a.btn-contorno{color:var(--preto)}
+.prosa .art-caixa a.btn-contorno:hover,.art-caixa a.btn-contorno:hover{color:var(--limao)}
+.art-caixa .cta-row{margin:0}
