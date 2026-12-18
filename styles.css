@@ -281,6 +281,8 @@ ul,ol{margin:0;padding:0;list-style:none}
 .legal h2{font-size:1.5rem;margin:40px 0 12px}
 .legal p,.legal li{color:var(--muted-p);margin-bottom:12px}
 .legal ul{list-style:disc;padding-left:22px}
+.legal h3{font-size:1.15rem;letter-spacing:-.02em;line-height:1.2;margin:28px 0 10px}
+.legal .termos-aviso{border-left:3px solid var(--limao);padding-left:14px}
 .legal a{color:var(--limao)}
 
 @keyframes pop{from{opacity:0;transform:translateY(10px) scale(.96)}to{opacity:1;transform:none}}
@@ -455,9 +457,13 @@ legend.ag-q{margin-bottom:12px;float:none}
 @media(max-width:979px){.v-canto{display:none}}
 @media(max-width:1299px){.footer{padding-bottom:36px}.footer .copy{padding-right:84px}}
 /* ---------- 13/12 19h15 (pedido do Carlos): "Agendar uma conversa" vira botão de contorno ao lado do principal, do mesmo tamanho; V da chamada final alinhado ao bloco ---------- */
-.cta-agenda-btn{display:contents}
-.cta-row:has(.cta-agenda-btn){display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px}
-@media(max-width:599px){.cta-row:has(.cta-agenda-btn){display:grid;grid-auto-flow:row;width:100%}}
+/* Carlos 18/12 ("6b"): agenda como link pequeno de texto logo abaixo do botão principal */
+.cta-row:has(.cta-agenda-btn){flex-direction:column;align-items:flex-start;gap:14px}
+.cta-agenda-btn{display:block}
+.cta-agenda-link{display:inline-flex;align-items:center;gap:6px;font:500 1rem/1.3 var(--body);color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;opacity:.85;padding:4px 0}
+.cta-agenda-link:hover{opacity:1}
+.cta-agenda-link svg{width:16px;height:16px;flex:none}
+@media(max-width:599px){.cta-row:has(.cta-agenda-btn){align-items:stretch;width:100%}.cta-row:has(.cta-agenda-btn) .btn{width:100%;justify-content:center}.cta-agenda-btn{text-align:center}}
 .precos-agenda{margin-top:32px}
 .final .v-canto{right:calc((100% - min(100%,var(--max)))/2 + 32px);bottom:calc(var(--sec) + 6px)}
 /* ---------- 13/12 19h25-19h40 (pedidos do Carlos): hero equilibrado (texto no meio da coluna do celular, respiro abaixo do menu); celular do assistente no meio de todo o bloco de texto ---------- */
@@ -480,3 +486,86 @@ legend.ag-q{margin-bottom:12px;float:none}
 @media(max-width:599px){.hero .cta-row .btn,.precos-cta .btn{width:100%;justify-content:center}}
 .hero h1{font-size:clamp(2.5rem,6.6vw,4.9rem);max-width:15ch;line-height:1.02}
 .hero h1 .nw{white-space:nowrap}
+/* Pacotes novos (Carlos 18/12, "4a 5a 6a"): Me Acha no Google e Empresa Completa */
+@media(min-width:800px) and (max-width:1099px){.extra-google{grid-column:1/-1}}
+@media(min-width:1100px){.extras{grid-template-columns:repeat(3,1fr)}}
+.pacote{margin-top:16px;background:var(--preto);color:var(--claro);border-radius:var(--r);padding:32px 28px;display:grid;gap:24px}
+@media(min-width:800px){.pacote{grid-template-columns:1.1fr 1fr;padding:40px 44px;gap:44px;align-items:center}}
+.pacote h3{font-size:clamp(1.7rem,3vw,2.2rem);letter-spacing:-.02em;color:var(--branco)}
+.pacote .plano-para{color:var(--limao)}
+.pacote-lead{margin-top:10px;font-size:1.05rem;max-width:36ch;color:var(--claro)}
+.pacote .preco{margin-top:18px;color:var(--limao)}
+.pacote h3{margin-top:6px}
+.pacote-sub{font-size:1rem;color:var(--claro)}
+.pacote-de{margin-top:6px;font-size:15px;color:var(--claro);opacity:.8}
+.pacote-lista{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pacote-lista li{position:relative;padding-left:26px;color:var(--branco)}
+.pacote-lista li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--limao)}
+.pacote-lista .pacote-cond{padding-left:0;margin-top:6px;font-size:15px;color:var(--claro);opacity:.85}
+.pacote-lista .pacote-cond::before{display:none}
+
+/* ---------- página /contratar (compra pelo site), 18/12 ---------- */
+.pg-contratar .ag-contato .ag-campo:first-child{grid-column:auto}
+.prods{display:grid;gap:12px}
+@media(min-width:640px){.prods{grid-template-columns:1fr 1fr}}
+.prod{position:relative;cursor:pointer;display:block}
+.prod input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.prod>span{display:grid;gap:4px;height:100%;padding:18px 20px 18px 56px;border:2px solid var(--line-c);border-radius:16px;background:var(--branco);color:var(--preto);transition:background .15s,border-color .15s;position:relative}
+.prod>span::before{content:"";position:absolute;left:20px;top:21px;width:22px;height:22px;border:2px solid var(--line-c);border-radius:7px;background:var(--branco);transition:background .15s,border-color .15s}
+.prod>span::after{content:"";position:absolute;left:27px;top:25px;width:7px;height:12px;border:solid var(--preto);border-width:0 3px 3px 0;transform:rotate(45deg);opacity:0}
+.prod:hover>span{border-color:var(--preto)}
+.prod input:checked+span{border-color:var(--preto);box-shadow:inset 0 0 0 1px var(--preto)}
+.prod input:checked+span::before{background:var(--limao);border-color:var(--preto)}
+.prod input:checked+span::after{opacity:1}
+.prod input:focus-visible+span{outline:3px solid var(--preto);outline-offset:3px}
+.prod b{font:700 1.15rem/1.25 var(--head);letter-spacing:-.02em}
+.prod em{font:600 1rem/1.3 var(--body);font-style:normal}
+.prod em i{font-style:normal;font-weight:400;color:var(--muted-c)}
+.prod small{font-size:15px;line-height:1.45;color:var(--muted-c);text-wrap:pretty}
+.prod-dest>span{background:var(--preto);border-color:var(--preto);color:var(--branco)}
+.prod-dest>span::before{border-color:#5A615D;background:transparent}
+.prod-dest em i,.prod-dest small{color:var(--claro);opacity:.85}
+.prod-dest:hover>span{border-color:var(--limao)}
+.prod-dest input:checked+span{border-color:var(--limao);box-shadow:inset 0 0 0 1px var(--limao)}
+.prod-dest input:checked+span::before{border-color:var(--limao)}
+@media(min-width:640px){.prod-dest{grid-column:1/-1}}
+.ct-nota{padding:14px 18px;border-radius:14px;background:var(--branco);border-left:4px solid var(--limao);font-size:16px;line-height:1.5;color:var(--preto);text-wrap:pretty}
+.agendar textarea{width:100%;min-height:140px;padding:14px 18px;border:2px solid var(--line-c);border-radius:14px;background:var(--branco);color:var(--preto);font:400 18px/1.45 var(--body);resize:vertical;transition:border-color .2s}
+.agendar textarea::placeholder{color:#7A817D}
+.agendar textarea:focus{outline:none;border-color:var(--preto);box-shadow:0 0 0 3px var(--limao)}
+.ct-audio{display:grid;gap:12px;margin-top:4px}
+.ct-ou{font:600 16px/1.4 var(--body);color:var(--preto)}
+.ct-audio-ctl{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ct-gravar,.ct-anexar{min-height:52px;gap:10px;cursor:pointer}
+.ct-gravar svg,.ct-anexar svg{width:20px;height:20px;flex:none}
+.ct-gravar.gravando{background:#9E1B1B;border-color:#9E1B1B;color:var(--branco)}
+.ct-gravar.gravando svg{animation:ct-pisca 1s steps(2,start) infinite}
+@keyframes ct-pisca{to{visibility:hidden}}
+.ct-tempo{font:600 18px/1 var(--body);font-variant-numeric:tabular-nums;color:#9E1B1B}
+.ct-ouvir{display:grid;gap:10px}
+.ct-ouvir audio{width:100%;max-width:440px}
+.ct-audio-acoes{display:flex;gap:24px;flex-wrap:wrap}
+.ct-link{background:none;border:0;padding:6px 0;font:600 16px/1.3 var(--body);color:var(--preto);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ct-aviso{font-size:15px;line-height:1.5;color:var(--muted-c)}
+.ct-arquivos{display:grid;gap:10px;justify-items:start;margin-top:4px}
+.ct-arquivos input:focus-visible+.ct-dica,.ct-anexar:focus-within{outline:3px solid var(--preto);outline-offset:3px}
+.ct-dica{font-size:15px;color:var(--muted-c)}
+.ct-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px;width:100%}
+.ct-lista:empty{display:none}
+.ct-lista li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;border-radius:12px;background:var(--branco);font-size:15px;line-height:1.4;word-break:break-word}
+.ct-termos{gap:10px}
+.ct-check{display:flex;gap:14px;align-items:flex-start;cursor:pointer;font:600 17px/1.45 var(--body);color:var(--preto)}
+.ct-check input{flex:none;width:24px;height:24px;margin:1px 0 0;accent-color:var(--preto)}
+.ct-check a{color:var(--preto)}
+.ct-sem-garantia{font-size:15px;line-height:1.5;color:var(--muted-c);padding-left:38px}
+.ct-ok{display:grid;gap:16px;justify-items:start;margin-top:clamp(32px,5vw,48px);padding:clamp(24px,4vw,40px);border-radius:var(--r);background:var(--branco);outline:none}
+.ct-ok svg{width:48px;height:48px;padding:10px;border-radius:50%;background:var(--limao);color:var(--preto)}
+.ct-ok h2{font:700 clamp(1.8rem,5vw,2.4rem)/1.1 var(--head);letter-spacing:-.03em}
+.ct-ok p{font-size:18px;line-height:1.5;text-wrap:pretty}
+@media(max-width:559px){.ct-gravar,.ct-anexar{width:100%;justify-content:center}}
+.ct-opc{font:400 1rem/1.3 var(--body);letter-spacing:0;color:var(--muted-c);white-space:nowrap}
+.pg-contratar [hidden]{display:none!important}
+.extras-nota{margin:16px 0 0;max-width:72ch;font-size:14px}
+.prod input[type="radio"]+span::before{border-radius:50%}
+.rodape-id .ri{display:block}
+.termos-versao{margin-top:32px;font-size:14px;color:var(--muted-c)}

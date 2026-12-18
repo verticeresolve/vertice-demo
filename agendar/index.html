@@ -9,10 +9,9 @@
 <meta name="theme-color" content="#07090A">
 <link rel="canonical" href="https://verticeresolve.github.io/vertice-demo/agendar/">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://diurnaltapir-n8n.cloudfy.live" crossorigin>
 <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../styles.css?v=33">
+<link rel="stylesheet" href="../styles.css?v=38">
 </head>
 <body class="pg-agendar">
 <a class="skip" href="#form-agendar">Pular para o formulário</a>
@@ -77,8 +76,8 @@
           <label class="chip"><input type="checkbox" name="interesse" value="Identidade visual"><span>Identidade visual</span></label>
           <label class="chip"><input type="checkbox" name="interesse" value="IA secretária no WhatsApp"><span>IA secretária no&nbsp;WhatsApp</span></label>
           <label class="chip"><input type="checkbox" name="interesse" value="IA vendedora"><span>IA vendedora</span></label>
-          <label class="chip"><input type="checkbox" name="interesse" value="Anúncios no Google"><span>Anúncios no&nbsp;Google</span></label>
-          <label class="chip"><input type="checkbox" name="interesse" value="Social media"><span>Social media</span></label>
+          <label class="chip"><input type="checkbox" name="interesse" value="Me Acha no Google"><span>Me Acha no&nbsp;Google</span></label>
+          <label class="chip"><input type="checkbox" name="interesse" value="Empresa Completa"><span>Empresa Completa</span></label>
           <label class="chip"><input type="checkbox" name="interesse" value="Ainda não sei"><span>Ainda não&nbsp;sei</span></label>
         </div>
         <p class="ag-erro" id="e-interesse" hidden>Marque pelo menos uma&nbsp;opção.</p>
@@ -128,8 +127,8 @@
 <script>
 (function () {
   /* preenchidos pelo montar.py a partir do site.config.json */
-  var AGENDA = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ1jCjYf84AzI1YLOelMasSidQEa87KZN5a5ONkNtFt2IUn6t49WBCJDEyJoS9Jp8K_4vLgptEhh';
-  var WEBHOOK = 'https://diurnaltapir-n8n.cloudfy.live/webhook/vrt-pre-briefing';
+  var AGENDA = 'https://calendar.google.com/calendar/appointments/schedules/AcZssZ3FihoTQqlEYSzX4o6hr1_3-TkqQawvFxGSeTd4ArGUI81YTnUu9TZBffkThVrC4zvKot3mR_fC';
+  var WEBHOOK = '';
   var f = document.getElementById('form-agendar');
   var btn = f.querySelector('.ag-btn');
   var status = f.querySelector('.ag-status');
@@ -140,7 +139,7 @@
   var origem = (qs.get('origem') || qs.get('de') || 'site').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40) || 'site';
   /* códigos combinados com o webhook (VRT-7, projetos/vertice-atendimento/pre-briefing-webhook.md) */
   var COD = { 'Site': 'site', 'Identidade visual': 'identidade_visual', 'IA secretária no WhatsApp': 'ia_secretaria', 'IA vendedora': 'ia_vendedora',
-    'Anúncios no Google': 'anuncios_google', 'Social media': 'social_media', 'Ainda não sei': 'nao_sei' };
+    'Me Acha no Google': 'me_acha_no_google', 'Empresa Completa': 'empresa_completa', 'Ainda não sei': 'nao_sei' };
   var FUNC = { 'Só eu': '1', '2 a 5': '2-5', '6 a 20': '6-20', '21 a 50': '21-50', 'Mais de 50': '50+' };
 
   f.addEventListener('change', function (e) {

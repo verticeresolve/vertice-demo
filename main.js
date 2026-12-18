@@ -210,3 +210,13 @@
   }
   play('bike');
 })();
+
+/* link para uma pergunta do FAQ (ex.: #faq-google): abre a resposta */
+(function () {
+  function abre() {
+    var d = location.hash && document.getElementById(location.hash.slice(1));
+    if (d && d.tagName === 'DETAILS') d.open = true;
+  }
+  window.addEventListener('hashchange', abre);
+  abre();
+})();

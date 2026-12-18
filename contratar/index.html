@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contratar | Vértice</title>
+<meta name="description" content="Escolha a solução, conte o que você quer e envie o pedido para a Vértice.">
+<meta name="theme-color" content="#07090A">
+<link rel="canonical" href="https://verticeresolve.github.io/vertice-demo/contratar/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css?v=38">
+</head>
+<body class="pg-agendar pg-contratar">
+<a class="skip" href="#form-contratar">Pular para o formulário</a>
+<header class="header scrolled">
+  <div class="container">
+    <a class="logo" href="../index.html" aria-label="Vértice, ir para a página inicial">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6.5 8.5h19" stroke="#B8FF3C" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/><path d="M6.5 8.5 16 24.5l9.5-16" fill="none" stroke="#B8FF3C" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="8.5" r="3.4" fill="#F2F5F3"/><circle cx="25.5" cy="8.5" r="3.4" fill="#F2F5F3"/><circle cx="16" cy="24.5" r="4.2" fill="#B8FF3C"/></svg>
+      <span class="wordmark">vértice</span>
+    </a>
+    <a class="btn btn-ghost btn-sm" href="../index.html">Voltar ao site</a>
+  </div>
+</header>
+
+<main class="s s-bege agendar">
+  <div class="container">
+    <h1 class="ag-h1">Contratar a&nbsp;<span class="kw">Vértice</span></h1>
+    <p class="lead ag-sub">Escolha a&nbsp;solução e&nbsp;conte o&nbsp;que você&nbsp;quer.<br>Em&nbsp;até 1&nbsp;dia útil, você recebe no&nbsp;WhatsApp o&nbsp;próximo&nbsp;passo.</p>
+
+    <form id="form-contratar" class="ag-form" novalidate>
+      <!-- 1. Produto -->
+      <fieldset class="ag-campo" aria-describedby="e-produto">
+        <legend class="ag-q">O&nbsp;que você quer contratar? <span class="ag-dica">Pode marcar mais de&nbsp;um.</span></legend>
+        <div class="prods">
+          <label class="prod"><input type="checkbox" name="produto" value="secretaria_ia"><span><b>Secretária IA</b><em>R$&nbsp;1.500/mês</em><small>Para quem vive de&nbsp;agenda. Teste 15&nbsp;dias. Só&nbsp;paga se&nbsp;gostar.</small></span></label>
+          <label class="prod"><input type="checkbox" name="produto" value="vendedor_ia"><span><b>Vendedor IA</b><em>R$&nbsp;3.000/mês</em><small>Para quem vende produto. Teste 15&nbsp;dias. Só&nbsp;paga se&nbsp;gostar.</small></span></label>
+          <label class="prod"><input type="checkbox" name="produto" value="site"><span><b>Site</b><em>R$&nbsp;1.500 <i>pagamento único</i></em><small>Você só&nbsp;paga quando aprovar: no&nbsp;Pix ou&nbsp;em&nbsp;até 6x sem&nbsp;juros no&nbsp;cartão.</small></span></label>
+          <label class="prod"><input type="checkbox" name="produto" value="identidade_visual"><span><b>Identidade visual</b><em>R$&nbsp;1.500 <i>pagamento único</i></em><small>Você só&nbsp;paga quando aprovar: no&nbsp;Pix ou&nbsp;em&nbsp;até 6x sem&nbsp;juros no&nbsp;cartão.</small></span></label>
+          <label class="prod"><input type="checkbox" name="produto" value="me_acha_no_google"><span><b>Me Acha no&nbsp;Google</b><em>R$&nbsp;1.000 <i>pagamento único</i></em><small>Você só&nbsp;paga quando o&nbsp;perfil estiver no&nbsp;ar e&nbsp;você aprovar: no&nbsp;Pix ou&nbsp;em&nbsp;até 6x sem&nbsp;juros no&nbsp;cartão.</small></span></label>
+          <label class="prod prod-dest"><input type="checkbox" name="produto" value="empresa_completa"><span><b>Empresa Completa</b><em>R$&nbsp;2.800 <i>+ a&nbsp;mensalidade da&nbsp;IA</i></em><small>Identidade visual, site e&nbsp;Me&nbsp;Acha no&nbsp;Google, mais a&nbsp;Secretária&nbsp;IA ou&nbsp;o&nbsp;Vendedor&nbsp;IA. De&nbsp;bônus, o&nbsp;1º&nbsp;mês do&nbsp;Google em&nbsp;dia&nbsp;grátis.</small></span></label>
+        </div>
+        <p class="ct-nota" id="nota-pacote" hidden>A&nbsp;Empresa Completa já inclui site, identidade visual e&nbsp;Me&nbsp;Acha no&nbsp;Google. Marque também a&nbsp;IA: Secretária&nbsp;IA ou&nbsp;Vendedor&nbsp;IA.</p>
+        <p class="ag-erro" id="e-produto" hidden>Marque pelo menos uma&nbsp;solução.</p>
+        <p class="ag-erro" id="e-pacote" hidden>Na Empresa Completa, marque também a&nbsp;Secretária&nbsp;IA ou&nbsp;o&nbsp;Vendedor&nbsp;IA.</p>
+      </fieldset>
+
+      <!-- 1b. Forma de pagamento: só para pagamento único; o cliente só paga quando aprovar (NUCLEO §7, 18/12). Opcional: pode decidir depois. Mensalidade nunca parcela. -->
+      <fieldset class="ag-campo" id="bloco-pagamento" hidden>
+        <legend class="ag-q">Como prefere pagar quando aprovar? <span class="ag-dica">Opcional. Pode decidir&nbsp;depois.</span></legend>
+        <div class="prods prods-2">
+          <label class="prod"><input type="radio" name="forma_pagamento" value="pix"><span><b>Pix</b><small>À&nbsp;vista, quando você&nbsp;aprovar.</small></span></label>
+          <label class="prod"><input type="radio" name="forma_pagamento" value="cartao"><span><b>Cartão em&nbsp;até 6x sem&nbsp;juros</b><small>Uma vez só, quando você&nbsp;aprovar.</small></span></label>
+        </div>
+        <p class="ct-nota ct-aprovar">Você só&nbsp;paga quando aprovar. A&nbsp;gente cria, você&nbsp;vê, pede ajustes e&nbsp;só&nbsp;paga quando gostar. IA&nbsp;com&nbsp;15&nbsp;dias de&nbsp;teste&nbsp;grátis.</p>
+      </fieldset>
+
+      <!-- 1c. Mensalidades opcionais -->
+      <fieldset class="ag-campo" id="bloco-mensal" hidden>
+        <legend class="ag-q">Mensalidades opcionais <span class="ag-dica">Pode deixar para depois. Mensalidade não&nbsp;parcela.</span></legend>
+        <div class="prods prods-2">
+          <label class="prod" id="op-manutencao"><input type="checkbox" name="mensalidade" value="manutencao-site"><span><b>Manutenção do&nbsp;site</b><em>R$&nbsp;500/mês</em></span></label>
+          <label class="prod" id="op-google"><input type="checkbox" name="mensalidade" value="google-em-dia"><span><b>Google em&nbsp;dia</b><em>R$&nbsp;300/mês</em><small>O&nbsp;seu perfil no&nbsp;Google não fica parado. Qualquer pessoa pode sugerir mudança no&nbsp;seu telefone, horário ou&nbsp;endereço, e&nbsp;às&nbsp;vezes o&nbsp;Google aceita sozinho. Avaliação sem resposta derruba a&nbsp;sua posição. Post e&nbsp;foto novos ajudam você a&nbsp;aparecer. Todo mês você recebe um&nbsp;relatório com quantas pessoas viram a&nbsp;sua empresa, ligaram e&nbsp;pediram&nbsp;rota.</small></span></label>
+        </div>
+        <p class="ct-nota" id="nota-combo" hidden>Juntos, a&nbsp;manutenção do&nbsp;site e&nbsp;o&nbsp;Google em&nbsp;dia saem por R$&nbsp;650/mês em&nbsp;vez de&nbsp;R$&nbsp;800.</p>
+      </fieldset>
+
+      <!-- 2. Empresa -->
+      <div class="ag-campo">
+        <label class="ag-q" for="f-empresa">Nome da&nbsp;empresa</label>
+        <input id="f-empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" required>
+        <p class="ag-erro" id="e-empresa" hidden>Escreva o&nbsp;nome da&nbsp;empresa.</p>
+      </div>
+
+      <fieldset class="ag-campo" aria-describedby="e-segmento">
+        <legend class="ag-q">Segmento</legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="segmento" value="Bike elétrica e mobilidade" required><span>Bike elétrica e&nbsp;mobilidade</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Carros e motos"><span>Carros e&nbsp;motos</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Estética"><span>Estética</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Clínicas e consultórios"><span>Clínicas e&nbsp;consultórios</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Academias"><span>Academias</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Escolas e cursos"><span>Escolas e&nbsp;cursos</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Autopeças"><span>Autopeças</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Materiais e ferramentas"><span>Materiais e&nbsp;ferramentas</span></label>
+          <label class="chip"><input type="radio" name="segmento" value="Outro"><span>Outro</span></label>
+        </div>
+        <div class="ag-outro" id="bloco-outro" hidden>
+          <label class="sr" for="f-segmento-outro">Qual é&nbsp;o&nbsp;segmento?</label>
+          <input id="f-segmento-outro" name="segmento_outro" type="text" maxlength="80" placeholder="Qual é o segmento?">
+        </div>
+        <p class="ag-erro" id="e-segmento" hidden>Escolha o&nbsp;segmento da&nbsp;empresa.</p>
+      </fieldset>
+
+      <div class="ag-contato">
+        <div class="ag-campo">
+          <label class="ag-q" for="f-nome">Seu nome</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" maxlength="80" required>
+          <p class="ag-erro" id="e-nome" hidden>Escreva o&nbsp;seu&nbsp;nome.</p>
+        </div>
+        <div class="ag-campo">
+          <label class="ag-q" for="f-cidade">Cidade</label>
+          <input id="f-cidade" name="cidade" type="text" autocomplete="address-level2" maxlength="80" placeholder="Ex.: Vila Velha (ES)" required>
+          <p class="ag-erro" id="e-cidade" hidden>Escreva a&nbsp;cidade.</p>
+        </div>
+        <div class="ag-campo">
+          <label class="ag-q" for="f-whatsapp">WhatsApp com&nbsp;DDD</label>
+          <input id="f-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" maxlength="20" placeholder="(27) 99999-9999" required>
+          <p class="ag-erro" id="e-whatsapp" hidden>Confira o&nbsp;número, com&nbsp;o&nbsp;DDD.</p>
+        </div>
+        <div class="ag-campo">
+          <label class="ag-q" for="f-email">E-mail</label>
+          <input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" required>
+          <p class="ag-erro" id="e-email" hidden>Confira o&nbsp;e-mail.</p>
+        </div>
+        <div class="ag-campo">
+          <label class="ag-q" for="f-instagram">Instagram <span class="ct-opc">(opcional)</span></label>
+          <input id="f-instagram" name="instagram" type="text" maxlength="80" placeholder="@suaempresa" autocapitalize="off">
+        </div>
+        <div class="ag-campo">
+          <label class="ag-q" for="f-site-atual">Site atual <span class="ct-opc">(opcional)</span></label>
+          <input id="f-site-atual" name="site_atual" type="text" inputmode="url" maxlength="200" placeholder="suaempresa.com.br" autocapitalize="off">
+        </div>
+      </div>
+
+      <!-- 3. O que quer: texto ou áudio -->
+      <fieldset class="ag-campo" aria-describedby="e-pedido">
+        <legend class="ag-q">Conte o&nbsp;que você&nbsp;quer <span class="ag-dica">Escreva ou&nbsp;grave um&nbsp;áudio. Vale qualquer detalhe: o&nbsp;que&nbsp;a&nbsp;empresa faz, para quem vende, o&nbsp;que&nbsp;espera da&nbsp;solução.</span></legend>
+        <label class="sr" for="f-descricao">Descrição do&nbsp;pedido</label>
+        <textarea id="f-descricao" name="descricao" rows="5" maxlength="3000"></textarea>
+        <div class="ct-audio" id="ct-audio">
+          <p class="ct-ou">Prefere falar?</p>
+          <div class="ct-audio-ctl">
+            <button type="button" class="btn btn-contorno ct-gravar" id="bt-gravar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Gravar áudio</span></button>
+            <span class="ct-tempo" id="ct-tempo" aria-live="off" hidden>0:00</span>
+          </div>
+          <div class="ct-ouvir" id="ct-ouvir" hidden>
+            <audio id="ct-player" controls preload="metadata"></audio>
+            <div class="ct-audio-acoes">
+              <button type="button" class="ct-link" id="bt-regravar">Regravar</button>
+              <button type="button" class="ct-link" id="bt-apagar">Apagar o&nbsp;áudio</button>
+            </div>
+          </div>
+          <p class="ct-aviso" id="ct-audio-aviso" hidden></p>
+        </div>
+        <p class="ag-erro" id="e-pedido" hidden>Escreva o&nbsp;que você quer ou&nbsp;grave um&nbsp;áudio.</p>
+      </fieldset>
+
+      <!-- 4. Referências -->
+      <fieldset class="ag-campo">
+        <legend class="ag-q">Referências visuais <span class="ag-dica">Opcional. Sites, perfis ou&nbsp;marcas de&nbsp;que você gosta, e&nbsp;o&nbsp;seu logo, fotos ou&nbsp;materiais, se&nbsp;tiver.</span></legend>
+        <label class="sr" for="f-links">Links de&nbsp;referência</label>
+        <textarea id="f-links" name="links" rows="3" maxlength="1500" placeholder="Um link por linha" autocapitalize="off"></textarea>
+        <div class="ct-arquivos">
+          <label class="btn btn-contorno ct-anexar" for="f-arquivos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5 12.5 20a5.5 5.5 0 0 1-7.8-7.8l8.5-8.5a3.7 3.7 0 0 1 5.2 5.2l-8.5 8.5a1.8 1.8 0 0 1-2.6-2.6l7.8-7.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Anexar imagens ou&nbsp;PDF</label>
+          <input id="f-arquivos" class="sr" type="file" accept="image/*,application/pdf" multiple>
+          <p class="ct-dica">Até 10&nbsp;arquivos e&nbsp;15&nbsp;MB no&nbsp;total.</p>
+          <ul class="ct-lista" id="ct-lista"></ul>
+          <p class="ag-erro" id="e-arquivos" hidden></p>
+        </div>
+      </fieldset>
+
+      <div class="ag-mel" aria-hidden="true">
+        <label for="f-site">Deixe em branco</label>
+        <input id="f-site" name="site_url" type="text" tabindex="-1" autocomplete="off">
+      </div>
+
+      <!-- 5. Termos -->
+      <div class="ag-campo ct-termos">
+        <label class="ct-check" for="f-aceite"><input id="f-aceite" name="aceite" type="checkbox" value="sim" required><span>Li e&nbsp;concordo com os&nbsp;<a href="../termos/v1-2026-12-18/" target="_blank" rel="noopener">Termos de&nbsp;Contratação</a>.</span></label>
+        <p class="ct-sem-garantia">Nenhum produto da&nbsp;Vértice garante vendas, número de&nbsp;clientes, faturamento ou&nbsp;posição no&nbsp;Google.</p>
+        <p class="ag-erro" id="e-aceite" hidden>Para enviar, marque que leu e&nbsp;concorda com os&nbsp;Termos.</p>
+      </div>
+
+      <div class="ag-enviar">
+        <button class="btn btn-dark ag-btn" type="submit">Enviar pedido <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p class="ag-lgpd">Usamos estes dados, os&nbsp;arquivos e&nbsp;o&nbsp;áudio só para fazer o&nbsp;que você contratou e&nbsp;falar com&nbsp;você sobre isso. Veja a&nbsp;<a href="../politica-de-privacidade.html">Política de&nbsp;Privacidade</a>.</p>
+      </div>
+      <p class="ag-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <div class="ct-ok" id="ct-ok" tabindex="-1" hidden>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <h2>Recebemos.</h2>
+      <p id="ct-ok-msg">Você recebe no&nbsp;WhatsApp o&nbsp;próximo&nbsp;passo. Só&nbsp;paga quando&nbsp;aprovar.</p>
+      <a class="btn btn-dark" href="../index.html">Voltar ao site</a>
+    </div>
+  </div>
+</main>
+
+<footer class="footer" style="padding-bottom:28px">
+  <div class="container"><div class="copy" style="margin-top:0;padding-top:0;border:0"><span>© 2026 Vértice&nbsp;Resolve. Todos os&nbsp;direitos&nbsp;reservados.</span></div></div>
+</footer>
+
+<script>
+(function () {
+  /* URL do webhook do n8n (frente Atendimento): vem do site.config.json, chave webhook_contratacao, pelo montar.py */
+  var WEBHOOK = '';
+  var TERMO_VERSAO = 'v1-2026-12-18';
+  var WA = 'https://wa.me/5527996304297';
+  var MAX_ARQ = 10, MAX_MB = 10, MAX_TOTAL_MB = 15, MAX_AUDIO_S = 300;
+
+  var f = document.getElementById('form-contratar');
+  var btn = f.querySelector('.ag-btn');
+  var status = f.querySelector('.ag-status');
+  var zap = document.getElementById('f-whatsapp');
+  var outro = document.getElementById('bloco-outro');
+  var campoOutro = document.getElementById('f-segmento-outro');
+  var notaPacote = document.getElementById('nota-pacote');
+  var qs = new URLSearchParams(location.search);
+  var origem = (qs.get('origem') || qs.get('de') || 'site').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40) || 'site';
+
+  /* produto vindo do link (ex.: /contratar/?produto=site) */
+  (qs.get('produto') || '').split(',').forEach(function (p) {
+    var c = f.querySelector('input[name="produto"][value="' + p.replace(/[^a-z_]/g, '') + '"]');
+    if (c) c.checked = true;
+  });
+
+  function produtos() {
+    return Array.prototype.map.call(f.querySelectorAll('input[name="produto"]:checked'), function (c) { return c.value; });
+  }
+  function marca(v, on) { var c = f.querySelector('input[name="produto"][value="' + v + '"]'); if (c) c.checked = on; }
+  function ajustaPacote() { notaPacote.hidden = produtos().indexOf('empresa_completa') < 0; ajustaPagamento(); }
+  var COM_ENTRADA = ['site', 'identidade_visual', 'me_acha_no_google', 'empresa_completa'];
+  var blocoPag = document.getElementById('bloco-pagamento');
+  var blocoMensal = document.getElementById('bloco-mensal');
+  function tem(v) { return produtos().indexOf(v) >= 0; }
+  function ajustaPagamento() {
+    blocoPag.hidden = !produtos().some(function (x) { return COM_ENTRADA.indexOf(x) >= 0; });
+    var comSite = tem('site') || tem('empresa_completa');
+    var comGoogle = tem('me_acha_no_google') || tem('empresa_completa');
+    document.getElementById('op-manutencao').hidden = !comSite;
+    document.getElementById('op-google').hidden = !comGoogle;
+    if (!comSite) f.querySelector('input[value="manutencao-site"]').checked = false;
+    if (!comGoogle) f.querySelector('input[value="google-em-dia"]').checked = false;
+    blocoMensal.hidden = !comSite && !comGoogle;
+    document.getElementById('nota-combo').hidden = mensalidades().length < 2;
+  }
+  function mensalidades() {
+    return Array.prototype.map.call(f.querySelectorAll('input[name="mensalidade"]:checked'), function (c) { return c.value; });
+  }
+  ajustaPacote();
+
+  f.addEventListener('change', function (e) {
+    var t = e.target;
+    if (t.name === 'produto' && t.checked) {
+      /* Vendedor IA já faz tudo da Secretária: uma IA só */
+      if (t.value === 'secretaria_ia') marca('vendedor_ia', false);
+      if (t.value === 'vendedor_ia') marca('secretaria_ia', false);
+      /* a Empresa Completa já inclui site, identidade e Google */
+      if (t.value === 'empresa_completa') ['site', 'identidade_visual', 'me_acha_no_google'].forEach(function (v) { marca(v, false); });
+      if (['site', 'identidade_visual', 'me_acha_no_google'].indexOf(t.value) >= 0) marca('empresa_completa', false);
+    }
+    if (t.name === 'produto') { ajustaPacote(); limpaErro('pacote'); }
+    if (t.name === 'mensalidade') ajustaPagamento();
+    if (t.name === 'segmento') {
+      outro.hidden = t.value !== 'Outro';
+      if (!outro.hidden) campoOutro.focus();
+    }
+    limpaErro(t.name);
+  });
+  f.addEventListener('input', function (e) { limpaErro(e.target.name === 'descricao' ? 'pedido' : e.target.name); });
+
+  /* máscara leve do WhatsApp: (27) 99999-9999 */
+  zap.addEventListener('input', function () {
+    var d = zap.value.replace(/\D/g, '');
+    if (d.length > 11 && d.indexOf('55') === 0) d = d.slice(2);
+    d = d.slice(0, 11);
+    var t = d;
+    if (d.length > 2) t = '(' + d.slice(0, 2) + ') ' + d.slice(2);
+    if (d.length > 7) t = '(' + d.slice(0, 2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(-4);
+    zap.value = t;
+  });
+
+  function limpaErro(nome) {
+    var map = { segmento_outro: 'segmento' };
+    var el = document.getElementById('e-' + (map[nome] || nome));
+    if (el) el.hidden = true;
+    if (!btn.disabled && !f.querySelector('.ag-erro:not([hidden])')) status.textContent = '';
+  }
+  function valor(nome) {
+    var el = f.querySelector('[name="' + nome + '"]:checked') || f.querySelector('[name="' + nome + '"]:not([type="radio"]):not([type="checkbox"])');
+    return el ? el.value.trim() : '';
+  }
+
+  /* ---------- arquivos ---------- */
+  var arquivos = [];
+  var inpArq = document.getElementById('f-arquivos');
+  var lista = document.getElementById('ct-lista');
+  var eArq = document.getElementById('e-arquivos');
+  function mb(n) { return n < 1048576 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1).replace('.', ',') + ' MB'; }
+  function desenhaLista() {
+    lista.innerHTML = '';
+    arquivos.forEach(function (a, i) {
+      var li = document.createElement('li');
+      var nome = document.createElement('span'); nome.textContent = a.name + ' (' + mb(a.size) + ')';
+      var tira = document.createElement('button'); tira.type = 'button'; tira.className = 'ct-link'; tira.textContent = 'Tirar';
+      tira.setAttribute('aria-label', 'Tirar ' + a.name);
+      tira.addEventListener('click', function () { arquivos.splice(i, 1); desenhaLista(); });
+      li.appendChild(nome); li.appendChild(tira); lista.appendChild(li);
+    });
+  }
+  inpArq.addEventListener('change', function () {
+    var recusados = [];
+    Array.prototype.forEach.call(inpArq.files, function (a) {
+      var tipoOk = /^image\//.test(a.type) || a.type === 'application/pdf';
+      if (!tipoOk) recusados.push(a.name + ': só imagem ou PDF');
+      else if (a.size > MAX_MB * 1048576) recusados.push(a.name + ': passa de ' + MAX_MB + ' MB');
+      else if (arquivos.length >= MAX_ARQ) recusados.push(a.name + ': limite de ' + MAX_ARQ + ' arquivos');
+      else arquivos.push(a);
+    });
+    inpArq.value = '';
+    eArq.hidden = !recusados.length;
+    eArq.textContent = recusados.length ? 'Não entrou: ' + recusados.join('; ') + '.' : '';
+    desenhaLista();
+  });
+
+  /* ---------- áudio (gravado na página) ---------- */
+  var btGravar = document.getElementById('bt-gravar');
+  var rotGravar = btGravar.querySelector('span');
+  var tempo = document.getElementById('ct-tempo');
+  var ouvir = document.getElementById('ct-ouvir');
+  var player = document.getElementById('ct-player');
+  var avisoAudio = document.getElementById('ct-audio-aviso');
+  var rec = null, partes = [], audioBlob = null, audioUrl = '', relogio = null, inicio = 0, stream = null;
+  var podeGravar = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+  if (!podeGravar) {
+    btGravar.disabled = true;
+    avisoAudio.hidden = false;
+    avisoAudio.textContent = 'Este navegador não grava áudio aqui. Escreva o pedido no campo acima.';
+  }
+  function fmt(s) { return Math.floor(s / 60) + ':' + ('0' + Math.floor(s % 60)).slice(-2); }
+  function tipoAudio() {
+    var tipos = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
+    for (var i = 0; i < tipos.length; i++) if (MediaRecorder.isTypeSupported && MediaRecorder.isTypeSupported(tipos[i])) return tipos[i];
+    return '';
+  }
+  function apagaAudio() {
+    if (audioUrl) URL.revokeObjectURL(audioUrl);
+    audioBlob = null; audioUrl = ''; player.removeAttribute('src');
+    ouvir.hidden = true;
+    rotGravar.textContent = 'Gravar áudio';
+  }
+  function para() {
+    if (rec && rec.state !== 'inactive') rec.stop();
+  }
+  function grava() {
+    avisoAudio.hidden = true;
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(function (s) {
+      stream = s; partes = [];
+      var tp = tipoAudio();
+      rec = tp ? new MediaRecorder(s, { mimeType: tp }) : new MediaRecorder(s);
+      rec.ondataavailable = function (e) { if (e.data && e.data.size) partes.push(e.data); };
+      rec.onstop = function () {
+        clearInterval(relogio);
+        stream.getTracks().forEach(function (t) { t.stop(); });
+        audioBlob = new Blob(partes, { type: rec.mimeType || tp || 'audio/webm' });
+        audioUrl = URL.createObjectURL(audioBlob);
+        player.src = audioUrl;
+        ouvir.hidden = false;
+        tempo.hidden = true;
+        btGravar.classList.remove('gravando');
+        btGravar.hidden = true;
+        limpaErro('pedido');
+      };
+      rec.start();
+      inicio = Date.now();
+      tempo.textContent = '0:00'; tempo.hidden = false;
+      btGravar.classList.add('gravando');
+      rotGravar.textContent = 'Parar';
+      relogio = setInterval(function () {
+        var s = (Date.now() - inicio) / 1000;
+        tempo.textContent = fmt(s);
+        if (s >= MAX_AUDIO_S) para();
+      }, 250);
+    }).catch(function () {
+      avisoAudio.hidden = false;
+      avisoAudio.textContent = 'Não deu para usar o microfone. Libere o acesso no navegador ou escreva o pedido no campo acima.';
+    });
+  }
+  btGravar.addEventListener('click', function () {
+    if (rec && rec.state === 'recording') para(); else grava();
+  });
+  document.getElementById('bt-regravar').addEventListener('click', function () { apagaAudio(); btGravar.hidden = false; grava(); });
+  document.getElementById('bt-apagar').addEventListener('click', function () { apagaAudio(); btGravar.hidden = false; btGravar.focus(); });
+
+  /* ---------- envio ---------- */
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (btn.disabled) return;
+    if (rec && rec.state === 'recording') { status.textContent = 'Pare a gravação antes de enviar.'; return; }
+    var prods = produtos();
+    var seg = valor('segmento'), segOutro = valor('segmento_outro');
+    var fone = zap.value.replace(/\D/g, '');
+    var erros = [];
+    if (!prods.length) erros.push('produto');
+    else if (prods.indexOf('empresa_completa') >= 0 && prods.indexOf('secretaria_ia') < 0 && prods.indexOf('vendedor_ia') < 0) erros.push('pacote');
+    if (!valor('empresa')) erros.push('empresa');
+    if (!seg || (seg === 'Outro' && !segOutro)) erros.push('segmento');
+    if (!valor('cidade')) erros.push('cidade');
+    if (!valor('nome')) erros.push('nome');
+    if (fone.length < 10 || fone.length > 11) erros.push('whatsapp');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(valor('email'))) erros.push('email');
+    if (!valor('descricao') && !audioBlob) erros.push('pedido');
+    if (!document.getElementById('f-aceite').checked) erros.push('aceite');
+    erros.forEach(function (n) { document.getElementById('e-' + n).hidden = false; });
+    if (erros.length) {
+      var alvo = document.getElementById('e-' + erros[0]).closest('.ag-campo');
+      alvo.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      var foco = alvo.querySelector('input:not([type="radio"]):not([type="checkbox"]),textarea') || alvo.querySelector('input');
+      if (foco) foco.focus({ preventScroll: true });
+      status.textContent = 'Falta preencher ' + (erros.length === 1 ? '1 campo.' : erros.length + ' campos.');
+      return;
+    }
+    var total = arquivos.reduce(function (s, a) { return s + a.size; }, audioBlob ? audioBlob.size : 0);
+    if (total > MAX_TOTAL_MB * 1048576) { status.textContent = 'Os anexos passam de ' + MAX_TOTAL_MB + ' MB no total. Tire algum arquivo e envie de novo.'; return; }
+
+    var fd = new FormData();
+    /* nomes de campo do VRT-9 (n8n, frente Atendimento): produto = o principal, plano_ia = a IA, produtos = tudo o que foi marcado */
+    var slug = function (x) { return x.replace(/_/g, '-'); };
+    var ias = prods.filter(function (x) { return /_ia$/.test(x); });
+    var outros = ['empresa_completa', 'site', 'identidade_visual', 'me_acha_no_google'].filter(function (x) { return prods.indexOf(x) >= 0; });
+    fd.append('produto', slug(outros[0] || ias[0]));
+    fd.append('plano_ia', ias.length ? slug(ias[0]) : '');
+    fd.append('produtos', prods.map(slug).join(','));
+    fd.append('forma_pagamento', blocoPag.hidden ? '' : valor('forma_pagamento'));
+    fd.append('mensalidades', mensalidades().join(','));
+    fd.append('empresa', valor('empresa'));
+    fd.append('ramo', seg === 'Outro' ? ('Outro: ' + segOutro).slice(0, 80) : seg);
+    fd.append('cidade', valor('cidade'));
+    fd.append('nome_contato', valor('nome'));
+    fd.append('whatsapp', fone);
+    fd.append('email', valor('email').toLowerCase());
+    fd.append('instagram', valor('instagram'));
+    fd.append('site_atual', valor('site_atual'));
+    fd.append('descricao', valor('descricao'));
+    fd.append('referencias_links', valor('links'));
+    fd.append('aceite', 'sim');
+    fd.append('termo_versao', TERMO_VERSAO);
+    fd.append('termo_url', location.origin + '/termos/' + TERMO_VERSAO + '/');
+    fd.append('aceite_em', new Date().toISOString());
+    fd.append('origem', origem);
+    fd.append('site_url', valor('site_url'));
+    arquivos.forEach(function (a, i) { fd.append('arquivo_' + (i + 1), a, a.name); });
+    if (audioBlob) fd.append('audio', audioBlob, 'audio.' + (/mp4/.test(audioBlob.type) ? 'm4a' : /ogg/.test(audioBlob.type) ? 'ogg' : 'webm'));
+
+    /* robô preencheu o campo escondido: finge que enviou */
+    if (valor('site_url')) { sucesso(prods); return; }
+    if (!/^https:\/\//.test(WEBHOOK) || !window.fetch) {
+      status.innerHTML = 'Esta é uma prévia do site: o envio está desligado e nada foi enviado.';
+      return;
+    }
+    btn.disabled = true;
+    status.textContent = 'Enviando...';
+    /* multipart/form-data: pedido simples, sem preflight */
+    fetch(WEBHOOK, { method: 'POST', body: fd })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json().catch(function () { return { ok: true }; }); })
+      .then(function (j) { if (j && j.ok === false) throw new Error('recusado'); sucesso(); })
+      .catch(function () {
+        btn.disabled = false;
+        status.innerHTML = 'Não deu para enviar agora. Tente de novo em instantes ou fale com a gente pelo <a href="' + WA + '" target="_blank" rel="noopener">WhatsApp</a>.';
+      });
+  });
+
+  function sucesso() {
+    f.hidden = true;
+    document.querySelector('.ag-sub').hidden = true;
+    var ok = document.getElementById('ct-ok');
+    ok.hidden = false;
+    ok.focus();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+})();
+</script>
+</body>
+</html>
