@@ -1,7 +1,7 @@
 {
-  "name": "Vértice | Atendimento com IA no WhatsApp e no Instagram",
+  "name": "Vértice | Atendimento com IA no WhatsApp",
   "short_name": "Vértice",
-  "description": "IA sob medida para o WhatsApp e o Instagram da sua empresa. Responde em segundos, 24 horas por dia.",
+  "description": "IA sob medida para o WhatsApp da sua empresa. Responde, agenda, remarca e cancela, 24 horas por dia.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

@@ -470,3 +470,13 @@ legend.ag-q{margin-bottom:12px;float:none}
   #assistente .dono>div:first-child{grid-column:1;grid-row:2}
   #assistente .dono>.demo{grid-column:2;grid-row:1/span 2;align-self:center;justify-self:center;width:100%}
 }
+/* 18/12/2026 · home de 6 blocos: selo do teste (só IA de atendimento) e botão único */
+.garantia-mini{display:flex;align-items:center;gap:10px;margin-top:18px;font:600 1.02rem/1.35 var(--body);color:var(--claro)}
+.garantia-mini svg,.garantia-planos svg{width:24px;height:24px;padding:4px;border-radius:50%;background:var(--limao);color:var(--preto);flex:none}
+.garantia-planos{display:flex;align-items:center;gap:12px;margin-top:28px;font:500 1.08rem/1.4 var(--body)}
+.garantia-planos b{font-weight:700}
+.precos-cta{margin-top:20px}
+#o-que-faz .passos h3{font-size:clamp(1.4rem,2.1vw,1.65rem)}
+@media(max-width:599px){.hero .cta-row .btn,.precos-cta .btn{width:100%;justify-content:center}}
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.9rem);max-width:15ch;line-height:1.02}
+.hero h1 .nw{white-space:nowrap}
