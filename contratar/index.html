@@ -11,7 +11,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../styles.css?v=44">
+<link rel="stylesheet" href="../styles.css?v=45">
 </head>
 <body class="pg-agendar pg-contratar">
 <a class="skip" href="#form-contratar">Pular para o formulário</a>
@@ -167,8 +167,9 @@
       <section class="ct-etapa" data-etapa="4" data-titulo="Detalhes" hidden>
         <p class="ct-nota" id="nota-prazo">Nosso prazo: até <b class="ct-prazo">7&nbsp;dias úteis</b>, contados do&nbsp;dia em&nbsp;que recebemos as&nbsp;informações e&nbsp;os&nbsp;acessos pedidos aqui.</p>
 
-        <fieldset class="ag-campo" aria-describedby="e-pedido">
-          <legend class="ag-q">O&nbsp;que você quer? <span class="ag-dica">Escreva ou&nbsp;grave um&nbsp;áudio. O&nbsp;que&nbsp;a&nbsp;empresa faz, para quem vende, o&nbsp;que&nbsp;espera da&nbsp;solução.</span></legend>
+        <fieldset class="ag-campo">
+          <legend class="ag-q">O&nbsp;que você quer? <span class="ag-dica">O&nbsp;que&nbsp;a&nbsp;empresa faz, para quem vende, o&nbsp;que&nbsp;espera da&nbsp;solução.</span></legend>
+          <p class="ct-facil">Do&nbsp;jeito mais fácil: escreva pouco ou&nbsp;nada. Grave um&nbsp;áudio aqui embaixo e, nas&nbsp;próximas etapas, cole links e&nbsp;mande arquivos e&nbsp;prints. Com&nbsp;áudio ou&nbsp;arquivo, este campo não&nbsp;é&nbsp;obrigatório.</p>
           <label class="sr" for="f-descricao">O&nbsp;que você quer</label>
           <textarea id="f-descricao" name="descricao" rows="5" maxlength="4000"></textarea>
           <div class="ct-audio" id="ct-audio">
@@ -187,11 +188,11 @@
             <p class="ct-dica">Até 5&nbsp;minutos. Áudio que&nbsp;já está no&nbsp;celular vai na&nbsp;etapa de&nbsp;arquivos.</p>
             <p class="ct-aviso" id="ct-audio-aviso" hidden></p>
           </div>
-          <p class="ag-erro" id="e-pedido" hidden>Escreva o&nbsp;que você quer ou&nbsp;grave um&nbsp;áudio.</p>
         </fieldset>
 
         <div class="ag-campo">
           <label class="ag-q" for="f-nao-quer">O&nbsp;que você não&nbsp;quer <span class="ct-opc">(opcional)</span></label>
+          <p class="ct-facil">Pode ser só uma frase. Se&nbsp;preferir, grave um&nbsp;áudio ou&nbsp;mande um&nbsp;print do&nbsp;que não&nbsp;gosta, nas&nbsp;próximas etapas.</p>
           <textarea id="f-nao-quer" name="nao_quer" rows="3" maxlength="1500" placeholder="Ex.: cores, palavras ou um jeito de falar que não combina com a empresa"></textarea>
         </div>
         <div class="ag-campo">
@@ -211,6 +212,39 @@
           <p class="ag-erro" id="e-horario" hidden>Escreva o&nbsp;horário.</p>
         </div>
 
+        <!-- Cores e estilo, com prévia ao vivo (site, identidade ou empresa_completa) -->
+        <div class="ct-bloco" id="bloco-visual" hidden>
+          <h2 class="ct-bloco-h">Cores e&nbsp;estilo</h2>
+          <div class="ag-campo">
+            <label class="ag-q" for="f-id-cores">Cores <span class="ag-dica">As que você gosta e&nbsp;as que você não&nbsp;quer. Escreva ou&nbsp;toque nas&nbsp;cores.</span></label>
+            <input id="f-id-cores" name="id_cores" type="text" maxlength="300" placeholder="Ex.: azul marinho e dourado; não quero vermelho">
+            <div class="ct-sw" id="ct-sw" role="group" aria-label="Cores para escolher"></div>
+          </div>
+          <div class="ag-campo">
+            <label class="ag-q" for="f-id-estilo">Estilo</label>
+            <input id="f-id-estilo" name="id_estilo" type="text" maxlength="300" placeholder="Ex.: moderno, clássico, divertido, sóbrio">
+          </div>
+          <div class="ct-previa" id="ct-previa-w" hidden>
+            <p class="ct-previa-t">Prévia</p>
+            <div class="ct-prev" id="ct-prev" aria-hidden="true">
+              <figure class="ct-mod" id="mod-site" hidden>
+                <div class="pv"><div class="pv-nav"><b class="pv-nome pv-n">Sua empresa</b><span></span><span></span></div>
+                <div class="pv-hero"><p class="pv-tit pv-n">Sua empresa</p><p class="pv-sub">A&nbsp;frase que chama o&nbsp;cliente</p><span class="pv-bt">Fale com a&nbsp;gente</span></div></div>
+                <figcaption>Topo do&nbsp;site</figcaption>
+              </figure>
+              <figure class="ct-mod" id="mod-id" hidden>
+                <div class="pv pv-card"><div class="pv-logo"><i class="pv-mono">S</i><b class="pv-nome pv-n">Sua empresa</b></div><div class="pv-pal" id="pv-pal"></div><span class="pv-linha"></span><span class="pv-linha curta"></span></div>
+                <figcaption>Cartão da&nbsp;marca</figcaption>
+              </figure>
+              <figure class="ct-mod" id="mod-post" hidden>
+                <div class="pv pv-post"><p class="pv-ptit pv-n">Sua empresa</p><p class="pv-ptxt">Sua frase aqui</p><span class="pv-bt">Saiba mais</span></div>
+                <figcaption>Post do&nbsp;Instagram</figcaption>
+              </figure>
+            </div>
+            <p class="ct-dica">É&nbsp;só uma ilustração para você ver as&nbsp;cores e&nbsp;o&nbsp;estilo juntos. O&nbsp;design de&nbsp;verdade a&nbsp;gente cria com você.</p>
+          </div>
+        </div>
+
         <!-- Identidade visual (identidade_visual ou empresa_completa) -->
         <div class="ct-bloco" id="bloco-id" hidden>
           <h2 class="ct-bloco-h">Identidade visual</h2>
@@ -221,14 +255,6 @@
               <label class="chip"><input type="radio" name="id_situacao" value="renovar"><span>Renovar a&nbsp;que já&nbsp;tenho</span></label>
             </div>
           </fieldset>
-          <div class="ag-campo">
-            <label class="ag-q" for="f-id-cores">Cores <span class="ag-dica">As que você gosta e&nbsp;as que você não&nbsp;quer.</span></label>
-            <input id="f-id-cores" name="id_cores" type="text" maxlength="300">
-          </div>
-          <div class="ag-campo">
-            <label class="ag-q" for="f-id-estilo">Estilo</label>
-            <input id="f-id-estilo" name="id_estilo" type="text" maxlength="300" placeholder="Ex.: moderno, clássico, divertido, sóbrio">
-          </div>
           <div class="ag-campo">
             <label class="ag-q" for="f-id-transmite">O&nbsp;que a&nbsp;marca precisa&nbsp;passar</label>
             <input id="f-id-transmite" name="id_transmite" type="text" maxlength="300" placeholder="Ex.: confiança, preço justo, rapidez">
@@ -241,6 +267,11 @@
           <div class="ag-campo">
             <label class="ag-q" for="f-site-paginas">Páginas que o&nbsp;site precisa&nbsp;ter</label>
             <input id="f-site-paginas" name="site_paginas" type="text" maxlength="400" placeholder="Ex.: início, serviços, contato">
+          </div>
+          <div class="ag-campo">
+            <label class="ag-q" for="f-site-bonitos">Sites que você acha bonitos <span class="ct-opc">(opcional)</span></label>
+            <p class="ag-dica ct-dica-b">Cole um&nbsp;link por&nbsp;linha. Se&nbsp;quiser, diga o&nbsp;que você gosta em&nbsp;cada um.</p>
+            <textarea id="f-site-bonitos" name="site_bonitos" rows="3" maxlength="1500" autocapitalize="off" placeholder="Ex.:&#10;https://exemplo.com.br (gosto do&nbsp;topo e&nbsp;das&nbsp;fotos grandes)&#10;https://outroexemplo.com.br"></textarea>
           </div>
           <div class="ag-campo">
             <label class="ag-q" for="f-site-textos">Textos <span class="ag-dica">Cole o&nbsp;que&nbsp;já&nbsp;tem ou&nbsp;conte o&nbsp;que não&nbsp;pode&nbsp;faltar.</span></label>
@@ -305,6 +336,9 @@
       <!-- ETAPA 5. Arquivos -->
       <section class="ct-etapa" data-etapa="5" data-titulo="Arquivos" hidden>
         <p class="ct-intro">Tudo aqui é&nbsp;opcional, mas ajuda a&nbsp;gente a&nbsp;acertar de&nbsp;primeira. Limite: 10&nbsp;MB por&nbsp;arquivo e&nbsp;15&nbsp;MB somando tudo. Fotos grandes são reduzidas&nbsp;sozinhas.</p>
+        <div class="ag-campo" id="c-pedido-arq">
+          <p class="ag-erro" id="e-pedido_arq" hidden>Falta contar o&nbsp;que você quer. Mande ao&nbsp;menos um&nbsp;arquivo, print ou&nbsp;áudio aqui, ou&nbsp;<button type="button" class="ct-link" id="bt-ao-pedido">volte à&nbsp;etapa 4</button> para escrever ou&nbsp;gravar.</p>
+        </div>
         <div class="ag-campo ct-grupo" data-grupo="logo">
           <p class="ag-q">Logo <span class="ag-dica">Se&nbsp;já&nbsp;tiver. Melhor em&nbsp;PNG, SVG, PDF ou&nbsp;AI.</span></p>
           <div class="ct-arquivos">
@@ -432,6 +466,7 @@
     if (!comGoogle) f.querySelector('input[value="google-em-dia"]').checked = false;
     $('bloco-mensal').hidden = !comSite && !comGoogle;
     $('nota-combo').hidden = mensalidades().length < 2;
+    $('bloco-visual').hidden = !comSite && !comId;
     $('bloco-id').hidden = !comId;
     $('bloco-site').hidden = !comSite;
     $('bloco-google').hidden = !comGoogle;
@@ -442,6 +477,7 @@
     $('bloco-horario').hidden = !comGoogle && !ia;
     Array.prototype.forEach.call(document.querySelectorAll('.ct-prazo'), function (el) { el.innerHTML = prazo(); });
     $('ok-ia').hidden = !ia;
+    if (previaPronta) atualizaPrev();
   }
   ajusta();
 
@@ -462,6 +498,7 @@
       if (!$('bloco-outro').hidden) $('f-segmento-outro').focus();
     }
     if (t.name !== 'cnpj') limpaErro(t.name); /* o erro do CNPJ/CPF é do próprio conferidor */
+    if (t.type === 'file') limpaErro('pedido_arq');
   });
   f.addEventListener('input', function (e) { if (e.target.name !== 'cnpj') limpaErro(e.target.name === 'descricao' ? 'pedido' : e.target.name); });
 
@@ -561,6 +598,99 @@
       docEl.value = ''; docErro.hidden = true; docMsg(''); consultaN++; consultaDoc = ''; consultaRes = '';
     });
   });
+
+  /* ---------- prévia ao vivo das cores e do estilo (só ilustração) ---------- */
+  var previaPronta = false;
+  var CORES = [['azul marinho','#14274E'],['azul escuro','#14274E'],['azul claro','#7DB4F0'],['azul bebe','#A9CCF5'],['verde limao','#A6E22E'],['verde agua','#7FD6C2'],['verde escuro','#14532D'],['verde claro','#8FD19E'],['vermelho escuro','#8E1B1B'],['rosa claro','#F6B8D2'],['rosa choque','#E0218A'],['off white','#F4F0E6'],['azul petroleo','#0F4C5C'],['petroleo','#0F4C5C'],['azul','#1F5FBF'],['verde','#1E8A4C'],['vermelho','#D62828'],['amarelo','#F4C20D'],['laranja','#F07F1A'],['roxo','#6A3FB5'],['violeta','#6A3FB5'],['lilas','#B08FE0'],['rosa','#E86AA6'],['pink','#E0218A'],['preto','#111111'],['branco','#FFFFFF'],['cinza','#8A8F98'],['grafite','#33373D'],['marrom','#6B4226'],['bege','#E8DCC4'],['creme','#F3EAD3'],['dourado','#C9A227'],['prata','#B8BCC4'],['vinho','#6E1A2E'],['bordo','#6E1A2E'],['turquesa','#17A2A2'],['terracota','#C0603E'],['salmao','#F4A38C'],['coral','#F2705A'],['mostarda','#D9A21B']];
+  CORES.sort(function (a, b) { return b[0].length - a[0].length; });
+  var BOLINHAS = ['preto', 'branco', 'cinza', 'azul marinho', 'azul', 'turquesa', 'verde', 'verde limao', 'amarelo', 'dourado', 'laranja', 'vermelho', 'vinho', 'rosa', 'roxo', 'marrom', 'bege'];
+  var ESTILOS = [
+    [/moderno|atual|tecnolog|inovador|ousado|arrojado/, { f: '"Helvetica Neue",Arial,sans-serif', w: 800, r: 10, l: '-.02em' }],
+    [/classic|tradicion|elegante|sofistic|luxo|refinado|requintado/, { f: 'Georgia,"Times New Roman",serif', w: 400, r: 2, l: '0' }],
+    [/diverti|jovem|alegre|descontra|colorid|criativ|lúdic|ludic/, { f: '"Trebuchet MS","Arial Rounded MT Bold",Arial,sans-serif', w: 800, r: 22, l: '0' }],
+    [/sobri|serio|corporativ|profission|formal|discret/, { f: 'Arial,sans-serif', w: 600, r: 3, l: '.02em' }],
+    [/minimal|clean|simples|limpo|leve/, { f: '"Helvetica Neue",Arial,sans-serif', w: 300, r: 0, l: '.01em' }]
+  ];
+  var ESTILO_PADRAO = { f: 'Arial,sans-serif', w: 700, r: 8, l: '0' };
+  function semAcento(t) { return t.normalize ? t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase() : t.toLowerCase(); }
+  /* frases com "não", "sem", "evitar"... valem como cor ou estilo que a pessoa NÃO quer */
+  function trechosQueQuer(t) {
+    return semAcento(t).split(/[,;.\n]+|\s+mas\s+/).filter(function (c) { return c.trim() && !/\b(nao|sem|evit\w*|odei\w*|detest\w*|nada de|menos)\b/.test(c); });
+  }
+  function leCores(texto) {
+    var achadas = [];
+    trechosQueQuer(texto).forEach(function (c, ordem) {
+      var w = ' ' + c + ' ', m;
+      CORES.forEach(function (par) {
+        var re = new RegExp('(^|[^a-z])(' + par[0].replace(/ /g, '[ -]') + ')(?![a-z])');
+        while ((m = re.exec(w))) {
+          var i = m.index + m[1].length;
+          achadas.push({ ordem: ordem * 1000 + i, nome: par[0], hex: par[1] });
+          w = w.slice(0, i) + new Array(m[2].length + 1).join('_') + w.slice(i + m[2].length);
+        }
+      });
+      var h, rh = /#([0-9a-f]{6}|[0-9a-f]{3})(?![0-9a-f])/g;
+      while ((h = rh.exec(c))) achadas.push({ ordem: ordem * 1000 + h.index, nome: '#' + h[1], hex: '#' + (h[1].length === 3 ? h[1].replace(/./g, '$&$&') : h[1]) });
+    });
+    achadas.sort(function (a, b) { return a.ordem - b.ordem; });
+    var out = [];
+    achadas.forEach(function (a) { if (!out.some(function (o) { return o.hex.toLowerCase() === a.hex.toLowerCase(); })) out.push(a); });
+    return out.slice(0, 5);
+  }
+  function leEstilo(texto) {
+    var melhor = null, pos = 1e9;
+    trechosQueQuer(texto).forEach(function (c, ordem) {
+      ESTILOS.forEach(function (e) { var m = e[0].exec(c); if (m && ordem * 1000 + m.index < pos) { pos = ordem * 1000 + m.index; melhor = e[1]; } });
+    });
+    return melhor;
+  }
+  function luz(hex) {
+    var n = parseInt(hex.slice(1), 16), r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+    return (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+  }
+  function textoSobre(hex) { return luz(hex) > 0.6 ? '#111111' : '#FFFFFF'; }
+  var prevEl = $('ct-prev'), prevW = $('ct-previa-w'), coresEl = $('f-id-cores'), estiloEl = $('f-id-estilo'), swEl = $('ct-sw');
+  BOLINHAS.forEach(function (nome) {
+    var par = CORES.filter(function (c) { return c[0] === nome; })[0];
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'ct-bol'; b.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-label', nome === 'verde limao' ? 'verde limão' : nome); b.title = nome === 'verde limao' ? 'verde limão' : nome;
+    b.setAttribute('data-cor', nome); b.style.setProperty('--c', par[1]);
+    b.addEventListener('click', function () {
+      var rot = b.title, v = coresEl.value;
+      var re = new RegExp('(^|[^a-zA-ZÀ-ú])' + rot.replace(/ /g, '[ -]') + '(?![a-zA-ZÀ-ú])', 'i');
+      if (re.test(v)) v = v.replace(re, '$1').replace(/\s+e\s*(?=[,;.]|$)/g, '').replace(/^\s*e\s+/, '').replace(/\s*,\s*,+/g, ',').replace(/^[\s,;.]+|[\s,]+$/g, '').replace(/\s{2,}/g, ' ').replace(/\s+([,;.])/g, '$1');
+      else v = (v.trim() ? v.trim().replace(/[,;]$/, '') + ', ' : '') + rot;
+      coresEl.value = v.slice(0, 300);
+      atualizaPrev();
+    });
+    swEl.appendChild(b);
+  });
+  function atualizaPrev() {
+    var P = leCores(coresEl.value), est = leEstilo(estiloEl.value), nome = valor('empresa') || 'Sua empresa';
+    var p0 = P[0] ? P[0].hex : '#2B2F36';
+    var p1 = P[1] ? P[1].hex : (luz(p0) < 0.5 ? '#F4F0E6' : '#111111');
+    var p2 = P[2] ? P[2].hex : p1;
+    var e = est || ESTILO_PADRAO;
+    var st = prevEl.style;
+    st.setProperty('--pf', e.f); st.setProperty('--pw', e.w); st.setProperty('--pr', e.r + 'px'); st.setProperty('--pl', e.l);
+    st.setProperty('--p0', p0); st.setProperty('--p1', p1); st.setProperty('--p2', p2);
+    st.setProperty('--t0', textoSobre(p0)); st.setProperty('--t1', textoSobre(p1)); st.setProperty('--pn', luz(p0) < 0.6 ? p0 : '#111111');
+    Array.prototype.forEach.call(prevEl.querySelectorAll('.pv-n'), function (el) { el.textContent = nome.slice(0, 40); });
+    Array.prototype.forEach.call(prevEl.querySelectorAll('.pv-mono'), function (el) { el.textContent = nome.charAt(0).toUpperCase(); });
+    var pal = $('pv-pal'); pal.innerHTML = '';
+    (P.length ? P.map(function (c) { return c.hex; }) : [p0, p1]).forEach(function (hx) { var i = document.createElement('i'); i.style.background = hx; pal.appendChild(i); });
+    var completa = tem('empresa_completa'), comSite = tem('site') || completa, comId = tem('identidade_visual') || completa;
+    $('mod-site').hidden = !comSite; $('mod-id').hidden = !comId; $('mod-post').hidden = !completa;
+    prevW.hidden = !(P.length || est) || (!comSite && !comId);
+    Array.prototype.forEach.call(swEl.children, function (b) {
+      b.setAttribute('aria-pressed', P.some(function (c) { return c.nome === b.getAttribute('data-cor'); }) ? 'true' : 'false');
+    });
+  }
+  coresEl.addEventListener('input', atualizaPrev);
+  estiloEl.addEventListener('input', atualizaPrev);
+  $('f-empresa').addEventListener('input', atualizaPrev);
+  previaPronta = true; atualizaPrev();
 
   function limpaErro(nome) {
     var map = { segmento_outro: 'segmento' };
@@ -707,6 +837,11 @@
   $('bt-apagar').addEventListener('click', function () { apagaAudio(); btGravar.hidden = false; btGravar.focus(); });
 
   /* ---------- etapas ---------- */
+  /* o que a pessoa quer pode vir por texto, áudio gravado ou qualquer arquivo anexado */
+  function temPedido() {
+    return !!(valor('descricao') || audioBlob || GRUPOS.logo.lista.length || GRUPOS.fotos.lista.length || GRUPOS.audios.lista.length);
+  }
+  $('bt-ao-pedido').addEventListener('click', function () { vai(4); });
   function errosDa(n) {
     var e = [];
     if (n === 1) {
@@ -725,7 +860,6 @@
     }
     if (n === 4) {
       if (rec && rec.state === 'recording') para();
-      if (!valor('descricao') && !audioBlob) e.push('pedido');
       if (visivel('bloco-google') && !valor('google_endereco')) e.push('google_endereco');
       if (visivel('bloco-ia')) {
         if (!EMAIL.test(valor('ia_conta_google'))) e.push('ia_conta_google');
@@ -735,7 +869,10 @@
       if (visivel('bloco-servicos') && temIA() && !valor('servicos')) e.push('servicos');
       if (visivel('bloco-horario') && !valor('horario')) e.push('horario');
     }
-    if (n === 5 && totalBytes() > MAX_TOTAL_MB * MB) e.push('total');
+    if (n === 5) {
+      if (!temPedido()) e.push('pedido_arq');
+      if (totalBytes() > MAX_TOTAL_MB * MB) e.push('total');
+    }
     if (n === 6 && !$('f-aceite').checked) e.push('aceite');
     return e;
   }
@@ -750,6 +887,7 @@
   }
   function vai(n, rolar) {
     atual = n;
+    $('e-pedido_arq').hidden = true;
     etapas.forEach(function (s) { s.hidden = +s.getAttribute('data-etapa') !== n; });
     $('ct-pn').textContent = n;
     $('ct-pt').innerHTML = etapas[n - 1].getAttribute('data-titulo').replace(/ (\S+)$/, '&nbsp;$1');
@@ -867,8 +1005,9 @@
     fd.append('descricao', valor('descricao'));
     fd.append('nao_quer', valor('nao_quer'));
     fd.append('prazo_desejado', valor('prazo_desejado'));
-    ['id_situacao', 'id_cores', 'id_estilo', 'id_transmite'].forEach(function (n) { fd.append(n, se('bloco-id', n)); });
-    ['site_paginas', 'site_textos', 'site_dominio'].forEach(function (n) { fd.append(n, se('bloco-site', n)); });
+    ['id_situacao', 'id_transmite'].forEach(function (n) { fd.append(n, se('bloco-id', n)); });
+    ['id_cores', 'id_estilo'].forEach(function (n) { fd.append(n, se('bloco-visual', n)); });
+    ['site_paginas', 'site_bonitos', 'site_textos', 'site_dominio'].forEach(function (n) { fd.append(n, se('bloco-site', n)); });
     ['google_endereco', 'google_mostra_endereco', 'google_categorias'].forEach(function (n) { fd.append(n, se('bloco-google', n)); });
     ['ia_conta_google', 'ia_agenda', 'ia_profissionais', 'ia_regras'].forEach(function (n) { fd.append(n, se('bloco-ia', n)); });
     fd.append('ia_numero_dono', visivel('bloco-ia') ? digitos('ia_numero_dono') : '');
