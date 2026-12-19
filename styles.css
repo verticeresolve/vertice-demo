@@ -474,7 +474,7 @@ legend.ag-q{margin-bottom:12px;float:none}
 /* ---------- 13/12 19h25-19h40 (pedidos do Carlos): hero equilibrado (texto no meio da coluna do celular, respiro abaixo do menu); celular do assistente no meio de todo o bloco de texto ---------- */
 .hero{padding-top:clamp(14px,2vw,28px)}
 /* 19/12 (pedido do Carlos): menos espaço sob o menu; topo do texto na linha das abas de nicho e pé do texto no pé do celular, sem buraco embaixo */
-@media(min-width:980px){.hero-grid{align-items:stretch}.hero-grid>div:first-child{display:flex;flex-direction:column;justify-content:flex-start}.hero h1{margin-top:-.1em}.hero .sub{margin:clamp(26px,2.9vw,40px) 0 0}.hero .cta-row{margin:clamp(26px,2.9vw,40px) 0 0}.hero .garantia-mini{margin:12px 0 0}}
+@media(min-width:980px){.hero-grid{align-items:stretch}.hero-grid>div:first-child{display:flex;flex-direction:column;justify-content:flex-start}.hero h1{margin-top:-.1em}.hero .sub{margin:auto 0 0;padding-top:clamp(26px,2.9vw,40px)}.hero .cta-row{margin:auto 0 0;padding-top:clamp(26px,2.9vw,40px)}.hero .garantia-mini{margin:15px 0 0}}
 @media(min-width:960px){
   #assistente .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,400px);column-gap:clamp(48px,5vw,96px);align-items:center}
   #assistente .dono{display:contents}
@@ -483,7 +483,7 @@ legend.ag-q{margin-bottom:12px;float:none}
   #assistente .dono>.demo{grid-column:2;grid-row:1/span 2;align-self:center;justify-self:center;width:100%}
 }
 /* 18/12/2026 · home de 6 blocos: selo do teste (só IA de atendimento) e botão único */
-.garantia-mini{display:flex;align-items:center;gap:10px;margin-top:12px;font:600 1.02rem/1.35 var(--body);color:var(--claro)}
+.garantia-mini{display:flex;align-items:center;gap:10px;margin-top:15px;font:600 1.02rem/1.35 var(--body);color:var(--claro)}
 .garantia-mini svg,.garantia-planos svg{width:24px;height:24px;padding:4px;border-radius:50%;background:var(--limao);color:var(--preto);flex:none}
 .garantia-planos{display:flex;align-items:center;gap:12px;margin-top:28px;font:500 1.08rem/1.4 var(--body)}
 .garantia-planos b{font-weight:700}
@@ -572,7 +572,8 @@ legend.ag-q{margin-bottom:12px;float:none}
 .ct-opc{font:400 1rem/1.3 var(--body);letter-spacing:0;color:var(--muted-c);white-space:nowrap}
 .pg-contratar [hidden]{display:none!important}
 .extras-nota{margin:16px 0 0}
-.extras-notas{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.extras-notas{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.extras-notas li:first-child{padding-left:0}.extras-notas li:first-child::before{display:none}
 .extras-notas li{position:relative;padding-left:1.1em}
 .extras-notas li::before{content:"";position:absolute;left:0;top:.62em;width:.38em;height:.38em;border-radius:50%;background:var(--limao);box-shadow:inset 0 0 0 1px var(--preto)}
 .prod input[type="radio"]+span::before{border-radius:50%}

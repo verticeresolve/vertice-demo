@@ -49,28 +49,33 @@ p,li{text-wrap:pretty}
 @media (max-width:380px){.vchips{gap:3px}.vchips a{width:26px;height:26px;font-size:12px;line-height:24px}}
 @media (max-width:359px){.vlogo .vtx{display:none}:root{--lg:0px}}
 
-.vintro{max-width:1200px;margin:0 auto;padding:clamp(28px,5vw,60px) 20px clamp(40px,7vw,80px) calc(20px + var(--lg))}
+.vintro{max-width:1200px;margin:0 auto;padding:clamp(28px,5vw,60px) 20px clamp(48px,7vw,84px) calc(20px + var(--lg))}
 .vintro .eyebrow,.pj .eyebrow{margin-left:-16px}
 .eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#B8FF3C;display:flex;align-items:center;gap:9px}
 .eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#B8FF3C;box-shadow:0 0 12px #B8FF3C}
 .vintro h1{font:700 clamp(2.3rem,6.4vw,4.6rem)/1.02 'Inter Tight',sans-serif;letter-spacing:-.035em;margin:20px 0 22px;max-width:15ch}
 .vintro h1 .kw{color:#B8FF3C}
 .vintro p{color:#9AA59F;font-size:clamp(17px,1.6vw,19px);max-width:52ch;margin:0}
-.vintro .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px;max-width:900px}
-.vintro .lista a{display:block;text-decoration:none;border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:18px 18px 16px;transition:border-color .2s,transform .2s}
-.vintro .lista a:hover{border-color:#B8FF3C;transform:translateY(-2px)}
-.vintro .lista b{display:block;font:700 19px/1.2 'Inter Tight',sans-serif;margin-top:6px}
-.vintro .lista span{font:600 12px/1 Inter;letter-spacing:.12em;color:#9AA59F}
+.vsel{background:#17201C;border-top:2px solid #B8FF3C;border-bottom:1px solid rgba(255,255,255,.16)}
+.vsel-in{max-width:1200px;margin:0 auto;padding:clamp(26px,3.6vw,40px) 20px clamp(28px,4vw,44px) calc(20px + var(--lg))}
+.vsel-t{font:600 12px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9AA59F;margin:0 0 18px}
+.vsel .lista{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:900px}
+.vsel .lista a{display:block;text-decoration:none;background:#07090A;border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:18px 18px 16px;transition:border-color .2s,transform .2s}
+.vsel .lista a:hover{border-color:#B8FF3C;transform:translateY(-2px)}
+.vsel .lista b{display:block;font:700 19px/1.2 'Inter Tight',sans-serif;margin-top:6px}
+.vsel .lista span{font:600 12px/1 Inter;letter-spacing:.12em;color:#9AA59F}
 .amostra{display:flex;gap:6px;margin-top:14px}
 .amostra i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
-@media (max-width:640px){.vintro .lista{grid-template-columns:1fr 1fr;gap:10px}.vintro .lista a{padding:16px 12px 14px}.vintro .lista b{font-size:clamp(14px,4.2vw,19px);white-space:nowrap}}
+@media (max-width:640px){.vsel .lista{grid-template-columns:1fr 1fr;gap:10px}.vsel .lista a{padding:16px 12px 14px}.vsel .lista b{font-size:clamp(14px,4.2vw,19px);white-space:nowrap}}
 
-.vfaixa{max-width:1200px;margin:0 auto;padding:clamp(56px,8vw,96px) 20px 24px calc(20px + var(--lg));display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.vfaixa{max-width:1200px;margin:0 auto;padding:clamp(64px,9vw,112px) 20px 28px calc(20px + var(--lg));display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.vfaixa{position:relative}
+.vfaixa::before{content:"";position:absolute;top:clamp(36px,5vw,64px);left:calc(20px + var(--lg));right:20px;height:1px;background:rgba(255,255,255,.18)}
 .vfaixa .num{font:700 clamp(3rem,8vw,5.6rem)/.9 'Inter Tight',sans-serif;letter-spacing:-.05em;color:#B8FF3C}
 .vfaixa h2{font:700 clamp(1.7rem,3.4vw,2.4rem)/1.05 'Inter Tight',sans-serif;letter-spacing:-.03em;margin-top:10px}
 .vfaixa p{color:#9AA59F;max-width:46ch;margin:0}
 .moldura{max-width:1240px;margin:0 auto;padding:0 12px}
-.tela{border-radius:22px;overflow:hidden;position:relative;box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
+.tela{border-radius:22px;overflow:hidden;position:relative;box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.2)}
 .selo{position:absolute;bottom:14px;right:14px;z-index:5;font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:rgba(7,9,10,.72);color:#F2F5F3;backdrop-filter:blur(6px)}
 
 .vfim{background:#B8FF3C;color:#07090A;margin-top:clamp(40px,6vw,72px)}
@@ -405,15 +410,20 @@ p,li{text-wrap:pretty}
     <p class="eyebrow">Cardápio de&nbsp;estilos</p>
     <h1>Qual destes tem <span class="kw">a&nbsp;cara da&nbsp;sua&nbsp;empresa?</span></h1>
     <p>Seis estilos para negócios como o&nbsp;seu. Escolha o&nbsp;que mais combina com&nbsp;você: o&nbsp;seu site e&nbsp;a&nbsp;sua identidade visual partem dele, com&nbsp;as&nbsp;suas fotos, cores e&nbsp;textos.</p>
-    <div class="lista">
+  </section>
+  <nav class="vsel" aria-label="Os seis estilos">
+    <div class="vsel-in">
+      <p class="vsel-t">Os seis estilos · toque para ver</p>
+      <div class="lista">
       <a href="#movimento"><span>01</span><b>Com movimento</b><div class="amostra"><i style="background:#0B1716"></i><i style="background:#FF7F5C"></i><i style="background:#F1ECE2"></i></div></a>
       <a href="#classico"><span>02</span><b>Clássico</b><div class="amostra"><i style="background:#F4EFE4"></i><i style="background:#5B6B3A"></i><i style="background:#3D4826"></i></div></a>
       <a href="#elegante"><span>03</span><b>Elegante</b><div class="amostra"><i style="background:#0B0A09"></i><i style="background:#C9A27A"></i><i style="background:#EDE7DF"></i></div></a>
       <a href="#minimalista"><span>04</span><b>Minimalista</b><div class="amostra"><i style="background:#F6F5F1"></i><i style="background:#D9D5CB"></i><i style="background:#1F1F1C"></i></div></a>
       <a href="#ousado"><span>05</span><b>Ousado</b><div class="amostra"><i style="background:#FF5B1F"></i><i style="background:#FFD23F"></i><i style="background:#2F5BFF"></i></div></a>
       <a href="#acolhedor"><span>06</span><b>Acolhedor</b><div class="amostra"><i style="background:#F2E9DC"></i><i style="background:#B4623E"></i><i style="background:#7B8A68"></i></div></a>
+      </div>
     </div>
-  </section>
+  </nav>
 
   <!-- ================= 1. COM MOVIMENTO ================= -->
   <div class="vfaixa" id="movimento">
@@ -690,7 +700,7 @@ p,li{text-wrap:pretty}
     <p class="pj-cta"><a class="pj-btn" data-cta="contratar" data-origem="portfolio-final" href="../contratar/?de=portfolio-final">Quero o&nbsp;meu</a><span>Site ou&nbsp;identidade visual, entrega em&nbsp;até 7&nbsp;dias&nbsp;úteis.</span></p>
   </section>
 </main>
-<script type="module" src="../chat.js?v=55"></script>
+<script type="module" src="../chat.js?v=57"></script>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
