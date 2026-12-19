@@ -315,6 +315,7 @@ p,li,dd,figcaption,.ans,.sub{text-wrap:pretty}
 .faq .letra-miuda{padding:0 22px 22px;margin:-12px 0 0}
 .preco .ast{font:600 1.35em/0 var(--body);vertical-align:-.05em;margin-left:2px}
 .letra-miuda-planos{margin:14px 0 0}
+.pacote .pacote-miuda{color:var(--claro);margin:0;grid-column:1/-1}
 
 /* demo do celular: balão de foto e de áudio, como no WhatsApp */
 .msg.foto{padding:4px 4px 6px;width:min(64%,210px)}
