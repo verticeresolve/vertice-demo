@@ -29,6 +29,12 @@ Bike elétrica e mobilidade, carros e motos, estética, clínicas e consultório
 - [Para quem é](https://verticeresolve.github.io/vertice-demo/para/): uma página por ramo.
 - [Agendar uma conversa](https://verticeresolve.github.io/vertice-demo/agendar/): formulário curto e escolha do horário na agenda.
 - [Blog](https://verticeresolve.github.io/vertice-demo/blog/): artigos sobre atendimento no WhatsApp.
+- [IA para WhatsApp: o que faz, quanto custa e como escolher](https://verticeresolve.github.io/vertice-demo/blog/ia-para-whatsapp/): IA para WhatsApp atende, agenda e avisa quando o cliente está pronto. Veja o que ela faz, quanto custa e o que perguntar antes de escolher.
+- [Quanto custa um site para empresa em 2026 (e o que precisa vir junto)](https://verticeresolve.github.io/vertice-demo/blog/quanto-custa-um-site/): Quanto custa um site para empresa depende de páginas, texto e manutenção. Veja o que muda o preço e o que precisa vir junto antes de fechar.
+- [Identidade visual: o que é, o que entra e quanto custa](https://verticeresolve.github.io/vertice-demo/blog/identidade-visual/): Identidade visual é mais que logo. Veja o que entra, o que muda o preço, se dá para fazer sozinho e como pedir sem pagar por algo que não aprovou.
+- [Como colocar sua empresa no Google (o antigo Google Meu Negócio)](https://verticeresolve.github.io/vertice-demo/blog/como-colocar-empresa-no-google/): Passo a passo para colocar sua empresa no Google e no Maps pelo Perfil da Empresa: o que preencher, como verificar e como lidar com avaliações.
+- [CRM para WhatsApp: o que é e quando a pequena empresa precisa de um](https://verticeresolve.github.io/vertice-demo/blog/crm-para-whatsapp/): CRM para WhatsApp organiza cada cliente na etapa da venda. Veja o que é, quando a pequena empresa precisa de um e quando uma planilha basta.
+- [Antes de pagar anúncio, tenha site e Perfil no Google](https://verticeresolve.github.io/vertice-demo/blog/antes-de-anunciar/): Preciso de site para anunciar no Google Ads? Veja o que ter pronto antes de pagar tráfego pago, o que muda o custo e como saber se vale a pena.
 - [Portfólio](https://verticeresolve.github.io/vertice-demo/portfolio/): estilos de site para escolher e projetos conceito de sites e identidades visuais.
 - [Política de privacidade](https://verticeresolve.github.io/vertice-demo/politica-de-privacidade.html)
 
