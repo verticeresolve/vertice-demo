@@ -569,3 +569,44 @@ legend.ag-q{margin-bottom:12px;float:none}
 .prod input[type="radio"]+span::before{border-radius:50%}
 .rodape-id .ri{display:block}
 .termos-versao{margin-top:32px;font-size:14px;color:var(--muted-c)}
+/* contratar por etapas (19/12) */
+.ct-antes{margin-top:12px;font-size:16px;color:var(--muted-c)}
+.ct-antes a{color:var(--preto);font-weight:600;text-underline-offset:3px}
+.ct-passos{margin-top:clamp(28px,4vw,40px);display:grid;gap:10px;scroll-margin-top:96px}
+.ct-passo-n{font:600 15px/1.4 var(--body);color:var(--muted-c)}
+.ct-passo-n b{color:var(--preto)}
+.ct-passo-n #ct-pt{color:var(--preto)}
+.ct-barra{height:6px;border-radius:99px;background:var(--line-c);overflow:hidden}
+.ct-barra i{display:block;height:100%;width:16.6%;background:var(--preto);border-radius:inherit;transition:width .3s}
+.pg-contratar .ag-form{margin-top:clamp(20px,3vw,28px)}
+.ct-etapa{display:grid;gap:clamp(28px,4vw,36px);min-width:0}
+.ct-etapa :focus:not(:focus-visible){outline:none}
+.ct-intro{font-size:17px;line-height:1.5;color:#2A302C;text-wrap:pretty}
+.ct-bloco{display:grid;gap:clamp(24px,3.5vw,32px);padding:clamp(20px,3vw,28px);border-radius:var(--r);background:rgba(255,255,255,.55);border:2px solid var(--line-c)}
+.ct-bloco-h{font:700 clamp(1.4rem,3vw,1.7rem)/1.2 var(--head);letter-spacing:-.02em}
+.agendar input[type="email"]{min-width:0}
+.ct-nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.ct-total{font:600 15px/1.4 var(--body);color:var(--muted-c)}
+.ct-total.passou{color:#9E1B1B}
+.ct-resumo{display:grid;gap:16px}
+.ct-res-sec{padding:18px 20px;border-radius:16px;background:var(--branco)}
+.ct-res-h{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:8px}
+.ct-res-h h2{font:700 1.15rem/1.3 var(--head);letter-spacing:-.01em}
+.ct-resumo dl{margin:0;display:grid;gap:4px}
+.ct-resumo dt{margin-top:10px;font:600 14px/1.4 var(--body);color:var(--muted-c)}
+.ct-resumo dt:first-child{margin-top:0}
+.ct-resumo dd{margin:0;font-size:16px;line-height:1.5;white-space:pre-line;overflow-wrap:anywhere}
+.ct-res-vazio{font-size:15px;color:var(--muted-c)}
+.ct-previa{padding:10px 14px;border-radius:12px;background:var(--bege,#F3EFE6);font-size:15px!important}
+@media(max-width:559px){.ct-nav{flex-direction:column;align-items:stretch}.ct-nav .ct-link{align-self:center}.ct-bloco{padding:18px 16px}}
+/* três chamadas (19/12): Contratar (principal), Teste nossa IA (secundária), Agendar uma conversa (link) */
+.cta-trio{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.cta-trio .btn svg{width:20px;height:20px;flex:none}
+.cta-trio .cta-agenda-link{flex-basis:100%;margin-top:2px}
+.mmenu .cta-trio{margin-top:20px;flex-direction:column;align-items:stretch}
+.mmenu .cta-trio .btn{margin-top:0}
+.mmenu .cta-trio a.cta-agenda-link{font:500 1rem/1.3 var(--body);letter-spacing:0;border:0;padding:6px 0;justify-content:center;color:var(--claro)}
+.pacote-cta{margin-top:22px}
+@media(max-width:599px){.cta-trio{flex-direction:column;flex-wrap:nowrap;align-items:stretch}.cta-trio .btn{width:100%;justify-content:center}.cta-trio .cta-agenda-link{flex-basis:auto;justify-content:center}.extra-links .btn{width:100%}}
+.art-caixa .cta-trio,.art-final .cta-trio{justify-self:stretch;width:100%}
+.extra-links{align-items:center}
