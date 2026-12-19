@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cardápio de estilos · Vértice</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
@@ -53,10 +53,11 @@ p,li{text-wrap:pretty}
 .amostra i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
 @media (max-width:640px){.vintro .lista{grid-template-columns:1fr 1fr;gap:10px}.vintro .lista a{padding:16px 14px 14px}}
 
-.vfaixa{max-width:1200px;margin:0 auto;padding:clamp(56px,8vw,96px) 20px 24px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.vfaixa{--pad:clamp(20px,5vw,64px);max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,96px) calc(12px + var(--pad)) 24px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .vfaixa .num{font:700 clamp(3rem,8vw,5.6rem)/.9 'Inter Tight',sans-serif;letter-spacing:-.05em;color:#B8FF3C}
 .vfaixa h2{font:700 clamp(1.7rem,3.4vw,2.4rem)/1.05 'Inter Tight',sans-serif;letter-spacing:-.03em;margin-top:10px}
 .vfaixa p{color:#9AA59F;max-width:46ch;margin:0}
+#minimalista{--pad:clamp(20px,6vw,80px)}
 .moldura{max-width:1240px;margin:0 auto;padding:0 12px}
 .tela{border-radius:22px;overflow:hidden;position:relative;box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
 .selo{position:absolute;bottom:14px;right:14px;z-index:5;font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:rgba(7,9,10,.72);color:#F2F5F3;backdrop-filter:blur(6px)}
@@ -76,7 +77,62 @@ p,li{text-wrap:pretty}
 .rv.in{opacity:1;transform:none}
 .rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
 
-/* ==========  1. CLÁSSICO  ========== */
+/* ==========  1. COM MOVIMENTO  ========== */
+.tela.mv{overflow:clip}
+.mv{--noite:#0B1716;--mar:#10211F;--creme:#F1ECE2;--coral:#FF7F5C;--suave:#9DB3AD;background:var(--noite);color:var(--creme);font-family:Inter,sans-serif;position:relative}
+.mv-pista{position:relative;height:calc(min(100vh,820px) + 170vh);height:calc(min(100svh,820px) + 170svh)}
+.mv-palco{position:sticky;top:0;height:min(100vh,820px);height:min(100svh,820px);overflow:hidden;display:flex;flex-direction:column}
+.mv-cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.mv-nav{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px clamp(20px,5vw,64px)}
+.mv-logo{font:600 26px/1 'Inter Tight',sans-serif;letter-spacing:-.02em}
+.mv-logo small{font:600 10px/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--suave);margin-left:10px;vertical-align:middle}
+.mv-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font:500 14px/1 Inter,sans-serif;color:rgba(241,236,226,.78)}
+.mv-btn{display:inline-flex;align-items:center;justify-content:center;background:var(--coral);color:#1B0F0A;border:0;border-radius:999px;font:600 14px/1 Inter,sans-serif;padding:14px 22px;cursor:pointer;transition:background .2s,transform .2s}
+.mv-btn:hover{background:#FF9878;transform:translateY(-1px)}
+.mv-link{font:600 15px/1 Inter,sans-serif;color:var(--creme);background:none;border:0;padding:0 0 4px;border-bottom:1px solid rgba(241,236,226,.45);cursor:pointer}
+.mv-link:hover{border-bottom-color:var(--coral)}
+.mv-txt{position:relative;z-index:2;margin-top:auto;padding:0 clamp(20px,5vw,64px) clamp(36px,6vw,64px);max-width:min(100%,680px)}
+.mv-eb{font:600 12px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--coral);margin:0 0 18px}
+.mv-h1{margin:0;display:grid;font:600 clamp(2.5rem,6vw,4.9rem)/1.02 'Inter Tight',sans-serif;letter-spacing:-.035em}
+.mv-h1 .f{grid-area:1/1;opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .8s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.mv-h1 .f.on{opacity:1;transform:none}
+.mv-h1 em{font:italic 400 1.06em/1 'Instrument Serif',serif;color:var(--coral);letter-spacing:-.01em}
+.mv-sub{margin:22px 0 0;font-size:18px;color:rgba(241,236,226,.8);max-width:40ch}
+.mv-acoes{display:flex;gap:24px;align-items:center;margin-top:26px;flex-wrap:wrap}
+.mv-prog{position:absolute;z-index:2;right:clamp(20px,5vw,64px);bottom:clamp(36px,6vw,64px);display:flex;align-items:center;gap:12px;font:500 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--suave)}
+.mv-barra{width:96px;height:2px;background:rgba(241,236,226,.18);position:relative}
+.mv-barra i{position:absolute;left:0;top:0;bottom:0;width:0;background:var(--coral)}
+.mv-etapas{background:var(--mar);padding:clamp(64px,9vw,120px) clamp(20px,5vw,64px);display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,6vw,88px);position:relative}
+.mv-etapas .mv-eb{margin-bottom:16px}
+.mv-etapas h2{font:600 clamp(2rem,4.2vw,3.3rem)/1.04 'Inter Tight',sans-serif;letter-spacing:-.03em}
+.mv-etapas h2 em{font:italic 400 1.06em/1 'Instrument Serif',serif;color:var(--coral)}
+.mv-lista{list-style:none;margin:0;padding:0 0 0 38px;position:relative}
+.mv-lista::before{content:"";position:absolute;left:6px;top:10px;bottom:10px;width:2px;background:rgba(241,236,226,.16)}
+.mv-fio{position:absolute;left:6px;top:10px;bottom:10px;width:2px;background:var(--coral);transform:scaleY(var(--q,0));transform-origin:top}
+.mv-lista li{position:relative;padding:0 0 44px}
+.mv-lista li:last-child{padding-bottom:0}
+.mv-lista li::before{content:"";position:absolute;left:-38px;top:3px;width:14px;height:14px;border-radius:50%;background:var(--mar);border:2px solid rgba(241,236,226,.34);transition:background .4s,border-color .4s,box-shadow .4s}
+.mv-lista li.on::before{background:var(--coral);border-color:var(--coral);box-shadow:0 0 0 6px rgba(255,127,92,.2)}
+.mv-lista .n{font:600 12px/1 Inter,sans-serif;letter-spacing:.2em;color:var(--suave)}
+.mv-lista h3{font:600 clamp(1.4rem,2.4vw,1.9rem)/1.15 'Inter Tight',sans-serif;letter-spacing:-.02em;margin:10px 0 8px}
+.mv-lista p{margin:0;color:#BCCBC6;max-width:44ch;font-size:16px;line-height:1.6}
+.mv-fim{padding:clamp(48px,7vw,88px) clamp(20px,5vw,64px);display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;border-top:1px solid rgba(241,236,226,.12)}
+.mv-fim h2{font:600 clamp(2rem,4.6vw,3.6rem)/1.02 'Inter Tight',sans-serif;letter-spacing:-.035em;max-width:14ch}
+.mv-fim h2 em{font:italic 400 1.06em/1 'Instrument Serif',serif;color:var(--coral)}
+.sem-mov .mv-pista{height:auto}
+.sem-mov .mv-palco{position:relative;height:auto;min-height:min(100vh,760px)}
+.sem-mov .mv-h1{display:block}
+.sem-mov .mv-h1 .f{display:inline;opacity:1;transform:none}
+.sem-mov .mv-fio{transform:none}
+@media (max-width:860px){
+  .mv-nav ul,.mv-prog,.mv-logo small{display:none}
+  .mv-etapas{grid-template-columns:1fr}
+  .mv-pista{height:calc(min(100vh,780px) + 150vh);height:calc(min(100svh,780px) + 150svh)}
+  .mv-palco{height:min(100vh,780px);height:min(100svh,780px)}
+}
+@media (max-width:480px){.mv-nav .mv-btn{padding:12px 16px;font-size:13.5px}.mv-sub{font-size:17px}}
+
+/* ==========  2. CLÁSSICO  ========== */
 .cl{--creme:#F4EFE4;--creme2:#EBE3D2;--oliva:#5B6B3A;--oliva2:#3D4826;--tinta:#2C2B23;--apag:#6E6A5C;background:var(--creme);color:var(--tinta);font-family:Inter,sans-serif;position:relative;overflow:hidden}
 .cl-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px clamp(20px,5vw,64px)}
 .cl-logo{display:flex;align-items:center;gap:8px;font:600 26px/1 'EB Garamond',serif;color:var(--oliva2);letter-spacing:.01em}
@@ -118,7 +174,8 @@ p,li{text-wrap:pretty}
 }
 @media (max-width:480px){.cl-nav .cl-btn{padding:11px 16px;font-size:14px}.cl-cartao{left:-10px}}
 
-/* ==========  2. ELEGANTE  ========== */
+/* ==========  3. ELEGANTE  ========== */
+.tela.el{box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.22)}
 .el{--ouro:#C9A27A;background:#0B0A09;color:#EDE7DF;position:relative;overflow:hidden}
 .el-hero{position:relative;min-height:min(92vh,860px);display:flex;flex-direction:column;overflow:hidden}
 .el-fundo{position:absolute;inset:-8% 0 -8% 0;will-change:transform}
@@ -159,7 +216,7 @@ p,li{text-wrap:pretty}
 }
 @media (max-width:480px){.el-btn{padding:11px 14px;letter-spacing:.18em}.el-logo{letter-spacing:.34em}}
 
-/* ==========  3. MINIMALISTA  ========== */
+/* ==========  4. MINIMALISTA  ========== */
 .mn{--papel:#F6F5F1;--tinta:#1F1F1C;--cinza:#8B877E;--linha:#D9D5CB;background:var(--papel);color:var(--tinta);position:relative}
 .mn-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:26px clamp(20px,6vw,80px)}
 .mn-logo{font:500 14px/1 'Inter Tight',sans-serif;letter-spacing:.36em}
@@ -179,7 +236,7 @@ p,li{text-wrap:pretty}
 .mn-pe{text-align:center;margin-top:44px}
 @media (max-width:860px){.mn-nav ul{display:none}}
 
-/* ==========  4. OUSADO  ========== */
+/* ==========  5. OUSADO  ========== */
 .ou{--papel:#F3EEE3;--tinta:#141210;--lar:#FF5B1F;--ama:#FFD23F;--azul:#2F5BFF;--rosa:#FF9EC0;background:var(--papel);color:var(--tinta);font-family:'DM Sans',Inter,sans-serif;position:relative;overflow:hidden}
 .ou-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px clamp(20px,5vw,64px)}
 .ou-logo{display:flex;align-items:center;gap:8px;font:900 24px/1 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em}
@@ -223,60 +280,6 @@ p,li{text-wrap:pretty}
   .ou-cards{grid-template-columns:1fr;max-width:480px}
 }
 @media (max-width:480px){.ou-nav .ou-btn{padding:11px 14px;font-size:14px}.ou-st.s1{left:-12px}.ou-st.s2{right:-10px;width:100px;height:100px;font-size:11.5px;padding:6px}}
-
-/* ==========  5. EDITORIAL  ========== */
-.ed{--papel:#F7F5F0;--tinta:#111;--azul:#1F3FD6;--cinza:#66645E;--linha:#D6D2C8;background:var(--papel);color:var(--tinta);font-family:Inter,sans-serif}
-.tela.ed{overflow:clip}
-.ed-topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px clamp(20px,5vw,64px) 16px}
-.ed-logo{font:500 30px/1 'Bodoni Moda',serif;letter-spacing:.01em}
-.ed-logo small{font:600 10px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--cinza);margin-left:10px;vertical-align:middle}
-.ed-topo ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font:500 14px/1 Inter,sans-serif}
-.ed-btn{background:var(--azul);color:#fff;border:0;border-radius:0;font:600 14px/1 Inter,sans-serif;padding:14px 20px;cursor:pointer;transition:background .2s}
-.ed-btn:hover{background:var(--tinta)}
-.ed-regua{margin:0 clamp(20px,5vw,64px);border-top:2px solid var(--tinta);border-bottom:1px solid var(--tinta);height:5px}
-.ed-linha{display:flex;justify-content:space-between;gap:16px;margin:0 clamp(20px,5vw,64px);padding:10px 0;font:600 11px/1.3 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--cinza);border-bottom:1px solid var(--linha)}
-.ed-hero{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,64px);padding:clamp(28px,5vw,56px) clamp(20px,5vw,64px) clamp(56px,8vw,96px)}
-.ed h1{font:500 clamp(2.6rem,6.4vw,5.9rem)/.96 'Bodoni Moda',serif;letter-spacing:-.025em;margin:0 0 clamp(26px,4vw,40px)}
-.ed h1 em{font-style:italic;color:var(--azul)}
-.ed-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--linha);padding-top:22px}
-.ed-cols p{margin:0;font-size:16px;line-height:1.6;color:#33322F}
-.ed-cols .cap::first-letter{float:left;font:500 4.1em/.8 'Bodoni Moda',serif;margin:6px 10px 0 0;color:var(--azul)}
-.ed-cols .acao{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
-.ed-fig{margin:0}
-.ed-img{overflow:hidden;aspect-ratio:4/5;clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.2,.7,.2,1)}
-.ed-fig.in .ed-img{clip-path:inset(0 0 0 0)}
-.ed-img img{width:100%;height:112%;object-fit:cover;object-position:30% 50%;will-change:transform}
-.ed-fig figcaption{font:400 13px/1.45 Inter,sans-serif;color:var(--cinza);padding-top:10px;border-top:1px solid var(--tinta);margin-top:12px}
-.ed-sec{position:relative;background:var(--tinta);color:var(--papel)}
-.ed-pin{padding:clamp(56px,7vw,80px) 0}
-.ed-cab{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:0 clamp(20px,5vw,64px);margin-bottom:34px}
-.ed-cab .rot{font:600 11px/1 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#9C9A93;margin:0 0 14px}
-.ed-cab h2{font:500 clamp(2rem,4.2vw,3.4rem)/1 'Bodoni Moda',serif;letter-spacing:-.02em}
-.ed-cab h2 em{font-style:italic;color:#8FA2FF}
-.ed-cont{font:500 15px/1 Inter,sans-serif;font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:14px;color:#BDBAB2}
-.ed-barra{width:120px;height:2px;background:rgba(247,245,240,.2);position:relative}
-.ed-barra i{position:absolute;left:0;top:0;bottom:0;width:25%;background:#8FA2FF;transition:width .2s}
-.ed-trilho{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:0 clamp(20px,5vw,64px)}
-.ed-trilho::-webkit-scrollbar{display:none}
-.ed-faixa{display:flex;gap:20px;width:max-content;will-change:transform}
-.ed-pn{scroll-snap-align:start;scroll-margin-left:clamp(20px,5vw,64px);width:min(520px,78vw);border:1px solid rgba(247,245,240,.22);padding:28px 28px 30px;display:flex;flex-direction:column;min-height:340px}
-.ed-pn .n{font:italic 500 clamp(4rem,8vw,6.6rem)/.8 'Bodoni Moda',serif;color:#8FA2FF}
-.ed-pn h3{font:500 clamp(1.7rem,2.6vw,2.3rem)/1.05 'Bodoni Moda',serif;margin:26px 0 12px}
-.ed-pn p{margin:0;font-size:16px;line-height:1.6;color:#CFCBC2;max-width:40ch}
-.ed-pn .meta{margin-top:auto;padding-top:22px;font:600 11px/1 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9C9A93}
-.ed-dica{padding:18px clamp(20px,5vw,64px) 0;font:500 13px/1 Inter,sans-serif;color:#9C9A93}
-.ed-sec.pin{height:calc(100vh + var(--dist,0px))}
-.ed-sec.pin .ed-pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
-.ed-sec.pin .ed-trilho{overflow:visible}
-.ed-sec.pin .ed-dica{display:none}
-@media (max-width:860px){
-  .ed-topo ul{display:none}
-  .ed-logo small{display:none}
-  .ed-hero{grid-template-columns:1fr}
-  .ed-fig{max-width:460px}
-  .ed-cols{grid-template-columns:1fr;gap:22px}
-}
-@media (max-width:480px){.ed-btn{padding:12px 14px;font-size:13.5px}.ed-linha span+span{display:none}}
 
 /* ==========  6. ACOLHEDOR  ========== */
 .ac{--areia:#F2E9DC;--areia2:#E9DCC8;--argila:#B4623E;--argila2:#97502F;--salvia:#7B8A68;--cacau:#3E2C22;--suave:#6F5C4F;background:var(--areia);color:var(--cacau);font-family:'DM Sans',Inter,sans-serif;position:relative;overflow:hidden}
@@ -346,11 +349,11 @@ p,li{text-wrap:pretty}
       <span class="vtx">vértice</span> <small>Cardápio de estilos</small>
     </a>
     <nav class="vchips" aria-label="Estilos">
-      <a href="#classico" aria-label="1 Clássico"><span class="n">1</span><span class="t">Clássico</span></a>
-      <a href="#elegante" aria-label="2 Elegante"><span class="n">2</span><span class="t">Elegante</span></a>
-      <a href="#minimalista" aria-label="3 Minimalista"><span class="n">3</span><span class="t">Minimalista</span></a>
-      <a href="#ousado" aria-label="4 Ousado"><span class="n">4</span><span class="t">Ousado</span></a>
-      <a href="#editorial" aria-label="5 Editorial"><span class="n">5</span><span class="t">Editorial</span></a>
+      <a href="#movimento" aria-label="1 Com movimento"><span class="n">1</span><span class="t">Com movimento</span></a>
+      <a href="#classico" aria-label="2 Clássico"><span class="n">2</span><span class="t">Clássico</span></a>
+      <a href="#elegante" aria-label="3 Elegante"><span class="n">3</span><span class="t">Elegante</span></a>
+      <a href="#minimalista" aria-label="4 Minimalista"><span class="n">4</span><span class="t">Minimalista</span></a>
+      <a href="#ousado" aria-label="5 Ousado"><span class="n">5</span><span class="t">Ousado</span></a>
       <a href="#acolhedor" aria-label="6 Acolhedor"><span class="n">6</span><span class="t">Acolhedor</span></a>
     </nav>
   </div>
@@ -362,18 +365,63 @@ p,li{text-wrap:pretty}
     <h1>Qual destes tem <span class="kw">a&nbsp;cara da&nbsp;sua&nbsp;empresa?</span></h1>
     <p>Seis estilos para negócios como o&nbsp;seu. Escolha o&nbsp;que mais combina com&nbsp;você: o&nbsp;seu site e&nbsp;a&nbsp;sua identidade visual partem dele, com&nbsp;as&nbsp;suas fotos, cores e&nbsp;textos.</p>
     <div class="lista">
-      <a href="#classico"><span>01</span><b>Clássico</b><div class="amostra"><i style="background:#F4EFE4"></i><i style="background:#5B6B3A"></i><i style="background:#3D4826"></i></div></a>
-      <a href="#elegante"><span>02</span><b>Elegante</b><div class="amostra"><i style="background:#0B0A09"></i><i style="background:#C9A27A"></i><i style="background:#EDE7DF"></i></div></a>
-      <a href="#minimalista"><span>03</span><b>Minimalista</b><div class="amostra"><i style="background:#F6F5F1"></i><i style="background:#D9D5CB"></i><i style="background:#1F1F1C"></i></div></a>
-      <a href="#ousado"><span>04</span><b>Ousado</b><div class="amostra"><i style="background:#FF5B1F"></i><i style="background:#FFD23F"></i><i style="background:#2F5BFF"></i></div></a>
-      <a href="#editorial"><span>05</span><b>Editorial</b><div class="amostra"><i style="background:#F7F5F0"></i><i style="background:#1F3FD6"></i><i style="background:#111111"></i></div></a>
+      <a href="#movimento"><span>01</span><b>Com movimento</b><div class="amostra"><i style="background:#0B1716"></i><i style="background:#FF7F5C"></i><i style="background:#F1ECE2"></i></div></a>
+      <a href="#classico"><span>02</span><b>Clássico</b><div class="amostra"><i style="background:#F4EFE4"></i><i style="background:#5B6B3A"></i><i style="background:#3D4826"></i></div></a>
+      <a href="#elegante"><span>03</span><b>Elegante</b><div class="amostra"><i style="background:#0B0A09"></i><i style="background:#C9A27A"></i><i style="background:#EDE7DF"></i></div></a>
+      <a href="#minimalista"><span>04</span><b>Minimalista</b><div class="amostra"><i style="background:#F6F5F1"></i><i style="background:#D9D5CB"></i><i style="background:#1F1F1C"></i></div></a>
+      <a href="#ousado"><span>05</span><b>Ousado</b><div class="amostra"><i style="background:#FF5B1F"></i><i style="background:#FFD23F"></i><i style="background:#2F5BFF"></i></div></a>
       <a href="#acolhedor"><span>06</span><b>Acolhedor</b><div class="amostra"><i style="background:#F2E9DC"></i><i style="background:#B4623E"></i><i style="background:#7B8A68"></i></div></a>
     </div>
   </section>
 
+  <!-- ================= 1. COM MOVIMENTO ================= -->
+  <div class="vfaixa" id="movimento">
+    <div><div class="num">01</div><h2>Com&nbsp;movimento</h2></div>
+    <p>Partículas no&nbsp;fundo que&nbsp;se juntam e&nbsp;formam uma figura enquanto você rola, etapas que&nbsp;se acendem no&nbsp;ritmo da&nbsp;leitura. Passa modernidade com&nbsp;cuidado. Combina com&nbsp;arquitetura, tecnologia e&nbsp;consultoria.</p>
+  </div>
+  <div class="moldura">
+    <div class="tela mv" id="mv">
+      <span class="selo">Marca fictícia · exemplo animado</span>
+      <div class="mv-pista" id="mvPista">
+        <div class="mv-palco">
+          <canvas class="mv-cv" id="mvCv" aria-hidden="true"></canvas>
+          <div class="mv-nav">
+            <div class="mv-logo">Prumo<small>Arquitetura</small></div>
+            <ul><li>Projetos</li><li>Como funciona</li><li>Contato</li></ul>
+            <button class="mv-btn" data-demo>Pedir orçamento</button>
+          </div>
+          <div class="mv-txt">
+            <p class="mv-eb">Estúdio de&nbsp;arquitetura e&nbsp;reforma</p>
+            <h1 class="mv-h1"><span class="f on">Toda obra começa <em>solta.</em> </span><span class="f">A&nbsp;gente dá <em>forma.</em> </span><span class="f">E&nbsp;tira do <em>papel.</em></span></h1>
+            <p class="mv-sub">Projeto, reforma e&nbsp;acompanhamento de&nbsp;obra com&nbsp;um&nbsp;responsável só, do&nbsp;primeiro rabisco à&nbsp;entrega das&nbsp;chaves.</p>
+            <div class="mv-acoes"><button class="mv-btn" data-demo>Pedir orçamento</button><button class="mv-link" data-demo>Ver como funciona</button></div>
+          </div>
+          <div class="mv-prog" aria-hidden="true"><span>Role</span><span class="mv-barra"><i id="mvBar"></i></span></div>
+        </div>
+      </div>
+      <div class="mv-etapas">
+        <div class="rv">
+          <p class="mv-eb">Como funciona</p>
+          <h2>Do rabisco à&nbsp;<em>chave na&nbsp;mão.</em></h2>
+        </div>
+        <ol class="mv-lista" id="mvLista">
+          <span class="mv-fio" aria-hidden="true"></span>
+          <li class="rv"><span class="n">01</span><h3>Conversa</h3><p>Visita ao&nbsp;imóvel, medidas e&nbsp;uma lista do&nbsp;que não pode faltar. Você sai com&nbsp;a&nbsp;estimativa de&nbsp;prazo e&nbsp;de&nbsp;valor.</p></li>
+          <li class="rv"><span class="n">02</span><h3>Projeto</h3><p>Plantas, imagens em&nbsp;3D e&nbsp;lista de&nbsp;materiais. Você aprova cada ambiente antes de&nbsp;a&nbsp;obra começar.</p></li>
+          <li class="rv"><span class="n">03</span><h3>Obra</h3><p>Um engenheiro no&nbsp;local e&nbsp;fotos toda semana no&nbsp;seu WhatsApp. Imprevisto aparece no&nbsp;mesmo dia, com&nbsp;a&nbsp;solução.</p></li>
+          <li class="rv"><span class="n">04</span><h3>Entrega</h3><p>Vistoria junto com&nbsp;você, limpeza final e&nbsp;um&nbsp;manual do&nbsp;imóvel com&nbsp;tudo o&nbsp;que foi usado.</p></li>
+        </ol>
+      </div>
+      <div class="mv-fim">
+        <h2 class="rv">Vamos tirar <em>do&nbsp;papel?</em></h2>
+        <button class="mv-btn rv d1" data-demo>Pedir orçamento</button>
+      </div>
+    </div>
+  </div>
+
   <!-- ================= 1. CLÁSSICO ================= -->
   <div class="vfaixa" id="classico">
-    <div><div class="num">01</div><h2>Clássico</h2></div>
+    <div><div class="num">02</div><h2>Clássico</h2></div>
     <p>Creme, verde-oliva e&nbsp;títulos com&nbsp;serifa. Passa calma e&nbsp;confiança. Combina com&nbsp;clínica, consultório e&nbsp;terapia.</p>
   </div>
   <div class="moldura">
@@ -412,7 +460,7 @@ p,li{text-wrap:pretty}
 
   <!-- ================= 2. ELEGANTE ================= -->
   <div class="vfaixa" id="elegante">
-    <div><div class="num">02</div><h2>Elegante</h2></div>
+    <div><div class="num">03</div><h2>Elegante</h2></div>
     <p>Foto escura, letras finas em&nbsp;caixa alta e&nbsp;um&nbsp;toque de&nbsp;itálico. Passa exclusividade. Combina com&nbsp;estúdio, estética e&nbsp;serviço sob&nbsp;medida.</p>
   </div>
   <div class="moldura">
@@ -451,7 +499,7 @@ p,li{text-wrap:pretty}
 
   <!-- ================= 3. MINIMALISTA ================= -->
   <div class="vfaixa" id="minimalista">
-    <div><div class="num">03</div><h2>Minimalista</h2></div>
+    <div><div class="num">04</div><h2>Minimalista</h2></div>
     <p>Fundo claro, título pequeno em&nbsp;caixa alta e&nbsp;muito espaço em&nbsp;volta. Passa leveza e&nbsp;cuidado. Combina com&nbsp;estética, odontologia e&nbsp;escritório.</p>
   </div>
   <div class="moldura">
@@ -496,7 +544,7 @@ p,li{text-wrap:pretty}
 
   <!-- ================= 4. OUSADO ================= -->
   <div class="vfaixa" id="ousado">
-    <div><div class="num">04</div><h2>Ousado</h2></div>
+    <div><div class="num">05</div><h2>Ousado</h2></div>
     <p>Letras largas, itálico com&nbsp;serifa, cores fortes e&nbsp;etiquetas tortas, como papel recortado. Passa energia e&nbsp;bom humor. Combina com&nbsp;loja, comércio de&nbsp;bairro e&nbsp;marca&nbsp;jovem.</p>
   </div>
   <div class="moldura">
@@ -531,54 +579,6 @@ p,li{text-wrap:pretty}
           <div class="ou-card c1 rv" style="--r0:-6deg;--r1:-1.5deg"><span class="n">01</span><h3>Teste&nbsp;antes</h3><p>Dê uma volta no&nbsp;quarteirão com&nbsp;o&nbsp;modelo que você quer, sem&nbsp;compromisso.</p></div>
           <div class="ou-card c2 rv d1" style="--r0:5deg;--r1:1deg"><span class="n">02</span><h3>Leve no&nbsp;dia</h3><p>Os modelos da&nbsp;vitrine saem montados, carregados e&nbsp;com&nbsp;a&nbsp;nota na&nbsp;mão.</p></div>
           <div class="ou-card c3 rv d2" style="--r0:-5deg;--r1:-1deg"><span class="n">03</span><h3>Revisão&nbsp;aqui</h3><p>Freio, bateria e&nbsp;pneu revisados na&nbsp;loja, por&nbsp;quem vendeu a&nbsp;sua&nbsp;scooter.</p></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ================= 5. EDITORIAL ================= -->
-  <div class="vfaixa" id="editorial">
-    <div><div class="num">05</div><h2>Editorial</h2></div>
-    <p>Cara de&nbsp;revista: título grande com&nbsp;serifa, colunas e&nbsp;seções que passam para o&nbsp;lado. Passa autoridade sem&nbsp;frieza. Combina com&nbsp;odontologia, clínica e&nbsp;consultório.</p>
-  </div>
-  <div class="moldura">
-    <div class="tela ed">
-      <span class="selo">Marca fictícia · foto ilustrativa</span>
-      <div class="ed-topo">
-        <div class="ed-logo">Clara<small>Odontologia</small></div>
-        <ul><li>Tratamentos</li><li>Equipe</li><li>Contato</li></ul>
-        <button class="ed-btn" data-demo>Marcar avaliação</button>
-      </div>
-      <div class="ed-regua"></div>
-      <div class="ed-linha"><span>Odontologia para a&nbsp;família toda</span><span>Seg a&nbsp;sex, das 8h às 19h</span></div>
-      <div class="ed-hero">
-        <div>
-          <h1 class="rv">O sorriso que você <em>parou de&nbsp;esconder.</em></h1>
-          <div class="ed-cols rv d1">
-            <p class="cap">Na primeira consulta, você faz o&nbsp;exame completo, vê as&nbsp;fotos do&nbsp;próprio sorriso e&nbsp;sai com&nbsp;o&nbsp;plano por&nbsp;escrito, com&nbsp;o&nbsp;valor fechado antes de&nbsp;começar.</p>
-            <div class="acao"><p>Sem susto na&nbsp;conta e&nbsp;sem tratamento que você não pediu. Cada etapa é&nbsp;explicada antes, na&nbsp;cadeira e&nbsp;por&nbsp;WhatsApp.</p><button class="ed-btn" data-demo>Marcar avaliação</button></div>
-          </div>
-        </div>
-        <figure class="ed-fig" data-rv>
-          <div class="ed-img"><img data-par="-0.06" src="img/editorial.webp" alt="Dentista examinando os dentes de uma paciente sorridente" width="1600" height="1067" loading="lazy"></div>
-          <figcaption>Na primeira consulta: exame, fotos e&nbsp;plano por&nbsp;escrito.</figcaption>
-        </figure>
-      </div>
-      <div class="ed-sec" id="edSec">
-        <div class="ed-pin">
-          <div class="ed-cab">
-            <div><p class="rot">Tratamentos</p><h2>Quatro capítulos de&nbsp;<em>um&nbsp;sorriso.</em></h2></div>
-            <div class="ed-cont"><span id="edNum">01 / 04</span><span class="ed-barra"><i id="edBar"></i></span></div>
-          </div>
-          <div class="ed-trilho" id="edTrilho">
-            <div class="ed-faixa" id="edFaixa">
-              <article class="ed-pn"><span class="n">01</span><h3>Avaliação</h3><p>Exame, fotos e&nbsp;radiografia na&nbsp;mesma visita. Você sai com&nbsp;o&nbsp;plano por&nbsp;escrito.</p><span class="meta">40 minutos</span></article>
-              <article class="ed-pn"><span class="n">02</span><h3>Limpeza</h3><p>Tártaro removido, polimento e&nbsp;orientação de&nbsp;escovação para cada pessoa da&nbsp;casa.</p><span class="meta">50 minutos</span></article>
-              <article class="ed-pn"><span class="n">03</span><h3>Clareamento</h3><p>No consultório ou&nbsp;em&nbsp;casa, com&nbsp;moldeira e&nbsp;acompanhamento até o&nbsp;tom&nbsp;combinado.</p><span class="meta">3 sessões</span></article>
-              <article class="ed-pn"><span class="n">04</span><h3>Implante</h3><p>Do planejamento à&nbsp;coroa, com&nbsp;o&nbsp;passo a&nbsp;passo e&nbsp;o&nbsp;valor explicados antes.</p><span class="meta">Plano sob&nbsp;medida</span></article>
-            </div>
-          </div>
-          <p class="ed-dica">Arraste para o&nbsp;lado →</p>
         </div>
       </div>
     </div>
@@ -626,7 +626,7 @@ p,li{text-wrap:pretty}
   <section class="vfim">
     <h2>Gostou de&nbsp;um? <span class="kw">Ele vira o&nbsp;seu&nbsp;site.</span></h2>
     <p>Na conversa, a&nbsp;gente parte do&nbsp;estilo que você escolheu e&nbsp;monta com&nbsp;a&nbsp;sua marca, as&nbsp;suas fotos e&nbsp;os&nbsp;seus&nbsp;textos.</p>
-    <p class="nota">Alecrim, Norte, Lume, Faísca, Clara e&nbsp;Casa Ipê são marcas fictícias, criadas só para mostrar os&nbsp;estilos. As fotos são ilustrativas (Pexels) e&nbsp;não mostram clientes da&nbsp;Vértice.</p>
+    <p class="nota">Prumo, Alecrim, Norte, Lume, Faísca e&nbsp;Casa Ipê são marcas fictícias, criadas só para mostrar os&nbsp;estilos. As fotos são ilustrativas (Pexels) e&nbsp;não mostram clientes da&nbsp;Vértice.</p>
   </section>
 </main>
 
@@ -634,7 +634,7 @@ p,li{text-wrap:pretty}
 
 <script>
 (function(){
-  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches || /[?&]movimento=0/.test(location.search);
+  var reduz = (window.matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]movimento=1/.test(location.search)) || /[?&]movimento=0/.test(location.search);
   if (reduz) document.documentElement.classList.add('sem-mov');
 
   // revelar ao rolar
@@ -660,38 +660,9 @@ p,li{text-wrap:pretty}
   var par = document.querySelectorAll('[data-par]');
   var bar = document.getElementById('vbar');
   var chips = document.querySelectorAll('.vchips a');
-  var secs = ['classico','elegante','minimalista','ousado','editorial','acolhedor'].map(function(id){ return document.getElementById(id); });
+  var secs = ['movimento','classico','elegante','minimalista','ousado','acolhedor'].map(function(id){ return document.getElementById(id); });
   var ultimo = window.scrollY, pend = false;
   var pxs = document.querySelectorAll('[data-px]');
-
-  // editorial: seções que passam para o lado
-  var edSec = document.getElementById('edSec'), edTrilho = document.getElementById('edTrilho'), edFaixa = document.getElementById('edFaixa');
-  var edNum = document.getElementById('edNum'), edBar = document.getElementById('edBar');
-  var edPns = edFaixa ? edFaixa.children.length : 0, edPin = false, edDist = 0;
-  function edCont(p){
-    var i = Math.min(edPns - 1, Math.max(0, Math.round(p * (edPns - 1))));
-    edNum.textContent = '0' + (i + 1) + ' / 0' + edPns;
-    edBar.style.width = (25 + 75 * p).toFixed(1) + '%';
-  }
-  function edLayout(){
-    if (!edSec) return;
-    edPin = !reduz && window.innerWidth >= 861 && window.innerHeight >= 700;
-    edSec.classList.toggle('pin', edPin);
-    if (edPin){
-      edTrilho.scrollLeft = 0;
-      edDist = Math.max(0, edFaixa.scrollWidth - edTrilho.clientWidth + parseFloat(getComputedStyle(edTrilho).paddingLeft) * 2);
-      edSec.style.setProperty('--dist', edDist + 'px');
-    } else {
-      edFaixa.style.transform = '';
-      edSec.style.removeProperty('--dist');
-    }
-  }
-  if (edTrilho) edTrilho.addEventListener('scroll', function(){
-    if (edPin) return;
-    var m = edTrilho.scrollWidth - edTrilho.clientWidth;
-    edCont(m > 0 ? edTrilho.scrollLeft / m : 0);
-  }, {passive:true});
-  edLayout();
 
   function quadro(){
     pend = false;
@@ -704,12 +675,6 @@ p,li{text-wrap:pretty}
     var at = -1;
     secs.forEach(function(s,i){ if (s.getBoundingClientRect().top < vh*0.45) at = i; });
     chips.forEach(function(c,i){ c.classList.toggle('ativo', i === at); });
-    if (edPin){
-      var er = edSec.getBoundingClientRect();
-      var ep = Math.min(1, Math.max(0, -er.top / Math.max(1, er.height - vh)));
-      edFaixa.style.transform = 'translate3d(' + (-ep * edDist).toFixed(1) + 'px,0,0)';
-      edCont(ep);
-    }
     if (reduz) return;
     // faixa que corre para o lado (ousado)
     pxs.forEach(function(el){
@@ -740,8 +705,105 @@ p,li{text-wrap:pretty}
     }
   }
   window.addEventListener('scroll', function(){ if (!pend){ pend = true; requestAnimationFrame(quadro); } }, {passive:true});
-  window.addEventListener('resize', function(){ edLayout(); quadro(); });
+  window.addEventListener('resize', function(){ quadro(); });
   quadro();
+
+
+  // com movimento: partículas que viram o desenho de uma casa conforme a página rola
+  (function(){
+    var mv = document.getElementById('mv'); if (!mv) return;
+    var pista = document.getElementById('mvPista'), cv = document.getElementById('mvCv'), cx = cv.getContext('2d');
+    var frases = [].slice.call(mv.querySelectorAll('.mv-h1 .f')), bar = document.getElementById('mvBar');
+    var lista = document.getElementById('mvLista'), itens = [].slice.call(lista.querySelectorAll('li'));
+    var W = 0, H = 0, P = [], SC = [], alvo = reduz ? 1 : 0, suave = alvo, vivo = false, rodando = false, t0 = performance.now(), mx = 0, my = 0, tmx = 0, tmy = 0, sem = 9;
+    var FORMA = [
+      [[-1,.8],[-1,-.1],[0,-.9],[1,-.1],[1,.8],[-1,.8]],
+      [[-.25,.8],[-.25,.2],[.25,.2],[.25,.8]],
+      [[.45,.05],[.8,.05],[.8,.4],[.45,.4],[.45,.05]],
+      [[.5,-.5],[.5,-.82],[.76,-.82],[.76,-.34]]
+    ];
+    function rnd(){ sem = (sem * 16807) % 2147483647; return sem / 2147483647; }
+    function cl(v,a,b){ return Math.min(b, Math.max(a, v)); }
+    function ease(t){ return 1 - Math.pow(1 - t, 3); }
+    function mod(v,m){ return ((v % m) + m) % m; }
+    function monta(){
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = cv.clientWidth; H = cv.clientHeight; if (!W || !H) return;
+      cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr,0,0,dpr,0,0);
+      var cel = W < 760, sx, sy, s;
+      if (cel){ s = Math.min(W * .3, H * .16); sx = W * .5; sy = H * .25; }
+      else { s = Math.min(W * .2, H * .27); sx = W * .72; sy = H * .48; }
+      SC = FORMA.map(function(pl){ return pl.map(function(q){ return [sx + q[0] * s, sy + q[1] * s]; }); });
+      var tot = 0; SC.forEach(function(pl){ for (var i = 1; i < pl.length; i++) tot += Math.hypot(pl[i][0]-pl[i-1][0], pl[i][1]-pl[i-1][1]); });
+      var nt = cel ? 70 : 120, passo = tot / nt, pts = [];
+      var falta = 0;
+      SC.forEach(function(pl){
+        falta = 0;
+        for (var i = 1; i < pl.length; i++){
+          var ax = pl[i-1][0], ay = pl[i-1][1], bx = pl[i][0], by = pl[i][1], d = Math.hypot(bx-ax, by-ay), u = falta;
+          while (u < d){ pts.push([ax + (bx-ax) * u / d, ay + (by-ay) * u / d]); u += passo; }
+          falta = u - d;
+        }
+      });
+      sem = 9; P = [];
+      pts.forEach(function(q){ P.push({x0: rnd() * W, y0: rnd() * H, z: rnd(), ph: rnd() * 6.283, v: .6 + rnd() * .8, o: rnd(), c: rnd() < .28, t: q}); });
+      var poeira = cel ? 22 : 50;
+      for (var i = 0; i < poeira; i++) P.push({x0: rnd() * W, y0: rnd() * H, z: rnd(), ph: rnd() * 6.283, v: .6 + rnd() * .8, o: 0, c: rnd() < .2, t: null});
+      if (reduz) desenha(0);
+    }
+    function desenha(ag){
+      var p = suave;
+      cx.clearRect(0, 0, W, H);
+      var la = ease(cl((p - .8) / .2, 0, 1));
+      if (la > 0){
+        cx.globalAlpha = la * .5; cx.strokeStyle = '#F1ECE2'; cx.lineWidth = 1; cx.beginPath();
+        SC.forEach(function(pl){ pl.forEach(function(q,i){ if (i) cx.lineTo(q[0], q[1]); else cx.moveTo(q[0], q[1]); }); });
+        cx.stroke();
+      }
+      for (var i = 0; i < P.length; i++){
+        var q = P[i];
+        var fx = q.x0 + Math.sin(ag * .0003 * q.v + q.ph) * 34, fy = mod(q.y0 - ag * .012 * (.4 + q.z), H + 20) - 10;
+        var k = q.t ? ease(cl((p - .16 - q.o * .34) / .36, 0, 1)) : 0;
+        var x = fx + (q.t ? (q.t[0] - fx) * k : 0) + (1 - k) * mx * (8 + q.z * 20);
+        var y = fy + (q.t ? (q.t[1] - fy) * k : 0) + (1 - k) * my * (6 + q.z * 14);
+        var pisca = .6 + .4 * Math.pow(Math.sin(ag * .0006 + q.ph), 2);
+        cx.globalAlpha = Math.min(.95, (.22 + q.z * .5) * pisca + k * .38);
+        cx.fillStyle = q.c ? '#FF7F5C' : '#F1ECE2';
+        cx.beginPath(); cx.arc(x, y, (.9 + q.z * 1.7) * (1 + k * .3), 0, 6.283); cx.fill();
+      }
+    }
+    function quadro(ts){
+      rodando = false;
+      if (!vivo || document.hidden || reduz) return;
+      suave += (alvo - suave) * .09;
+      desenha(ts - t0);
+      mx += (tmx - mx) * .05; my += (tmy - my) * .05;
+      rodando = true; requestAnimationFrame(quadro);
+    }
+    function liga(){ if (!rodando && vivo && !reduz){ rodando = true; requestAnimationFrame(quadro); } }
+    function rola(){
+      var r = pista.getBoundingClientRect(), vh = window.innerHeight;
+      if (!reduz){
+        var total = Math.max(1, pista.offsetHeight - cv.clientHeight);
+        alvo = cl(-r.top / total, 0, 1);
+        var f = alvo < .34 ? 0 : (alvo < .68 ? 1 : 2);
+        frases.forEach(function(e,i){ e.classList.toggle('on', i === f); });
+        bar.style.width = (alvo * 100).toFixed(1) + '%';
+      }
+      // fio das etapas
+      var lr = lista.getBoundingClientRect(), ponta = vh * .65;
+      var q = reduz ? 1 : cl((ponta - lr.top) / Math.max(1, lr.height), 0, 1);
+      lista.style.setProperty('--q', q.toFixed(3));
+      itens.forEach(function(li){ li.classList.toggle('on', reduz || li.getBoundingClientRect().top + 8 <= ponta); });
+    }
+    if ('IntersectionObserver' in window) new IntersectionObserver(function(es){ vivo = es[0].isIntersecting; liga(); }).observe(pista);
+    else { vivo = true; }
+    document.addEventListener('visibilitychange', liga);
+    window.addEventListener('pointermove', function(e){ if (e.pointerType === 'mouse'){ tmx = e.clientX / window.innerWidth - .5; tmy = e.clientY / window.innerHeight - .5; } });
+    window.addEventListener('scroll', function(){ rola(); }, {passive:true});
+    window.addEventListener('resize', function(){ monta(); rola(); });
+    monta(); rola(); liga();
+  })();
 
   // botões de exemplo
   var toast = document.getElementById('toast'), tm;
