@@ -620,7 +620,11 @@ a{text-decoration-skip-ink:auto}
 .prod-dest small.letra-miuda{color:var(--claro)}
 @media(max-width:799px){.prod small.letra-miuda{line-height:1.6}}
 /* CNPJ ou CPF (19/12) */
-.ct-doc{margin-bottom:10px}
+.ct-cab{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap}
+.ct-doc{flex-wrap:nowrap;gap:8px}
+.ct-doc .chip span{min-height:44px;padding:8px 18px}
+.pg-contratar .ag-contato{align-items:start}
+@media(min-width:760px){.pg-contratar .ct-cab{min-height:44px;flex-wrap:nowrap}}
 .ct-doc-info{font-weight:600;color:var(--preto)}
 .ct-doc-info.ct-doc-aviso{color:#8A5A00}
 

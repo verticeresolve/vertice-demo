@@ -11,7 +11,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../styles.css?v=46">
+<link rel="stylesheet" href="../styles.css?v=47">
 </head>
 <body class="pg-agendar pg-contratar">
 <a class="skip" href="#form-contratar">Pular para o formulário</a>
@@ -80,16 +80,18 @@
       <section class="ct-etapa" data-etapa="2" data-titulo="Sua empresa" hidden>
         <div class="ag-contato">
           <div class="ag-campo">
-            <label class="ag-q" for="f-empresa">Nome da&nbsp;empresa</label>
+            <div class="ct-cab"><label class="ag-q" for="f-empresa">Nome da&nbsp;empresa</label></div>
             <input id="f-empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" required>
             <p class="ag-erro" id="e-empresa" hidden>Escreva o&nbsp;nome da&nbsp;empresa.</p>
           </div>
           <div class="ag-campo" id="c-doc">
-            <div class="chips ct-doc" role="radiogroup" aria-label="Tipo de documento">
-              <label class="chip"><input type="radio" name="doc_tipo" value="cnpj" checked><span>CNPJ</span></label>
-              <label class="chip"><input type="radio" name="doc_tipo" value="cpf"><span>CPF (autônomo)</span></label>
+            <div class="ct-cab">
+              <label class="ag-q" for="f-cnpj"><span id="doc-rot">CNPJ</span> <span class="ct-opc">(se&nbsp;tiver)</span></label>
+              <div class="chips ct-doc" role="radiogroup" aria-label="Tipo de documento">
+                <label class="chip"><input type="radio" name="doc_tipo" value="cnpj" checked><span>CNPJ</span></label>
+                <label class="chip"><input type="radio" name="doc_tipo" value="cpf"><span>CPF</span></label>
+              </div>
             </div>
-            <label class="ag-q" for="f-cnpj"><span id="doc-rot">CNPJ</span> <span class="ct-opc">(se&nbsp;tiver)</span></label>
             <input id="f-cnpj" name="cnpj" type="text" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00" aria-describedby="e-cnpj doc-info">
             <p class="ag-erro" id="e-cnpj" hidden>Confira o&nbsp;número.</p>
             <p class="ag-dica ct-doc-info" id="doc-info" aria-live="polite" hidden></p>
