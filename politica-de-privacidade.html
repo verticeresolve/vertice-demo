@@ -39,11 +39,13 @@
       <li>Registro do&nbsp;aceite: quando você marca “Li e&nbsp;concordo” e&nbsp;envia o&nbsp;formulário, guardamos a&nbsp;data, a&nbsp;hora, o&nbsp;endereço IP, o&nbsp;país de&nbsp;onde veio o&nbsp;envio, a&nbsp;versão dos Termos de&nbsp;Contratação e&nbsp;o&nbsp;que&nbsp;você preencheu. Esse registro é&nbsp;a&nbsp;prova do&nbsp;que&nbsp;foi combinado. Cada versão dos Termos fica no&nbsp;site num&nbsp;endereço próprio, que&nbsp;não&nbsp;muda.</li>
       <li>Dados de&nbsp;navegação neste site, como endereço IP, tipo de&nbsp;navegador e&nbsp;páginas acessadas, de&nbsp;forma limitada ao&nbsp;funcionamento e&nbsp;à&nbsp;segurança do&nbsp;site.</li>
       <li>Dados de&nbsp;clientes finais dos nossos clientes, tratados quando a&nbsp;Vértice opera um&nbsp;atendente de&nbsp;IA em&nbsp;nome da&nbsp;empresa contratante (veja o&nbsp;item 6).</li>
+      <li>Chat de&nbsp;demonstração do&nbsp;site: as&nbsp;mensagens que&nbsp;você digita ao&nbsp;testar a&nbsp;nossa IA e&nbsp;as&nbsp;respostas dela. O&nbsp;chat não&nbsp;pede nem&nbsp;guarda nome, telefone ou&nbsp;e-mail. Evite escrever dados pessoais ou&nbsp;sensíveis nele.</li>
     </ul>
 
     <h2>3. Para que&nbsp;usamos</h2>
     <ul>
       <li>Responder contatos e&nbsp;apresentar nossos serviços.</li>
+      <li>Mostrar como a&nbsp;nossa IA atende e&nbsp;responder às&nbsp;mensagens que&nbsp;você digita no&nbsp;chat de&nbsp;demonstração.</li>
       <li>Marcar a&nbsp;conversa inicial e&nbsp;enviar lembretes pelo WhatsApp.</li>
       <li>Executar contratos e&nbsp;prestar suporte.</li>
       <li>Melhorar nossos serviços e&nbsp;a&nbsp;segurança da&nbsp;plataforma.</li>
@@ -52,13 +54,15 @@
 
     <h2>4. Bases legais</h2>
     <p>Tratamos dados com&nbsp;base em&nbsp;execução de&nbsp;contrato ou&nbsp;de&nbsp;procedimentos preliminares, legítimo interesse, cumprimento de&nbsp;obrigação legal e, quando necessário, consentimento, que&nbsp;pode ser retirado a&nbsp;qualquer momento.</p>
+    <p>O&nbsp;chat de&nbsp;demonstração se&nbsp;apoia no&nbsp;seu pedido de&nbsp;testar o&nbsp;serviço (procedimentos preliminares a&nbsp;contrato, LGPD, art.&nbsp;7º, V) e&nbsp;no&nbsp;nosso interesse legítimo de&nbsp;manter o&nbsp;chat seguro, com&nbsp;limite de&nbsp;uso (art.&nbsp;7º, IX).</p>
 
     <h2>5. Compartilhamento</h2>
     <p>Não vendemos dados pessoais. Para fazer o&nbsp;serviço, a&nbsp;Vértice usa estes fornecedores, que&nbsp;atuam sob instruções e&nbsp;com&nbsp;obrigações de&nbsp;confidencialidade e&nbsp;segurança:</p>
     <ul>
-      <li><b>OpenAI</b> (Estados Unidos): o&nbsp;modelo de&nbsp;inteligência artificial que&nbsp;escreve as&nbsp;respostas e&nbsp;transcreve os&nbsp;áudios.</li>
+      <li><b>OpenAI</b> (Estados Unidos): o&nbsp;modelo de&nbsp;inteligência artificial que&nbsp;escreve as&nbsp;respostas, transcreve os&nbsp;áudios e&nbsp;responde às&nbsp;mensagens do&nbsp;chat de&nbsp;demonstração do&nbsp;site.</li>
       <li><b>Servidor da&nbsp;Vértice</b>: servidor da&nbsp;Hetzner Online GmbH, na&nbsp;Alemanha (União Europeia), contratado por meio da&nbsp;Cloudfy. Nele ficam a&nbsp;automação (n8n), a&nbsp;conexão com&nbsp;o&nbsp;WhatsApp (Evolution), a&nbsp;caixa de&nbsp;conversas (Chatwoot) e&nbsp;a&nbsp;memória da&nbsp;conversa (Redis).</li>
       <li><b>Cloudflare</b> (Estados Unidos, com&nbsp;rede no&nbsp;mundo todo): tudo o&nbsp;que&nbsp;você envia pelo site passa por&nbsp;ela.</li>
+      <li><b>jsDelivr</b> (rede de&nbsp;entrega de&nbsp;arquivos, com&nbsp;servidores no&nbsp;mundo todo): entrega o&nbsp;código do&nbsp;chat à&nbsp;sua tela. Ao&nbsp;abrir uma página com&nbsp;o&nbsp;chat, o&nbsp;seu navegador consulta o&nbsp;jsDelivr, que&nbsp;vê o&nbsp;seu endereço IP, como em&nbsp;qualquer arquivo carregado da&nbsp;internet.</li>
       <li><b>Meta</b> (Estados Unidos): o&nbsp;WhatsApp.</li>
       <li><b>Google</b> (Estados Unidos): agenda, arquivos (Drive) e&nbsp;planilhas.</li>
       <li><b>Asaas</b> (Brasil): a&nbsp;cobrança.</li>
@@ -72,6 +76,7 @@
 
     <h2>7. Retenção</h2>
     <p>Guardamos os&nbsp;dados pelo tempo necessário para as&nbsp;finalidades acima, para cumprir obrigações legais ou&nbsp;para o&nbsp;exercício regular de&nbsp;direitos. Depois disso, eliminamos ou&nbsp;anonimizamos. Quando a&nbsp;contratação acaba, retiramos o&nbsp;nosso acesso à&nbsp;sua&nbsp;agenda do&nbsp;Google. Você também pode retirar esse acesso a&nbsp;qualquer momento, na&nbsp;sua&nbsp;conta&nbsp;Google.</p>
+    <p>As&nbsp;mensagens do&nbsp;chat de&nbsp;demonstração ficam só&nbsp;na&nbsp;memória temporária do&nbsp;servidor, durante a&nbsp;conversa; não as&nbsp;gravamos em&nbsp;arquivo nem em&nbsp;banco de&nbsp;dados, e&nbsp;elas somem quando a&nbsp;conversa acaba ou&nbsp;o&nbsp;servidor reinicia. Cada conversa tem limite de&nbsp;30&nbsp;mensagens. A&nbsp;OpenAI trata as&nbsp;mensagens enviadas ao&nbsp;modelo segundo a&nbsp;política dela.</p>
 
     <h2>8. Seus direitos</h2>
     <p>Você pode solicitar: confirmação de&nbsp;tratamento, acesso, correção, anonimização, bloqueio ou&nbsp;eliminação, portabilidade, informação sobre compartilhamento e&nbsp;revogação de&nbsp;consentimento (art. 18&nbsp;da&nbsp;LGPD). Escreva para o&nbsp;contato do&nbsp;item 1. Você também pode reclamar à&nbsp;Autoridade Nacional de&nbsp;Proteção de&nbsp;Dados (ANPD).</p>
@@ -81,6 +86,7 @@
 
     <h2>10. Cookies</h2>
     <p>Este site não usa cookies de&nbsp;publicidade. Se&nbsp;passarmos a&nbsp;usar ferramentas de&nbsp;medição, atualizaremos esta política e&nbsp;pediremos seu&nbsp;consentimento quando necessário.</p>
+    <p>As&nbsp;páginas com&nbsp;o&nbsp;chat de&nbsp;demonstração guardam no&nbsp;seu navegador, em&nbsp;armazenamento local (não é&nbsp;cookie), um&nbsp;código aleatório de&nbsp;conversa, só&nbsp;para ligar as&nbsp;suas mensagens à&nbsp;mesma conversa. Ele não&nbsp;identifica você e&nbsp;pode ser apagado nos&nbsp;dados do&nbsp;site, no&nbsp;seu navegador.</p>
 
     <h2>11. Alterações</h2>
     <p>Podemos atualizar esta política. A&nbsp;data de&nbsp;atualização fica no&nbsp;topo da&nbsp;página.</p>
