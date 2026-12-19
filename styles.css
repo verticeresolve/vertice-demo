@@ -215,7 +215,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .preco-s{font:700 1.8rem/1.1 var(--head);letter-spacing:-.03em;margin-top:6px}
 .preco-s span{font:400 15px/1 var(--body);letter-spacing:0;color:var(--muted-c)}
 .extra p:not(.preco-s){color:var(--muted-c)}
-.extra-link{justify-self:start;margin-top:12px;font-weight:600;color:var(--preto);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--limao)}
+.extra-link{justify-self:start;margin-top:12px;font-weight:600;color:var(--preto);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em;text-decoration-color:var(--limao)}
 .extra-link::after{content:" →"}
 .extra-links{display:flex;flex-wrap:wrap;gap:10px 28px;margin:auto 0 0;padding-top:12px}
 .extra-links .extra-link{margin-top:0}
@@ -303,7 +303,7 @@ p,li,dd,figcaption,.ans,.sub{text-wrap:pretty}
 .final .cta-ia{margin:0 0 24px;font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--preto)}
 .cta-ia[hidden]{display:none}
 .cta-agenda-sec{margin:20px 0 0;font-size:17px;line-height:1.5}
-.cta-agenda-sec a{font-weight:600;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;white-space:nowrap}
+.cta-agenda-sec a{font-weight:600;color:inherit;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em;white-space:nowrap}
 .cta-agenda-sec a::after{content:" →"}
 #precos .cta-agenda-sec a{text-decoration-color:var(--limao)}
 .cta-agenda-sec[hidden]{display:none}
@@ -460,7 +460,7 @@ legend.ag-q{margin-bottom:12px;float:none}
 /* Carlos 18/12 ("6b"): agenda como link pequeno de texto logo abaixo do botão principal */
 .cta-row:has(.cta-agenda-btn){flex-direction:column;align-items:flex-start;gap:14px}
 .cta-agenda-btn{display:block}
-.cta-agenda-link{display:inline-flex;align-items:center;gap:6px;font:500 1rem/1.3 var(--body);color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;opacity:.85;padding:4px 0}
+.cta-agenda-link{display:inline-flex;align-items:center;gap:6px;font:500 1rem/1.3 var(--body);color:inherit;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;opacity:.85;padding:4px 0}
 .cta-agenda-link:hover{opacity:1}
 .cta-agenda-link svg{width:16px;height:16px;flex:none}
 @media(max-width:599px){.cta-row:has(.cta-agenda-btn){align-items:stretch;width:100%}.cta-row:has(.cta-agenda-btn) .btn{width:100%;justify-content:center}.cta-agenda-btn{text-align:center}}
@@ -545,7 +545,7 @@ legend.ag-q{margin-bottom:12px;float:none}
 .ct-ouvir{display:grid;gap:10px}
 .ct-ouvir audio{width:100%;max-width:440px}
 .ct-audio-acoes{display:flex;gap:24px;flex-wrap:wrap}
-.ct-link{background:none;border:0;padding:6px 0;font:600 16px/1.3 var(--body);color:var(--preto);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ct-link{background:none;border:0;padding:6px 0;font:600 16px/1.3 var(--body);color:var(--preto);text-decoration:underline;text-underline-offset:.25em;cursor:pointer}
 .ct-aviso{font-size:15px;line-height:1.5;color:var(--muted-c)}
 .ct-arquivos{display:grid;gap:10px;justify-items:start;margin-top:4px}
 .ct-arquivos input:focus-visible+.ct-dica,.ct-anexar:focus-within{outline:3px solid var(--preto);outline-offset:3px}
@@ -571,7 +571,7 @@ legend.ag-q{margin-bottom:12px;float:none}
 .termos-versao{margin-top:32px;font-size:14px;color:var(--muted-c)}
 /* contratar por etapas (19/12) */
 .ct-antes{margin-top:12px;font-size:16px;color:var(--muted-c)}
-.ct-antes a{color:var(--preto);font-weight:600;text-underline-offset:3px}
+.ct-antes a{color:var(--preto);font-weight:600;text-underline-offset:.25em}
 .ct-passos{margin-top:clamp(28px,4vw,40px);display:grid;gap:10px;scroll-margin-top:96px}
 .ct-passo-n{font:600 15px/1.4 var(--body);color:var(--muted-c)}
 .ct-passo-n b{color:var(--preto)}
@@ -608,3 +608,6 @@ legend.ag-q{margin-bottom:12px;float:none}
 @media(max-width:599px){.cta-trio{flex-direction:column;flex-wrap:nowrap;align-items:stretch}.cta-trio .btn{width:100%;justify-content:center}.extra-links .btn{width:100%}}
 .art-caixa .cta-trio,.art-final .cta-trio{justify-self:stretch;width:100%}
 .extra-links{align-items:center}
+/* sublinhado sem cortar a perna das letras (19/12) */
+a{text-decoration-skip-ink:auto}
+.legal a,.ans a,.prosa a,.ct-antes a,.ag-sub a,.cta-agenda-sec a{text-underline-offset:.25em}

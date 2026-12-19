@@ -25,7 +25,7 @@
 .prosa ol{counter-reset:n}
 .prosa ol li{position:relative;padding-left:2.1em;counter-increment:n}
 .prosa ol li::before{content:counter(n);position:absolute;left:0;top:.1em;width:1.5em;height:1.5em;border-radius:50%;background:var(--preto);color:var(--limao);font:700 .8em/1.5em var(--head);text-align:center}
-.prosa a{color:var(--preto);font-weight:600;text-decoration-color:var(--limao);text-decoration-thickness:3px;text-underline-offset:3px}
+.prosa a{color:var(--preto);font-weight:600;text-decoration-color:var(--limao);text-decoration-thickness:3px;text-underline-offset:.25em}
 .prosa strong{font-weight:600;color:var(--preto)}
 .art-capa img{width:100%;height:auto;border-radius:20px;background:#DCD3C2}
 
@@ -56,7 +56,7 @@
 /* índice "para quem é" */
 .nicho-link{display:flex;flex-direction:column;gap:4px;height:100%;color:inherit;text-decoration:none}
 .nicho-h{font-size:clamp(1.3rem,2vw,1.5rem);letter-spacing:-.025em;line-height:1.15;text-wrap:balance}
-.nicho-mais{justify-self:start;font:600 15px/1 var(--body);text-decoration:underline;text-decoration-color:var(--limao);text-decoration-thickness:3px;text-underline-offset:4px}
+.nicho-mais{justify-self:start;font:600 15px/1 var(--body);text-decoration:underline;text-decoration-color:var(--limao);text-decoration-thickness:3px;text-underline-offset:.25em}
 
 /* página de nicho */
 .nicho-topo-grid{display:grid;gap:40px;align-items:center}
@@ -93,7 +93,7 @@
 .passos-nicho p{color:var(--muted-c)}
 .faq-tit{margin-bottom:24px}
 .nicho-links{margin-top:28px;font-weight:600}
-.nicho-links a{color:var(--preto);text-decoration-color:var(--preto);text-underline-offset:3px}
+.nicho-links a{color:var(--preto);text-decoration-color:var(--preto);text-underline-offset:.25em}
 .final .cta-ia{max-width:52ch}
 
 /* sem viúva nem órfã (NUCLEO 12) */
@@ -121,7 +121,7 @@
 .proj-links{display:grid;gap:16px;justify-items:start;margin-top:10px}
 .proj-links .btn{margin-top:0}
 .proj-mais{display:flex;flex-wrap:wrap;gap:10px 24px}
-.proj-link{font-weight:600;color:var(--preto);white-space:nowrap;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-decoration-color:var(--limao)}
+.proj-link{font-weight:600;color:var(--preto);white-space:nowrap;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em;text-decoration-color:var(--limao)}
 .proj-link::after{content:" →"}
 .proj-link:hover{text-decoration-color:var(--preto)}
 .proj-nota{font-size:14px;color:var(--muted-c);text-wrap:balance}
@@ -159,4 +159,4 @@
 /* 13/12 20h (pedido do Carlos): quebra do título do nicho escolhida à mão só no computador */
 @media(max-width:999px){.br-desk{display:none}}
 .pf-estilos{margin-top:10px}
-.pf-estilos a{color:var(--limao);text-decoration:underline;text-underline-offset:3px}
+.pf-estilos a{color:var(--limao);text-decoration:underline;text-underline-offset:.25em}
