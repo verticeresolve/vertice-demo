@@ -602,11 +602,9 @@ legend.ag-q{margin-bottom:12px;float:none}
 /* três chamadas (19/12): Contratar (principal), Teste nossa IA (secundária), Agendar uma conversa (link) */
 .cta-trio{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .cta-trio .btn svg{width:20px;height:20px;flex:none}
-.cta-trio .cta-agenda-link{flex-basis:100%;margin-top:2px}
 .mmenu .cta-trio{margin-top:20px;flex-direction:column;align-items:stretch}
 .mmenu .cta-trio .btn{margin-top:0}
-.mmenu .cta-trio a.cta-agenda-link{font:500 1rem/1.3 var(--body);letter-spacing:0;border:0;padding:6px 0;justify-content:center;color:var(--claro)}
 .pacote-cta{margin-top:22px}
-@media(max-width:599px){.cta-trio{flex-direction:column;flex-wrap:nowrap;align-items:stretch}.cta-trio .btn{width:100%;justify-content:center}.cta-trio .cta-agenda-link{flex-basis:auto;justify-content:center}.extra-links .btn{width:100%}}
+@media(max-width:599px){.cta-trio{flex-direction:column;flex-wrap:nowrap;align-items:stretch}.cta-trio .btn{width:100%;justify-content:center}.extra-links .btn{width:100%}}
 .art-caixa .cta-trio,.art-final .cta-trio{justify-self:stretch;width:100%}
 .extra-links{align-items:center}
