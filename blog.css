@@ -167,3 +167,52 @@
 .pf-estilos a{color:var(--limao);text-decoration:underline;text-underline-offset:.25em}
 .cta-row .link-sec{align-self:center;padding:0 4px;font-weight:600;font-size:1rem;color:rgba(255,255,255,.82);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.28em;transition:color .2s}
 .cta-row .link-sec:hover,.cta-row .link-sec:focus-visible{color:var(--limao)}
+
+/* ---------- /identidade-visual/: modelos de identidade (19/12/2026) ---------- */
+.idmod{padding:clamp(56px,7vw,96px) 0}
+.idmod-cab{max-width:60ch;margin-bottom:clamp(28px,4vw,48px)}
+.idmod-cab h2{font-size:clamp(2rem,4.6vw,3.2rem);letter-spacing:-.035em;line-height:1.06;text-wrap:balance}
+.idmod-cab p{margin-top:16px;color:var(--muted-c);font-size:1.0625rem;max-width:54ch;text-wrap:pretty}
+.idm{display:grid;background:var(--branco);border:1px solid var(--line-c);border-radius:28px;overflow:hidden;box-shadow:0 24px 50px -34px rgba(7,9,10,.45)}
+.idm+.idm{margin-top:clamp(24px,3.4vw,40px)}
+.idm-palco{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:clamp(26px,4vw,44px);min-height:340px;padding:clamp(36px,5vw,64px) clamp(24px,4vw,56px);background:var(--palco);color:var(--tx)}
+.idm-cartoes{position:relative;width:min(92%,430px);aspect-ratio:1.28}
+.idm-c{position:absolute;width:64%;aspect-ratio:85/55;display:grid;place-items:center;border-radius:10px;box-shadow:0 26px 40px -20px rgba(7,9,10,.5),0 2px 6px rgba(7,9,10,.16)}
+.idm-c img{width:68%;height:auto}
+.idm-c--tras{top:0;right:0;background:var(--c2);transform:rotate(5deg)}
+.idm-c--frente{left:0;bottom:0;background:var(--c1);transform:rotate(-4deg)}
+.idm-avatar{position:absolute;right:-2%;bottom:-10%;width:27%;aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:var(--c1);box-shadow:0 0 0 4px rgba(255,255,255,.6),0 16px 28px -12px rgba(7,9,10,.5)}
+.idm-avatar img{width:62%;height:auto}
+.idm-legenda{font-size:.9rem;font-weight:500;opacity:.8}
+.idm-palco .idm-frase{align-self:flex-start;max-width:14ch;font:600 clamp(1.6rem,3vw,2.4rem)/1.1 var(--head);letter-spacing:-.03em;text-wrap:balance}
+.idm-info{padding:clamp(26px,3.6vw,52px)}
+.idm-cab{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.idm-cab h3{font-size:clamp(1.6rem,3vw,2.1rem);letter-spacing:-.03em}
+.idm-tag{display:inline-block;padding:4px 12px;border:1px solid var(--line-c);border-radius:999px;background:var(--bege);font-size:.8rem;font-weight:600;color:var(--muted-c);white-space:nowrap}
+.idm-quem{margin-top:6px;color:var(--muted-c);font-size:.95rem}
+.idm-info h4{margin:28px 0 10px;font:600 .95rem/1.2 var(--body);letter-spacing:0;color:var(--muted-c)}
+.idm-logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.idm-logos li{min-width:0}
+.idm-t{display:grid;place-items:center;aspect-ratio:16/10;border:1px solid var(--line-c);border-radius:12px;padding:10px}
+.idm-t img{width:78%;height:auto;max-height:100%}
+.idm-t--simb img{width:36%}
+.idm-logos small{display:block;margin-top:6px;font-size:.82rem;color:var(--muted-c)}
+.idm-cores{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:14px 10px}
+.idm-cores li{display:grid;gap:2px;min-width:0}
+.idm-amostra{display:block;height:44px;margin-bottom:6px;border:1px solid var(--line-c);border-radius:10px}
+.idm-cores b{font-size:.88rem;font-weight:600}
+.idm-cores em{font-style:normal;font-size:.8rem;color:var(--muted-c);font-variant-numeric:tabular-nums}
+.idm-letras{font-weight:600;font-size:1.05rem}
+.idm-letras span{margin-right:6px;font-weight:400;font-size:.88rem;color:var(--muted-c)}
+.idm-letras i{margin:0 8px;font-style:normal;color:var(--muted-c)}
+.idm-manual-txt{margin-top:28px;color:var(--muted-c);font-size:.95rem;max-width:46ch;text-wrap:pretty}
+.idm-ver{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:14px;padding:12px 22px;border:2px solid var(--preto);border-radius:999px;font:600 1rem/1.2 var(--body);color:var(--preto);text-decoration:none;transition:background .2s,color .2s}
+.idm-ver svg{width:18px;height:18px}
+.idm-ver:hover,.idm-ver:focus-visible{background:var(--preto);color:var(--limao)}
+@media(min-width:900px){
+  .idm{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+  .idm--inv{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+  .idm--inv .idm-palco{order:2}
+  .idm-palco{min-height:560px}
+}
+@media(max-width:420px){.idm-logos{gap:6px}.idm-t{padding:6px}}
