@@ -11,7 +11,7 @@
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/intertight-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../styles.css?v=43">
+<link rel="stylesheet" href="../styles.css?v=44">
 </head>
 <body class="pg-agendar pg-contratar">
 <a class="skip" href="#form-contratar">Pular para o formulário</a>
@@ -84,10 +84,15 @@
             <input id="f-empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" required>
             <p class="ag-erro" id="e-empresa" hidden>Escreva o&nbsp;nome da&nbsp;empresa.</p>
           </div>
-          <div class="ag-campo">
-            <label class="ag-q" for="f-cnpj">CNPJ <span class="ct-opc">(se&nbsp;tiver)</span></label>
-            <input id="f-cnpj" name="cnpj" type="text" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00">
-            <p class="ag-erro" id="e-cnpj" hidden>Confira o&nbsp;CNPJ: são 14&nbsp;números.</p>
+          <div class="ag-campo" id="c-doc">
+            <div class="chips ct-doc" role="radiogroup" aria-label="Tipo de documento">
+              <label class="chip"><input type="radio" name="doc_tipo" value="cnpj" checked><span>CNPJ</span></label>
+              <label class="chip"><input type="radio" name="doc_tipo" value="cpf"><span>CPF (autônomo)</span></label>
+            </div>
+            <label class="ag-q" for="f-cnpj"><span id="doc-rot">CNPJ</span> <span class="ct-opc">(se&nbsp;tiver)</span></label>
+            <input id="f-cnpj" name="cnpj" type="text" inputmode="numeric" maxlength="18" placeholder="00.000.000/0000-00" aria-describedby="e-cnpj doc-info">
+            <p class="ag-erro" id="e-cnpj" hidden>Confira o&nbsp;número.</p>
+            <p class="ag-dica ct-doc-info" id="doc-info" aria-live="polite" hidden></p>
           </div>
         </div>
 
@@ -456,9 +461,9 @@
       $('bloco-outro').hidden = t.value !== 'Outro';
       if (!$('bloco-outro').hidden) $('f-segmento-outro').focus();
     }
-    limpaErro(t.name);
+    if (t.name !== 'cnpj') limpaErro(t.name); /* o erro do CNPJ/CPF é do próprio conferidor */
   });
-  f.addEventListener('input', function (e) { limpaErro(e.target.name === 'descricao' ? 'pedido' : e.target.name); });
+  f.addEventListener('input', function (e) { if (e.target.name !== 'cnpj') limpaErro(e.target.name === 'descricao' ? 'pedido' : e.target.name); });
 
   /* máscaras leves: (27) 99999-9999 e 00.000.000/0000-00 */
   function mascaraFone(el) {
@@ -473,13 +478,88 @@
     });
   }
   mascaraFone($('f-whatsapp')); mascaraFone($('f-ia-dono'));
-  $('f-cnpj').addEventListener('input', function () {
-    var d = this.value.replace(/\D/g, '').slice(0, 14), t = d;
-    if (d.length > 2) t = d.slice(0, 2) + '.' + d.slice(2);
-    if (d.length > 5) t = t.slice(0, 6) + '.' + d.slice(5);
-    if (d.length > 8) t = t.slice(0, 10) + '/' + d.slice(8);
-    if (d.length > 12) t = t.slice(0, 15) + '-' + d.slice(12);
-    this.value = t;
+  /* CNPJ ou CPF (autônomo): máscara, dígitos verificadores no navegador e, só para CNPJ, consulta pública na BrasilAPI */
+  var docEl = $('f-cnpj'), docInfo = $('doc-info'), docErro = $('e-cnpj'), consultaN = 0, consultaDoc = '', consultaRes = '';
+  function docTipo() { return valor('doc_tipo') === 'cpf' ? 'cpf' : 'cnpj'; }
+  function cnpjOk(d) {
+    if (d.length !== 14 || /^(\d)\1+$/.test(d)) return false;
+    function dv(n) { var s = 0, p = n - 7, i; for (i = 0; i < n; i++) { s += +d.charAt(i) * p--; if (p < 2) p = 9; } var r = s % 11; return r < 2 ? 0 : 11 - r; }
+    return dv(12) === +d.charAt(12) && dv(13) === +d.charAt(13);
+  }
+  function cpfOk(d) {
+    if (d.length !== 11 || /^(\d)\1+$/.test(d)) return false;
+    function dv(n) { var s = 0, i; for (i = 0; i < n; i++) s += +d.charAt(i) * (n + 1 - i); var r = (s * 10) % 11; return r === 10 ? 0 : r; }
+    return dv(9) === +d.charAt(9) && dv(10) === +d.charAt(10);
+  }
+  function docValido() {
+    var d = digitos('cnpj');
+    return docTipo() === 'cpf' ? cpfOk(d) : cnpjOk(d);
+  }
+  function docMsg(t, aviso) { docInfo.textContent = t || ''; docInfo.hidden = !t; docInfo.classList.toggle('ct-doc-aviso', !!aviso); }
+  function nomeBonito(t) {
+    var peq = { de: 1, da: 1, do: 1, das: 1, dos: 1, e: 1 };
+    return t.toLowerCase().split(/\s+/).map(function (w, i) {
+      if (/\./.test(w)) return w.toUpperCase();
+      if (i && peq[w]) return w;
+      return w.charAt(0).toUpperCase() + w.slice(1);
+    }).join(' ');
+  }
+  function consultaCnpj(d) {
+    var n = ++consultaN, ctl = window.AbortController ? new AbortController() : null, t = ctl && setTimeout(function () { ctl.abort(); }, 7000);
+    consultaDoc = d; consultaRes = '';
+    fetch('https://brasilapi.com.br/api/cnpj/v1/' + d, ctl ? { signal: ctl.signal } : {}).then(function (r) {
+      if (r.status === 404) return { naoAchou: true };
+      if (!r.ok) throw new Error('fora');
+      return r.json();
+    }).then(function (j) {
+      if (n !== consultaN || digitos('cnpj') !== d) return;
+      if (j.naoAchou) { consultaRes = 'nao_encontrado'; docMsg('Não achei esse CNPJ. Confira o número.', true); return; }
+      if (j.situacao_cadastral === 2) {
+        consultaRes = 'encontrado';
+        var nome = j.nome_fantasia || j.razao_social;
+        if (nome && !valor('empresa')) { $('f-empresa').value = nomeBonito(nome).slice(0, 120); limpaErro('empresa'); }
+        docMsg('CNPJ encontrado.');
+      } else {
+        consultaRes = 'encontrado_inativo';
+        docMsg('CNPJ encontrado, mas a situação na Receita é: ' + String(j.descricao_situacao_cadastral || 'não ativa').toLowerCase() + '.', true);
+      }
+    }).catch(function () { /* fora do ar, limite ou bloqueio: não trava nada, fica só a conferência dos dígitos */ })
+      .then(function () { if (t) clearTimeout(t); });
+  }
+  function docAtualiza(blur) {
+    var d = digitos('cnpj'), cpf = docTipo() === 'cpf', cheio = d.length === (cpf ? 11 : 14);
+    consultaRes = '';
+    if (!d) { docErro.hidden = true; docMsg(''); consultaN++; return; }
+    if ((cheio || blur) && !docValido()) { docErro.hidden = false; docMsg(''); consultaN++; return; }
+    docErro.hidden = true;
+    if (!cheio) { docMsg(''); return; }
+    if (cpf) docMsg('');
+    else if (d !== consultaDoc) { docMsg(''); consultaCnpj(d); }
+  }
+  function docMascara() {
+    var cpf = docTipo() === 'cpf', d = docEl.value.replace(/\D/g, '').slice(0, cpf ? 11 : 14), t = d;
+    if (cpf) {
+      if (d.length > 3) t = d.slice(0, 3) + '.' + d.slice(3);
+      if (d.length > 6) t = t.slice(0, 7) + '.' + d.slice(6);
+      if (d.length > 9) t = t.slice(0, 11) + '-' + d.slice(9);
+    } else {
+      if (d.length > 2) t = d.slice(0, 2) + '.' + d.slice(2);
+      if (d.length > 5) t = t.slice(0, 6) + '.' + d.slice(5);
+      if (d.length > 8) t = t.slice(0, 10) + '/' + d.slice(8);
+      if (d.length > 12) t = t.slice(0, 15) + '-' + d.slice(12);
+    }
+    docEl.value = t;
+  }
+  docEl.addEventListener('input', function () { docMascara(); docAtualiza(false); });
+  docEl.addEventListener('blur', function () { docAtualiza(true); });
+  Array.prototype.forEach.call(f.querySelectorAll('input[name="doc_tipo"]'), function (r) {
+    r.addEventListener('change', function () {
+      var cpf = docTipo() === 'cpf';
+      $('doc-rot').textContent = cpf ? 'CPF' : 'CNPJ';
+      docEl.placeholder = cpf ? '000.000.000-00' : '00.000.000/0000-00';
+      docEl.maxLength = cpf ? 14 : 18;
+      docEl.value = ''; docErro.hidden = true; docMsg(''); consultaN++; consultaDoc = ''; consultaRes = '';
+    });
   });
 
   function limpaErro(nome) {
@@ -636,7 +716,7 @@
     if (n === 2) {
       var seg = valor('segmento'), fone = digitos('whatsapp'), cnpj = digitos('cnpj');
       if (!valor('empresa')) e.push('empresa');
-      if (cnpj && cnpj.length !== 14) e.push('cnpj');
+      if (cnpj && !docValido()) e.push('cnpj');
       if (!seg || (seg === 'Outro' && !valor('segmento_outro'))) e.push('segmento');
       if (!valor('nome')) e.push('nome');
       if (!valor('cidade')) e.push('cidade');
@@ -703,7 +783,7 @@
     if (g) return GRUPOS[g].lista.map(function (a) { return a.name + ' (' + mb(a.size) + ')'; }).join('\n');
     var out = [];
     Array.prototype.forEach.call(campo.querySelectorAll('input,textarea'), function (el) {
-      if (el.type === 'file' || el.name === 'site_url' || oculto(el)) return;
+      if (el.type === 'file' || el.name === 'site_url' || el.name === 'doc_tipo' || oculto(el)) return;
       if (el.type === 'radio' || el.type === 'checkbox') {
         if (el.checked) { var sp = el.parentNode.querySelector('b') || el.parentNode.querySelector('span'); out.push(sp.textContent.replace(/\s+/g, ' ').trim()); }
       } else if (el.value.trim()) out.push(el.value.trim());
@@ -771,7 +851,10 @@
     fd.append('forma_pagamento', $('bloco-pagamento').hidden ? '' : valor('forma_pagamento'));
     fd.append('mensalidades', mensalidades().join(','));
     fd.append('empresa', valor('empresa'));
-    fd.append('cnpj', digitos('cnpj'));
+    fd.append('documento_tipo', docTipo());
+    fd.append('cnpj', docTipo() === 'cnpj' ? digitos('cnpj') : '');
+    fd.append('cpf', docTipo() === 'cpf' ? digitos('cnpj') : '');
+    fd.append('cnpj_consulta', docTipo() === 'cnpj' && digitos('cnpj') ? (consultaRes || 'nao_consultado') : '');
     fd.append('ramo', seg === 'Outro' ? ('Outro: ' + valor('segmento_outro')).slice(0, 80) : seg);
     fd.append('cidade', valor('cidade'));
     fd.append('nome_contato', valor('nome'));

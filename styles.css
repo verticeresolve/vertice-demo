@@ -616,3 +616,7 @@ a{text-decoration-skip-ink:auto}
 .prod-lista>span{position:relative;padding-left:16px}
 .prod-lista>span::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.7}
 .prod .prod-miuda{font-size:13.5px;margin-top:4px}
+/* CNPJ ou CPF (19/12) */
+.ct-doc{margin-bottom:10px}
+.ct-doc-info{font-weight:600;color:var(--preto)}
+.ct-doc-info.ct-doc-aviso{color:#8A5A00}
