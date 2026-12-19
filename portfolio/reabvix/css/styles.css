@@ -316,3 +316,6 @@ html.mov .rev.vis{opacity:1;transform:none}
   .marca .logo{width:184px;height:48px}
   .menu-boton{padding:0 12px;gap:10px}
 }
+/* sem viúva nem órfã: títulos equilibrados, textos corridos sem palavra sozinha na última linha */
+h1,h2,h3{text-wrap:balance}
+p,li,dd,figcaption{text-wrap:pretty}

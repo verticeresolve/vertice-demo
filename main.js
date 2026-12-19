@@ -65,6 +65,16 @@
   });
   window.addEventListener('resize', function () { if (window.innerWidth >= 900) setMenu(false); });
 
+  /* logo (e qualquer link "#topo") leva ao topo de verdade: o alvo #topo é o próprio menu fixo, que já está colado no alto da tela,
+     então o navegador quase não rolava (pulinhos curtos). Rolamos até scrollY = 0; com movimento reduzido, direto, sem animação. */
+  $$('a[href="#topo"]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      window.scrollTo({ top: 0, left: 0, behavior: reduce ? 'instant' : 'smooth' });
+      if (window.history && history.replaceState) history.replaceState(null, '', location.pathname + location.search);
+    });
+  });
+
   /* aparecer ao rolar */
   var rev = $$('.reveal');
   if ('IntersectionObserver' in window && !reduce) {

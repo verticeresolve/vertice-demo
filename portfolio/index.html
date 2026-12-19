@@ -63,7 +63,7 @@ p,li{text-wrap:pretty}
 .vintro .lista span{font:600 12px/1 Inter;letter-spacing:.12em;color:#9AA59F}
 .amostra{display:flex;gap:6px;margin-top:14px}
 .amostra i{width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.18)}
-@media (max-width:640px){.vintro .lista{grid-template-columns:1fr 1fr;gap:10px}.vintro .lista a{padding:16px 14px 14px}}
+@media (max-width:640px){.vintro .lista{grid-template-columns:1fr 1fr;gap:10px}.vintro .lista a{padding:16px 12px 14px}.vintro .lista b{font-size:clamp(14px,4.2vw,19px);white-space:nowrap}}
 
 .vfaixa{max-width:1200px;margin:0 auto;padding:clamp(56px,8vw,96px) 20px 24px calc(20px + var(--lg));display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .vfaixa .num{font:700 clamp(3rem,8vw,5.6rem)/.9 'Inter Tight',sans-serif;letter-spacing:-.05em;color:#B8FF3C}
@@ -73,8 +73,8 @@ p,li{text-wrap:pretty}
 .tela{border-radius:22px;overflow:hidden;position:relative;box-shadow:0 30px 80px -30px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.08)}
 .selo{position:absolute;bottom:14px;right:14px;z-index:5;font:600 11px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:rgba(7,9,10,.72);color:#F2F5F3;backdrop-filter:blur(6px)}
 
-.vfim{max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,88px) 20px 56px calc(20px + var(--lg))}
-.vfim-card{background:#B8FF3C;color:#07090A;border-radius:clamp(22px,3vw,32px);padding:clamp(28px,5.5vw,72px)}
+.vfim{background:#B8FF3C;color:#07090A;margin-top:clamp(40px,6vw,72px)}
+.vfim-in{max-width:1200px;margin:0 auto;padding:clamp(48px,7vw,88px) 20px clamp(48px,7vw,88px) calc(20px + var(--lg))}
 .vfim h2{font:700 clamp(2.1rem,5.6vw,4.3rem)/1.04 'Inter Tight',sans-serif;letter-spacing:-.04em;max-width:16ch}
 .vfim h2 .kw{color:#07090A;text-decoration:underline;text-decoration-thickness:.07em;text-underline-offset:.12em}
 .vfim p{color:#1D2A0C;font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:36ch;margin:clamp(14px,2vw,22px) 0 0}
@@ -422,7 +422,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="moldura">
     <div class="tela mv" id="mv">
-      <span class="selo">Marca fictícia · exemplo animado</span>
+      <span class="selo">Exemplo de estilo · animado</span>
       <div class="mv-pista" id="mvPista">
         <div class="mv-palco">
           <canvas class="mv-cv" id="mvCv" aria-hidden="true"></canvas>
@@ -468,7 +468,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="moldura">
     <div class="tela cl">
-      <span class="selo">Marca fictícia · foto ilustrativa</span>
+      <span class="selo">Exemplo de estilo · foto ilustrativa</span>
       <div class="cl-nav">
         <div class="cl-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C12 13 7 8 3 6c0 7 3 12 9 15Zm0 0c0-8 5-13 9-15 0 7-3 12-9 15Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>Alecrim</div>
         <ul><li>Consultas</li><li>Exames</li><li>Contato</li></ul>
@@ -507,7 +507,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="moldura">
     <div class="tela el" data-rv>
-      <span class="selo">Marca fictícia · foto ilustrativa</span>
+      <span class="selo">Exemplo de estilo · foto ilustrativa</span>
       <div class="el-hero">
         <div class="el-fundo" data-par="0.12"><img src="img/elegante.webp" alt="Aluna treinando com cordas num estúdio de treino" width="2000" height="1333" loading="lazy"></div>
         <div class="el-nav">
@@ -546,7 +546,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="moldura">
     <div class="tela mn">
-      <span class="selo">Marca fictícia</span>
+      <span class="selo">Exemplo de estilo</span>
       <div class="mn-nav">
         <div class="mn-logo">LUME</div>
         <ul><li>Tratamentos</li><li>Sobre</li><li>Contato</li></ul>
@@ -591,7 +591,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="moldura">
     <div class="tela ou">
-      <span class="selo">Marca fictícia · foto ilustrativa</span>
+      <span class="selo">Exemplo de estilo · foto ilustrativa</span>
       <div class="ou-nav">
         <div class="ou-logo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 5 13.5h6L9.5 22 19 10h-6.2L13.5 2Z" fill="currentColor"/></svg>faísca</div>
         <ul><li>Modelos</li><li>Test ride</li><li>Oficina</li></ul>
@@ -633,7 +633,7 @@ p,li{text-wrap:pretty}
   </div>
   <div class="moldura">
     <div class="tela ac">
-      <span class="selo">Marca fictícia · foto ilustrativa</span>
+      <span class="selo">Exemplo de estilo · foto ilustrativa</span>
       <div class="ac-nav">
         <div class="ac-logo"><svg viewBox="0 0 26 26" aria-hidden="true"><g fill="currentColor"><circle cx="13" cy="6.5" r="4"/><circle cx="19.2" cy="11" r="4"/><circle cx="16.8" cy="18.3" r="4"/><circle cx="9.2" cy="18.3" r="4"/><circle cx="6.8" cy="11" r="4"/></g><circle cx="13" cy="13" r="2.6" fill="#F2E9DC"/></svg>Casa Ipê</div>
         <ul><li>Tratamentos</li><li>O espaço</li><li>Contato</li></ul>
@@ -666,12 +666,11 @@ p,li{text-wrap:pretty}
   </div>
 
   <section class="vfim">
-    <div class="vfim-card">
+    <div class="vfim-in">
       <h2>Gostou de&nbsp;um? <span class="kw">Ele vira o&nbsp;seu&nbsp;site.</span></h2>
       <p>Na conversa, a&nbsp;gente parte do&nbsp;estilo que você escolheu e&nbsp;monta com&nbsp;a&nbsp;sua marca, as&nbsp;suas fotos e&nbsp;os&nbsp;seus&nbsp;textos.</p>
       <a class="vfim-btn" data-cta="contratar" data-origem="portfolio-estilo" href="../contratar/?de=portfolio-estilo">Quero o&nbsp;meu</a>
     </div>
-    <p class="nota">Prumo, Alecrim, Norte, Lume, Faísca e&nbsp;Casa Ipê são marcas fictícias, criadas só para mostrar os&nbsp;estilos. As fotos são ilustrativas (Pexels) e&nbsp;não mostram clientes da&nbsp;Vértice.</p>
   </section>
 
   <!-- ================= PROJETOS CONCEITO (montar.py injeta os cartões a partir de portfolio.py) ================= -->
@@ -691,7 +690,7 @@ p,li{text-wrap:pretty}
     <p class="pj-cta"><a class="pj-btn" data-cta="contratar" data-origem="portfolio-final" href="../contratar/?de=portfolio-final">Quero o&nbsp;meu</a><span>Site ou&nbsp;identidade visual, entrega em&nbsp;até 7&nbsp;dias&nbsp;úteis.</span></p>
   </section>
 </main>
-<script type="module" src="../chat.js?v=54"></script>
+<script type="module" src="../chat.js?v=55"></script>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
