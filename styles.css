@@ -208,7 +208,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .plano-dest{background:var(--preto);color:var(--claro)}
 .plano-dest .plano-para,.plano-dest .plano-inc,.plano-dest .preco span{color:var(--muted-p)}
 .plano-dest .preco{color:var(--limao)}
-.extras{display:grid;gap:16px;margin-top:16px;align-items:start}
+.extras{display:grid;gap:16px;margin-top:16px;align-items:stretch}
 @media(min-width:800px){.extras{grid-template-columns:1fr 1fr}}
 .extra{border:2px solid var(--preto);border-radius:var(--r);padding:20px 24px;display:flex;flex-direction:column;gap:2px}
 .extra h3{font-size:1.4rem;letter-spacing:-.01em}
@@ -218,7 +218,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .extra p.letra-miuda{font-size:12px;line-height:1.5;margin:6px 0 4px}
 .extra-link{justify-self:start;margin-top:12px;font-weight:600;color:var(--preto);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em;text-decoration-color:var(--limao)}
 .extra-link::after{content:" →"}
-.extra-links{display:flex;flex-wrap:wrap;gap:10px 28px;margin:auto 0 0;padding-top:8px}
+.extra-links{display:grid;grid-template-columns:auto auto;justify-content:start;gap:10px 28px;margin:auto 0 0;padding-top:8px}
+.extra-links>:nth-child(3){grid-column:1/-1;justify-self:start}
+@media(max-width:599px){.extra-links{display:flex;flex-wrap:wrap}}
 .extra-links .extra-link{margin-top:0}
 .extra-link:hover{text-decoration-color:var(--preto)}
 .conds{margin-top:clamp(40px,6vw,64px)}
@@ -470,8 +472,9 @@ legend.ag-q{margin-bottom:12px;float:none}
 .precos-agenda{margin-top:32px}
 .final .v-canto{right:calc((100% - min(100%,var(--max)))/2 + 32px);bottom:calc(var(--sec) + 6px)}
 /* ---------- 13/12 19h25-19h40 (pedidos do Carlos): hero equilibrado (texto no meio da coluna do celular, respiro abaixo do menu); celular do assistente no meio de todo o bloco de texto ---------- */
-.hero{padding-top:clamp(32px,4vw,56px)}
-@media(min-width:980px){.hero-grid{align-items:center}.hero h1{margin-top:0}}
+.hero{padding-top:clamp(14px,2vw,28px)}
+/* 19/12 (pedido do Carlos): menos espaço sob o menu; topo do texto na linha das abas de nicho e pé do texto no pé do celular, sem buraco embaixo */
+@media(min-width:980px){.hero-grid{align-items:stretch}.hero-grid>div:first-child{display:flex;flex-direction:column;justify-content:space-between}.hero h1{margin-top:-.1em}.hero .sub{margin:0}.hero .cta-row{margin:0}.hero .garantia-mini{margin:0}}
 @media(min-width:960px){
   #assistente .container{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,400px);column-gap:clamp(48px,5vw,96px);align-items:center}
   #assistente .dono{display:contents}
@@ -569,6 +572,9 @@ legend.ag-q{margin-bottom:12px;float:none}
 .ct-opc{font:400 1rem/1.3 var(--body);letter-spacing:0;color:var(--muted-c);white-space:nowrap}
 .pg-contratar [hidden]{display:none!important}
 .extras-nota{margin:16px 0 0}
+.extras-notas{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.extras-notas li{position:relative;padding-left:1.1em}
+.extras-notas li::before{content:"";position:absolute;left:0;top:.62em;width:.38em;height:.38em;border-radius:50%;background:var(--limao);box-shadow:inset 0 0 0 1px var(--preto)}
 .prod input[type="radio"]+span::before{border-radius:50%}
 .rodape-id .ri{display:block}
 .termos-versao{margin-top:32px;font-size:14px;color:var(--muted-c)}
