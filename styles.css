@@ -510,7 +510,7 @@ legend.ag-q{margin-bottom:12px;float:none}
 @media(min-width:640px){.prods{grid-template-columns:1fr 1fr}}
 .prod{position:relative;cursor:pointer;display:block}
 .prod input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
-.prod>span{display:grid;gap:4px;height:100%;padding:18px 20px 18px 56px;border:2px solid var(--line-c);border-radius:16px;background:var(--branco);color:var(--preto);transition:background .15s,border-color .15s;position:relative}
+.prod>span{display:grid;align-content:start;gap:4px;height:100%;padding:18px 20px 18px 56px;border:2px solid var(--line-c);border-radius:16px;background:var(--branco);color:var(--preto);transition:background .15s,border-color .15s;position:relative}
 .prod>span::before{content:"";position:absolute;left:20px;top:21px;width:22px;height:22px;border:2px solid var(--line-c);border-radius:7px;background:var(--branco);transition:background .15s,border-color .15s}
 .prod>span::after{content:"";position:absolute;left:27px;top:25px;width:7px;height:12px;border:solid var(--preto);border-width:0 3px 3px 0;transform:rotate(45deg);opacity:0}
 .prod:hover>span{border-color:var(--preto)}
@@ -611,3 +611,8 @@ legend.ag-q{margin-bottom:12px;float:none}
 /* sublinhado sem cortar a perna das letras (19/12) */
 a{text-decoration-skip-ink:auto}
 .legal a,.ans a,.prosa a,.ct-antes a,.ag-sub a,.cta-agenda-sec a{text-underline-offset:.25em}
+/* cartão com lista (manutenção do site, 19/12) */
+.prod-lista{display:grid;gap:6px;margin-top:2px}
+.prod-lista>span{position:relative;padding-left:16px}
+.prod-lista>span::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.7}
+.prod .prod-miuda{font-size:13.5px;margin-top:4px}
